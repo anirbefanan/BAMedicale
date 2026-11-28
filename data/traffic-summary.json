@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-11-28T14:42:18.044Z",
+  "generatedAt": "2026-11-28T23:04:21.014Z",
   "reportingPeriod": {
     "label": "Last 28 days",
-    "startDate": "2026-10-31",
-    "endDate": "2026-11-27"
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-28"
   },
   "summary": {
-    "activeUsers": 99,
-    "newUsers": 93,
-    "averageEngagementTimeSeconds": 28.585858585858585,
-    "eventCount": 617
+    "activeUsers": 101,
+    "newUsers": 95,
+    "averageEngagementTimeSeconds": 28.277227722772277,
+    "eventCount": 626
   },
   "topPages": [
     {
       "title": "BA Medicale | Medical Education for Public & Professionals",
-      "views": 51,
-      "activeUsers": 33,
-      "eventCount": 144,
-      "bounceRate": 0.6326530612244898
+      "views": 52,
+      "activeUsers": 34,
+      "eventCount": 148,
+      "bounceRate": 0.64
     },
     {
       "title": "Indonesia Cancer & Tumor Statistics 2026 | BA Medicale",
@@ -62,6 +62,13 @@
       "bounceRate": 0.25
     },
     {
+      "title": "Medical Education Videos | BA Medicale",
+      "views": 4,
+      "activeUsers": 2,
+      "eventCount": 8,
+      "bounceRate": 0
+    },
+    {
       "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules | dr. Achmad Fachri, Sp.Rad(K) | BA Medicale",
       "views": 4,
       "activeUsers": 3,
@@ -74,19 +81,12 @@
       "activeUsers": 3,
       "eventCount": 6,
       "bounceRate": 0
-    },
-    {
-      "title": "Courses & Seminars | BA Medicale",
-      "views": 3,
-      "activeUsers": 3,
-      "eventCount": 9,
-      "bounceRate": 1
     }
   ],
   "firstUserSources": [
     {
       "label": "(direct) / (none)",
-      "activeUsers": 52
+      "activeUsers": 54
     },
     {
       "label": "google / organic",
@@ -112,7 +112,7 @@
   "sessionSources": [
     {
       "label": "(direct) / (none)",
-      "sessions": 74
+      "sessions": 76
     },
     {
       "label": "google / organic",

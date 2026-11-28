@@ -4,13 +4,27 @@
   "periods": {
     "daily": {
       "range": {
-        "startDate": "2026-11-27",
-        "endDate": "2026-11-27",
-        "previousStartDate": "2026-11-26",
-        "previousEndDate": "2026-11-26"
+        "startDate": "2026-11-28",
+        "endDate": "2026-11-28",
+        "previousStartDate": "2026-11-27",
+        "previousEndDate": "2026-11-27"
       },
-      "generatedAt": "2026-11-28T14:42:18.448Z",
+      "generatedAt": "2026-11-28T23:04:21.322Z",
       "summary": {
+        "activeUsers": 2,
+        "newUsers": 2,
+        "screenPageViews": 3,
+        "sessions": 2,
+        "engagedSessions": 1,
+        "userEngagementDuration": 26,
+        "eventCount": 9,
+        "keyEvents": 0,
+        "totalUsers": 2,
+        "averageEngagementTimeSeconds": 13,
+        "engagementRate": 0.5,
+        "returningUsers": 0
+      },
+      "previous": {
         "activeUsers": 3,
         "newUsers": 3,
         "screenPageViews": 4,
@@ -24,20 +38,6 @@
         "engagementRate": 0.25,
         "returningUsers": 0
       },
-      "previous": {
-        "activeUsers": 3,
-        "newUsers": 1,
-        "screenPageViews": 7,
-        "sessions": 5,
-        "engagedSessions": 2,
-        "userEngagementDuration": 5,
-        "eventCount": 16,
-        "keyEvents": 0,
-        "totalUsers": 5,
-        "averageEngagementTimeSeconds": 1.6667,
-        "engagementRate": 0.4,
-        "returningUsers": 2
-      },
       "totals": {
         "status": "ok",
         "thresholded": false,
@@ -46,6 +46,23 @@
       "trend": {
         "status": "ok",
         "current": [
+          {
+            "date": "2026-11-28",
+            "activeUsers": 2,
+            "newUsers": 2,
+            "screenPageViews": 3,
+            "sessions": 2,
+            "engagedSessions": 1,
+            "userEngagementDuration": 26,
+            "eventCount": 9,
+            "keyEvents": 0,
+            "totalUsers": 2,
+            "averageEngagementTimeSeconds": 13,
+            "engagementRate": 0.5,
+            "returningUsers": 0
+          }
+        ],
+        "previous": [
           {
             "date": "2026-11-27",
             "activeUsers": 3,
@@ -58,24 +75,7 @@
             "keyEvents": 0,
             "totalUsers": 4,
             "averageEngagementTimeSeconds": 7.3333,
-            "engagementRate": 0.25,
-            "returningUsers": 0
-          }
-        ],
-        "previous": [
-          {
-            "date": "2026-11-26",
-            "activeUsers": 3,
-            "newUsers": 1,
-            "screenPageViews": 7,
-            "sessions": 5,
-            "engagedSessions": 2,
-            "userEngagementDuration": 5,
-            "eventCount": 16,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 1.6667,
-            "engagementRate": 0.4
+            "engagementRate": 0.25
           }
         ]
       },
@@ -84,16 +84,11 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 3,
-            "sessions": 3
+            "activeUsers": 2,
+            "sessions": 2
           },
           {
             "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 1
-          },
-          {
-            "label": "Returning",
             "activeUsers": 0,
             "sessions": 0
           }
@@ -108,12 +103,7 @@
           {
             "label": "Direct",
             "activeUsers": 2,
-            "sessions": 3
-          },
-          {
-            "label": "Organic Search",
-            "activeUsers": 1,
-            "sessions": 1
+            "sessions": 2
           }
         ]
       },
@@ -122,8 +112,13 @@
         "rows": [
           {
             "label": "desktop",
-            "activeUsers": 3,
-            "sessions": 4
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
+            "label": "mobile",
+            "activeUsers": 1,
+            "sessions": 1
           }
         ]
       },
@@ -137,12 +132,7 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 2,
-            "sessions": 3
-          },
-          {
-            "label": "google / organic",
-            "activeUsers": 1,
-            "sessions": 1
+            "sessions": 2
           }
         ]
       },
@@ -152,12 +142,7 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 2,
-            "sessions": 3
-          },
-          {
-            "label": "google / organic",
-            "activeUsers": 1,
-            "sessions": 1
+            "sessions": 2
           }
         ]
       },
@@ -165,31 +150,22 @@
         "status": "ok",
         "rows": [
           {
-            "path": "/",
-            "title": "BA Medicale — Home",
-            "type": "Other public pages",
-            "activeUsers": 2,
-            "views": 2,
-            "eventCount": 6,
-            "engagement": 0
-          },
-          {
-            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
-            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "type": "Articles",
+            "path": "/videos.html",
+            "title": "Medical Education Videos",
+            "type": "Videos",
             "activeUsers": 1,
-            "views": 1,
-            "eventCount": 6,
+            "views": 2,
+            "eventCount": 5,
             "engagement": 22
           },
           {
-            "path": "/library.html",
-            "title": "Medical Library",
+            "path": "/",
+            "title": "BA Medicale — Home",
             "type": "Other public pages",
-            "activeUsers": 0,
+            "activeUsers": 1,
             "views": 1,
-            "eventCount": 2,
-            "engagement": null
+            "eventCount": 4,
+            "engagement": 4
           }
         ]
       },
@@ -199,20 +175,14 @@
           {
             "path": "/",
             "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 2,
+            "sessions": 1,
             "engagementRate": 0
           },
           {
-            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
-            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
+            "path": "/videos.html",
+            "title": "Medical Education Videos",
             "sessions": 1,
             "engagementRate": 1
-          },
-          {
-            "path": "/library.html",
-            "title": "Medical Library",
-            "sessions": 1,
-            "engagementRate": 0
           }
         ]
       },
@@ -220,13 +190,13 @@
         "status": "ok",
         "rows": [
           {
-            "title": "Articles",
+            "title": "Videos",
             "activeUsers": 1,
-            "views": 1,
+            "views": 2,
             "engagement": 22
           },
           {
-            "title": "Videos",
+            "title": "Articles",
             "activeUsers": 0,
             "views": 0,
             "engagement": null
@@ -263,39 +233,39 @@
     },
     "7d": {
       "range": {
-        "startDate": "2026-11-21",
-        "endDate": "2026-11-27",
-        "previousStartDate": "2026-11-14",
-        "previousEndDate": "2026-11-20"
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "previousStartDate": "2026-11-15",
+        "previousEndDate": "2026-11-21"
       },
-      "generatedAt": "2026-11-28T14:42:18.448Z",
+      "generatedAt": "2026-11-28T23:04:21.322Z",
       "summary": {
-        "activeUsers": 23,
-        "newUsers": 19,
-        "screenPageViews": 45,
-        "sessions": 35,
-        "engagedSessions": 15,
-        "userEngagementDuration": 820,
-        "eventCount": 140,
-        "keyEvents": 0,
-        "totalUsers": 24,
-        "averageEngagementTimeSeconds": 35.6522,
-        "engagementRate": 0.4286,
-        "returningUsers": 5
-      },
-      "previous": {
         "activeUsers": 19,
         "newUsers": 16,
-        "screenPageViews": 42,
-        "sessions": 31,
-        "engagedSessions": 13,
-        "userEngagementDuration": 665,
-        "eventCount": 132,
+        "screenPageViews": 37,
+        "sessions": 29,
+        "engagedSessions": 14,
+        "userEngagementDuration": 694,
+        "eventCount": 117,
         "keyEvents": 0,
         "totalUsers": 20,
-        "averageEngagementTimeSeconds": 35,
-        "engagementRate": 0.4194,
-        "returningUsers": 5
+        "averageEngagementTimeSeconds": 36.5263,
+        "engagementRate": 0.4828,
+        "returningUsers": 3
+      },
+      "previous": {
+        "activeUsers": 24,
+        "newUsers": 21,
+        "screenPageViews": 52,
+        "sessions": 38,
+        "engagedSessions": 14,
+        "userEngagementDuration": 790,
+        "eventCount": 161,
+        "keyEvents": 0,
+        "totalUsers": 25,
+        "averageEngagementTimeSeconds": 32.9167,
+        "engagementRate": 0.3684,
+        "returningUsers": 6
       },
       "totals": {
         "status": "ok",
@@ -305,21 +275,6 @@
       "trend": {
         "status": "ok",
         "current": [
-          {
-            "date": "2026-11-21",
-            "activeUsers": 7,
-            "newUsers": 5,
-            "screenPageViews": 11,
-            "sessions": 8,
-            "engagedSessions": 2,
-            "userEngagementDuration": 152,
-            "eventCount": 32,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 21.7143,
-            "engagementRate": 0.25,
-            "returningUsers": 3
-          },
           {
             "date": "2026-11-22",
             "activeUsers": 1,
@@ -409,23 +364,24 @@
             "averageEngagementTimeSeconds": 7.3333,
             "engagementRate": 0.25,
             "returningUsers": 0
+          },
+          {
+            "date": "2026-11-28",
+            "activeUsers": 2,
+            "newUsers": 2,
+            "screenPageViews": 3,
+            "sessions": 2,
+            "engagedSessions": 1,
+            "userEngagementDuration": 26,
+            "eventCount": 9,
+            "keyEvents": 0,
+            "totalUsers": 2,
+            "averageEngagementTimeSeconds": 13,
+            "engagementRate": 0.5,
+            "returningUsers": 0
           }
         ],
         "previous": [
-          {
-            "date": "2026-11-14",
-            "activeUsers": 1,
-            "newUsers": 0,
-            "screenPageViews": 1,
-            "sessions": 1,
-            "engagedSessions": 1,
-            "userEngagementDuration": 27,
-            "eventCount": 3,
-            "keyEvents": 0,
-            "totalUsers": 1,
-            "averageEngagementTimeSeconds": 27,
-            "engagementRate": 1
-          },
           {
             "date": "2026-11-15",
             "activeUsers": 2,
@@ -509,6 +465,20 @@
             "totalUsers": 6,
             "averageEngagementTimeSeconds": 15.8333,
             "engagementRate": 0.2857
+          },
+          {
+            "date": "2026-11-21",
+            "activeUsers": 7,
+            "newUsers": 5,
+            "screenPageViews": 11,
+            "sessions": 8,
+            "engagedSessions": 2,
+            "userEngagementDuration": 152,
+            "eventCount": 32,
+            "keyEvents": 0,
+            "totalUsers": 7,
+            "averageEngagementTimeSeconds": 21.7143,
+            "engagementRate": 0.25
           }
         ]
       },
@@ -517,13 +487,13 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 19,
-            "sessions": 19
+            "activeUsers": 16,
+            "sessions": 16
           },
           {
             "label": "Returning",
-            "activeUsers": 5,
-            "sessions": 10
+            "activeUsers": 3,
+            "sessions": 7
           },
           {
             "label": "Unclassified",
@@ -540,18 +510,13 @@
         "rows": [
           {
             "label": "Direct",
-            "activeUsers": 11,
-            "sessions": 18
+            "activeUsers": 10,
+            "sessions": 17
           },
           {
             "label": "Organic Search",
-            "activeUsers": 11,
-            "sessions": 16
-          },
-          {
-            "label": "Organic Social",
-            "activeUsers": 1,
-            "sessions": 1
+            "activeUsers": 9,
+            "sessions": 12
           }
         ]
       },
@@ -560,13 +525,13 @@
         "rows": [
           {
             "label": "desktop",
-            "activeUsers": 16,
-            "sessions": 25
+            "activeUsers": 13,
+            "sessions": 20
           },
           {
             "label": "mobile",
-            "activeUsers": 7,
-            "sessions": 10
+            "activeUsers": 6,
+            "sessions": 9
           }
         ]
       },
@@ -574,14 +539,9 @@
         "status": "ok",
         "rows": [
           {
-            "label": "United States",
-            "activeUsers": 9,
-            "sessions": 10
-          },
-          {
             "label": "Indonesia",
-            "activeUsers": 8,
-            "sessions": 19
+            "activeUsers": 7,
+            "sessions": 17
           }
         ]
       },
@@ -590,18 +550,13 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 11,
-            "sessions": 18
+            "activeUsers": 10,
+            "sessions": 17
           },
           {
             "label": "google / organic",
-            "activeUsers": 11,
-            "sessions": 16
-          },
-          {
-            "label": "m.facebook.com / referral",
-            "activeUsers": 1,
-            "sessions": 1
+            "activeUsers": 9,
+            "sessions": 12
           }
         ]
       },
@@ -610,18 +565,13 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 11,
-            "sessions": 18
+            "activeUsers": 10,
+            "sessions": 17
           },
           {
             "label": "google / organic",
-            "activeUsers": 11,
-            "sessions": 16
-          },
-          {
-            "label": "m.facebook.com / referral",
-            "activeUsers": 1,
-            "sessions": 1
+            "activeUsers": 9,
+            "sessions": 12
           }
         ]
       },
@@ -629,22 +579,22 @@
         "status": "ok",
         "rows": [
           {
-            "path": "/",
-            "title": "BA Medicale — Home",
-            "type": "Other public pages",
-            "activeUsers": 14,
-            "views": 15,
-            "eventCount": 48,
-            "engagement": 7.5
-          },
-          {
             "path": "/library.html",
             "title": "Medical Library",
             "type": "Other public pages",
             "activeUsers": 3,
-            "views": 11,
-            "eventCount": 20,
+            "views": 10,
+            "eventCount": 19,
             "engagement": 15.6667
+          },
+          {
+            "path": "/",
+            "title": "BA Medicale — Home",
+            "type": "Other public pages",
+            "activeUsers": 9,
+            "views": 9,
+            "eventCount": 30,
+            "engagement": 3.8889
           },
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
@@ -656,22 +606,22 @@
             "engagement": 54
           },
           {
-            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
-            "title": "Thyroid Cancer Staging & Risk Stratification",
-            "type": "Articles",
-            "activeUsers": 3,
-            "views": 3,
-            "eventCount": 14,
-            "engagement": 34.6667
-          },
-          {
             "path": "/videos.html",
             "title": "Medical Education Videos",
             "type": "Videos",
-            "activeUsers": 1,
-            "views": 3,
-            "eventCount": 5,
-            "engagement": 1
+            "activeUsers": 2,
+            "views": 4,
+            "eventCount": 8,
+            "engagement": 11.5
+          },
+          {
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "type": "Articles",
+            "activeUsers": 2,
+            "views": 2,
+            "eventCount": 10,
+            "engagement": 13
           },
           {
             "path": "/traffic.html",
@@ -681,15 +631,6 @@
             "views": 2,
             "eventCount": 6,
             "engagement": 2
-          },
-          {
-            "path": "/articles/targeted-oncology-anti-egfr-therapeutics.html",
-            "title": "TARGETED ONCOLOGY: ANTI-EGFR THERAPEUTICS",
-            "type": "Articles",
-            "activeUsers": 1,
-            "views": 1,
-            "eventCount": 3,
-            "engagement": 0
           },
           {
             "path": "/articles/thyroid-cancer-four-main-types.html",
@@ -726,7 +667,7 @@
           {
             "path": "/",
             "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 11,
+            "sessions": 7,
             "engagementRate": 0
           },
           {
@@ -745,12 +686,6 @@
             "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
             "title": "Thyroid Cancer Staging & Risk Stratification",
             "sessions": 2,
-            "engagementRate": 1
-          },
-          {
-            "path": "/articles/targeted-oncology-anti-egfr-therapeutics.html",
-            "title": "TARGETED ONCOLOGY: ANTI-EGFR THERAPEUTICS",
-            "sessions": 1,
             "engagementRate": 1
           },
           {
@@ -796,15 +731,15 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 9,
-            "views": 13,
-            "engagement": 68.8889
+            "activeUsers": 8,
+            "views": 11,
+            "engagement": 67.75
           },
           {
             "title": "Videos",
-            "activeUsers": 1,
-            "views": 3,
-            "engagement": 1
+            "activeUsers": 2,
+            "views": 4,
+            "engagement": 11.5
           },
           {
             "title": "Presentations",
@@ -838,38 +773,38 @@
     },
     "28d": {
       "range": {
-        "startDate": "2026-10-31",
-        "endDate": "2026-11-27",
-        "previousStartDate": "2026-10-03",
-        "previousEndDate": "2026-10-30"
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "previousStartDate": "2026-10-04",
+        "previousEndDate": "2026-10-31"
       },
-      "generatedAt": "2026-11-28T14:42:18.448Z",
+      "generatedAt": "2026-11-28T23:04:21.322Z",
       "summary": {
-        "activeUsers": 99,
-        "newUsers": 93,
-        "screenPageViews": 188,
-        "sessions": 149,
-        "engagedSessions": 57,
-        "userEngagementDuration": 2823,
-        "eventCount": 615,
+        "activeUsers": 101,
+        "newUsers": 95,
+        "screenPageViews": 191,
+        "sessions": 151,
+        "engagedSessions": 58,
+        "userEngagementDuration": 2849,
+        "eventCount": 624,
         "keyEvents": 0,
-        "totalUsers": 99,
-        "averageEngagementTimeSeconds": 28.5152,
-        "engagementRate": 0.3826,
+        "totalUsers": 101,
+        "averageEngagementTimeSeconds": 28.2079,
+        "engagementRate": 0.3841,
         "returningUsers": 13
       },
       "previous": {
-        "activeUsers": 89,
-        "newUsers": 81,
-        "screenPageViews": 370,
-        "sessions": 178,
-        "engagedSessions": 83,
-        "userEngagementDuration": 8669,
-        "eventCount": 1094,
+        "activeUsers": 87,
+        "newUsers": 79,
+        "screenPageViews": 360,
+        "sessions": 173,
+        "engagedSessions": 78,
+        "userEngagementDuration": 8578,
+        "eventCount": 1073,
         "keyEvents": 0,
-        "totalUsers": 92,
-        "averageEngagementTimeSeconds": 97.4045,
-        "engagementRate": 0.4663,
+        "totalUsers": 90,
+        "averageEngagementTimeSeconds": 98.5977,
+        "engagementRate": 0.4509,
         "returningUsers": 22
       },
       "totals": {
@@ -880,21 +815,6 @@
       "trend": {
         "status": "ok",
         "current": [
-          {
-            "date": "2026-10-31",
-            "activeUsers": 0,
-            "newUsers": 0,
-            "screenPageViews": 0,
-            "sessions": 0,
-            "engagedSessions": 0,
-            "userEngagementDuration": 0,
-            "eventCount": 0,
-            "keyEvents": 0,
-            "totalUsers": 0,
-            "averageEngagementTimeSeconds": null,
-            "engagementRate": null,
-            "returningUsers": 0
-          },
           {
             "date": "2026-11-01",
             "activeUsers": 2,
@@ -1299,23 +1219,24 @@
             "averageEngagementTimeSeconds": 7.3333,
             "engagementRate": 0.25,
             "returningUsers": 0
+          },
+          {
+            "date": "2026-11-28",
+            "activeUsers": 2,
+            "newUsers": 2,
+            "screenPageViews": 3,
+            "sessions": 2,
+            "engagedSessions": 1,
+            "userEngagementDuration": 26,
+            "eventCount": 9,
+            "keyEvents": 0,
+            "totalUsers": 2,
+            "averageEngagementTimeSeconds": 13,
+            "engagementRate": 0.5,
+            "returningUsers": 0
           }
         ],
         "previous": [
-          {
-            "date": "2026-10-03",
-            "activeUsers": 3,
-            "newUsers": 2,
-            "screenPageViews": 10,
-            "sessions": 5,
-            "engagedSessions": 5,
-            "userEngagementDuration": 91,
-            "eventCount": 21,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 30.3333,
-            "engagementRate": 1
-          },
           {
             "date": "2026-10-04",
             "activeUsers": 1,
@@ -1693,6 +1614,20 @@
             "totalUsers": 5,
             "averageEngagementTimeSeconds": 17,
             "engagementRate": 0.8
+          },
+          {
+            "date": "2026-10-31",
+            "activeUsers": 0,
+            "newUsers": 0,
+            "screenPageViews": 0,
+            "sessions": 0,
+            "engagedSessions": 0,
+            "userEngagementDuration": 0,
+            "eventCount": 0,
+            "keyEvents": 0,
+            "totalUsers": 0,
+            "averageEngagementTimeSeconds": null,
+            "engagementRate": null
           }
         ]
       },
@@ -1701,8 +1636,8 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 93,
-            "sessions": 93
+            "activeUsers": 95,
+            "sessions": 95
           },
           {
             "label": "Returning",
@@ -1724,8 +1659,8 @@
         "rows": [
           {
             "label": "Direct",
-            "activeUsers": 52,
-            "sessions": 74
+            "activeUsers": 54,
+            "sessions": 76
           },
           {
             "label": "Organic Search",
@@ -1749,13 +1684,13 @@
         "rows": [
           {
             "label": "desktop",
-            "activeUsers": 76,
-            "sessions": 116
+            "activeUsers": 77,
+            "sessions": 117
           },
           {
             "label": "mobile",
-            "activeUsers": 23,
-            "sessions": 33
+            "activeUsers": 24,
+            "sessions": 34
           }
         ]
       },
@@ -1784,8 +1719,8 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 52,
-            "sessions": 75
+            "activeUsers": 54,
+            "sessions": 77
           },
           {
             "label": "google / organic",
@@ -1819,8 +1754,8 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 52,
-            "sessions": 74
+            "activeUsers": 54,
+            "sessions": 76
           },
           {
             "label": "google / organic",
@@ -1861,10 +1796,10 @@
             "path": "/",
             "title": "BA Medicale — Home",
             "type": "Other public pages",
-            "activeUsers": 33,
-            "views": 51,
-            "eventCount": 144,
-            "engagement": 9.9394
+            "activeUsers": 34,
+            "views": 52,
+            "eventCount": 148,
+            "engagement": 9.7647
           },
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
@@ -1888,10 +1823,10 @@
             "path": "/videos.html",
             "title": "Medical Education Videos",
             "type": "Videos",
-            "activeUsers": 3,
-            "views": 11,
-            "eventCount": 21,
-            "engagement": 9.3333
+            "activeUsers": 4,
+            "views": 13,
+            "eventCount": 26,
+            "engagement": 12.5
           },
           {
             "path": "/traffic.html",
@@ -2078,14 +2013,20 @@
           {
             "path": "/",
             "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 33,
-            "engagementRate": 0.2121
+            "sessions": 34,
+            "engagementRate": 0.2059
           },
           {
             "path": "/library.html",
             "title": "Medical Library",
             "sessions": 15,
             "engagementRate": 0.3333
+          },
+          {
+            "path": "/videos.html",
+            "title": "Medical Education Videos",
+            "sessions": 6,
+            "engagementRate": 0.8333
           },
           {
             "path": "/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html",
@@ -2102,12 +2043,6 @@
           {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
             "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
-            "sessions": 5,
-            "engagementRate": 0.8
-          },
-          {
-            "path": "/videos.html",
-            "title": "Medical Education Videos",
             "sessions": 5,
             "engagementRate": 0.8
           },
@@ -2208,9 +2143,9 @@
           },
           {
             "title": "Videos",
-            "activeUsers": 3,
-            "views": 11,
-            "engagement": 9.3333
+            "activeUsers": 4,
+            "views": 13,
+            "engagement": 12.5
           },
           {
             "title": "Presentations",
@@ -2245,37 +2180,37 @@
     "mtd": {
       "range": {
         "startDate": "2026-11-01",
-        "endDate": "2026-11-27",
+        "endDate": "2026-11-28",
         "previousStartDate": "2026-10-01",
-        "previousEndDate": "2026-10-27"
+        "previousEndDate": "2026-10-28"
       },
-      "generatedAt": "2026-11-28T14:42:18.448Z",
+      "generatedAt": "2026-11-28T23:04:21.322Z",
       "summary": {
-        "activeUsers": 99,
-        "newUsers": 93,
-        "screenPageViews": 188,
-        "sessions": 149,
-        "engagedSessions": 57,
-        "userEngagementDuration": 2823,
-        "eventCount": 615,
+        "activeUsers": 101,
+        "newUsers": 95,
+        "screenPageViews": 191,
+        "sessions": 151,
+        "engagedSessions": 58,
+        "userEngagementDuration": 2849,
+        "eventCount": 624,
         "keyEvents": 0,
-        "totalUsers": 99,
-        "averageEngagementTimeSeconds": 28.5152,
-        "engagementRate": 0.3826,
+        "totalUsers": 101,
+        "averageEngagementTimeSeconds": 28.2079,
+        "engagementRate": 0.3841,
         "returningUsers": 13
       },
       "previous": {
-        "activeUsers": 81,
-        "newUsers": 73,
-        "screenPageViews": 366,
-        "sessions": 172,
-        "engagedSessions": 78,
-        "userEngagementDuration": 8550,
-        "eventCount": 1069,
+        "activeUsers": 84,
+        "newUsers": 76,
+        "screenPageViews": 369,
+        "sessions": 176,
+        "engagedSessions": 79,
+        "userEngagementDuration": 8666,
+        "eventCount": 1082,
         "keyEvents": 0,
-        "totalUsers": 83,
-        "averageEngagementTimeSeconds": 105.5556,
-        "engagementRate": 0.4535,
+        "totalUsers": 87,
+        "averageEngagementTimeSeconds": 103.1667,
+        "engagementRate": 0.4489,
         "returningUsers": 23
       },
       "totals": {
@@ -2690,6 +2625,21 @@
             "averageEngagementTimeSeconds": 7.3333,
             "engagementRate": 0.25,
             "returningUsers": 0
+          },
+          {
+            "date": "2026-11-28",
+            "activeUsers": 2,
+            "newUsers": 2,
+            "screenPageViews": 3,
+            "sessions": 2,
+            "engagedSessions": 1,
+            "userEngagementDuration": 26,
+            "eventCount": 9,
+            "keyEvents": 0,
+            "totalUsers": 2,
+            "averageEngagementTimeSeconds": 13,
+            "engagementRate": 0.5,
+            "returningUsers": 0
           }
         ],
         "previous": [
@@ -3070,6 +3020,20 @@
             "totalUsers": 1,
             "averageEngagementTimeSeconds": 354,
             "engagementRate": 0.5
+          },
+          {
+            "date": "2026-10-28",
+            "activeUsers": 3,
+            "newUsers": 3,
+            "screenPageViews": 3,
+            "sessions": 4,
+            "engagedSessions": 1,
+            "userEngagementDuration": 116,
+            "eventCount": 13,
+            "keyEvents": 0,
+            "totalUsers": 4,
+            "averageEngagementTimeSeconds": 38.6667,
+            "engagementRate": 0.25
           }
         ]
       },
@@ -3078,8 +3042,8 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 93,
-            "sessions": 93
+            "activeUsers": 95,
+            "sessions": 95
           },
           {
             "label": "Returning",
@@ -3101,8 +3065,8 @@
         "rows": [
           {
             "label": "Direct",
-            "activeUsers": 52,
-            "sessions": 74
+            "activeUsers": 54,
+            "sessions": 76
           },
           {
             "label": "Organic Search",
@@ -3126,13 +3090,13 @@
         "rows": [
           {
             "label": "desktop",
-            "activeUsers": 76,
-            "sessions": 116
+            "activeUsers": 77,
+            "sessions": 117
           },
           {
             "label": "mobile",
-            "activeUsers": 23,
-            "sessions": 33
+            "activeUsers": 24,
+            "sessions": 34
           }
         ]
       },
@@ -3161,8 +3125,8 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 52,
-            "sessions": 75
+            "activeUsers": 54,
+            "sessions": 77
           },
           {
             "label": "google / organic",
@@ -3196,8 +3160,8 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 52,
-            "sessions": 74
+            "activeUsers": 54,
+            "sessions": 76
           },
           {
             "label": "google / organic",
@@ -3238,10 +3202,10 @@
             "path": "/",
             "title": "BA Medicale — Home",
             "type": "Other public pages",
-            "activeUsers": 33,
-            "views": 51,
-            "eventCount": 144,
-            "engagement": 9.9394
+            "activeUsers": 34,
+            "views": 52,
+            "eventCount": 148,
+            "engagement": 9.7647
           },
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
@@ -3265,10 +3229,10 @@
             "path": "/videos.html",
             "title": "Medical Education Videos",
             "type": "Videos",
-            "activeUsers": 3,
-            "views": 11,
-            "eventCount": 21,
-            "engagement": 9.3333
+            "activeUsers": 4,
+            "views": 13,
+            "eventCount": 26,
+            "engagement": 12.5
           },
           {
             "path": "/traffic.html",
@@ -3455,14 +3419,20 @@
           {
             "path": "/",
             "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 33,
-            "engagementRate": 0.2121
+            "sessions": 34,
+            "engagementRate": 0.2059
           },
           {
             "path": "/library.html",
             "title": "Medical Library",
             "sessions": 15,
             "engagementRate": 0.3333
+          },
+          {
+            "path": "/videos.html",
+            "title": "Medical Education Videos",
+            "sessions": 6,
+            "engagementRate": 0.8333
           },
           {
             "path": "/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html",
@@ -3479,12 +3449,6 @@
           {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
             "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
-            "sessions": 5,
-            "engagementRate": 0.8
-          },
-          {
-            "path": "/videos.html",
-            "title": "Medical Education Videos",
             "sessions": 5,
             "engagementRate": 0.8
           },
@@ -3585,9 +3549,9 @@
           },
           {
             "title": "Videos",
-            "activeUsers": 3,
-            "views": 11,
-            "engagement": 9.3333
+            "activeUsers": 4,
+            "views": 13,
+            "engagement": 12.5
           },
           {
             "title": "Presentations",
@@ -3626,7 +3590,7 @@
         "previousStartDate": "2026-09-01",
         "previousEndDate": "2026-09-30"
       },
-      "generatedAt": "2026-11-28T14:42:18.448Z",
+      "generatedAt": "2026-11-28T23:04:21.322Z",
       "summary": {
         "activeUsers": 90,
         "newUsers": 82,
@@ -5878,10 +5842,10 @@
     "countryMinimumActiveUsers": 5,
     "scope": "Published public routes only; no private app or participant records."
   },
-  "generatedAt": "2026-11-28T14:42:18.448Z",
+  "generatedAt": "2026-11-28T23:04:21.322Z",
   "realtime": {
     "status": "ok",
-    "generatedAt": "2026-11-28T14:42:18.448Z",
+    "generatedAt": "2026-11-28T23:04:21.322Z",
     "activeUsers": 0,
     "windowMinutes": 30
   }
