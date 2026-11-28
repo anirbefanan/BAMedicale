@@ -9,7 +9,7 @@
         "previousStartDate": "2026-11-26",
         "previousEndDate": "2026-11-26"
       },
-      "generatedAt": "2026-11-28T00:48:14.357Z",
+      "generatedAt": "2026-11-28T14:42:18.448Z",
       "summary": {
         "activeUsers": 3,
         "newUsers": 3,
@@ -93,11 +93,6 @@
             "sessions": 1
           },
           {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 0
-          },
-          {
             "label": "Returning",
             "activeUsers": 0,
             "sessions": 0
@@ -142,16 +137,11 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 2,
-            "sessions": 2
+            "sessions": 3
           },
           {
             "label": "google / organic",
             "activeUsers": 1,
-            "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
             "sessions": 1
           }
         ]
@@ -278,7 +268,7 @@
         "previousStartDate": "2026-11-14",
         "previousEndDate": "2026-11-20"
       },
-      "generatedAt": "2026-11-28T00:48:14.357Z",
+      "generatedAt": "2026-11-28T14:42:18.448Z",
       "summary": {
         "activeUsers": 23,
         "newUsers": 19,
@@ -538,12 +528,7 @@
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 1
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 5
+            "sessions": 6
           }
         ]
       },
@@ -606,7 +591,7 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 11,
-            "sessions": 17
+            "sessions": 18
           },
           {
             "label": "google / organic",
@@ -616,11 +601,6 @@
           {
             "label": "m.facebook.com / referral",
             "activeUsers": 1,
-            "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
             "sessions": 1
           }
         ]
@@ -863,7 +843,7 @@
         "previousStartDate": "2026-10-03",
         "previousEndDate": "2026-10-30"
       },
-      "generatedAt": "2026-11-28T00:48:14.357Z",
+      "generatedAt": "2026-11-28T14:42:18.448Z",
       "summary": {
         "activeUsers": 99,
         "newUsers": 93,
@@ -1732,12 +1712,7 @@
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 1
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 19
+            "sessions": 20
           }
         ]
       },
@@ -1810,7 +1785,7 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 52,
-            "sessions": 74
+            "sessions": 75
           },
           {
             "label": "google / organic",
@@ -1835,11 +1810,6 @@
           {
             "label": "l.instagram.com / referral",
             "activeUsers": 1,
-            "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
             "sessions": 1
           }
         ]
@@ -2279,7 +2249,7 @@
         "previousStartDate": "2026-10-01",
         "previousEndDate": "2026-10-27"
       },
-      "generatedAt": "2026-11-28T00:48:14.357Z",
+      "generatedAt": "2026-11-28T14:42:18.448Z",
       "summary": {
         "activeUsers": 99,
         "newUsers": 93,
@@ -3119,12 +3089,7 @@
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 1
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 19
+            "sessions": 20
           }
         ]
       },
@@ -3197,7 +3162,7 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 52,
-            "sessions": 74
+            "sessions": 75
           },
           {
             "label": "google / organic",
@@ -3222,11 +3187,6 @@
           {
             "label": "l.instagram.com / referral",
             "activeUsers": 1,
-            "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
             "sessions": 1
           }
         ]
@@ -3666,7 +3626,7 @@
         "previousStartDate": "2026-09-01",
         "previousEndDate": "2026-09-30"
       },
-      "generatedAt": "2026-11-28T00:48:14.357Z",
+      "generatedAt": "2026-11-28T14:42:18.448Z",
       "summary": {
         "activeUsers": 90,
         "newUsers": 82,
@@ -5918,10 +5878,10 @@
     "countryMinimumActiveUsers": 5,
     "scope": "Published public routes only; no private app or participant records."
   },
-  "generatedAt": "2026-11-28T00:48:14.357Z",
+  "generatedAt": "2026-11-28T14:42:18.448Z",
   "realtime": {
     "status": "ok",
-    "generatedAt": "2026-11-28T00:48:14.357Z",
+    "generatedAt": "2026-11-28T14:42:18.448Z",
     "activeUsers": 0,
     "windowMinutes": 30
   }
