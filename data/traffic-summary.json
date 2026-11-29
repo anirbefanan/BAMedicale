@@ -1,37 +1,44 @@
 {
-  "generatedAt": "2026-11-29T14:42:39.807Z",
+  "generatedAt": "2026-11-29T23:27:34.355Z",
   "reportingPeriod": {
     "label": "Last 28 days",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-28"
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-29"
   },
   "summary": {
-    "activeUsers": 101,
-    "newUsers": 95,
-    "averageEngagementTimeSeconds": 28.277227722772277,
-    "eventCount": 626
+    "activeUsers": 103,
+    "newUsers": 97,
+    "averageEngagementTimeSeconds": 30.718446601941746,
+    "eventCount": 642
   },
   "topPages": [
     {
       "title": "BA Medicale | Medical Education for Public & Professionals",
-      "views": 52,
-      "activeUsers": 34,
-      "eventCount": 148,
-      "bounceRate": 0.64
+      "views": 55,
+      "activeUsers": 35,
+      "eventCount": 153,
+      "bounceRate": 0.6538461538461539
     },
     {
       "title": "Indonesia Cancer & Tumor Statistics 2026 | BA Medicale",
-      "views": 49,
-      "activeUsers": 37,
-      "eventCount": 209,
-      "bounceRate": 0.48936170212765956
+      "views": 47,
+      "activeUsers": 36,
+      "eventCount": 200,
+      "bounceRate": 0.5
     },
     {
       "title": "Medical Library | BA Medicale",
-      "views": 24,
+      "views": 25,
       "activeUsers": 8,
-      "eventCount": 56,
-      "bounceRate": 0.5217391304347826
+      "eventCount": 58,
+      "bounceRate": 0.5416666666666666
+    },
+    {
+      "title": "BA Medicale Growth & Education Impact Dashboard",
+      "views": 10,
+      "activeUsers": 3,
+      "eventCount": 30,
+      "bounceRate": 0.14285714285714285
     },
     {
       "title": "Videos | BA Medicale",
@@ -41,13 +48,6 @@
       "bounceRate": 0.14285714285714285
     },
     {
-      "title": "BA Medicale Growth & Education Impact Dashboard",
-      "views": 7,
-      "activeUsers": 2,
-      "eventCount": 23,
-      "bounceRate": 0.16666666666666666
-    },
-    {
       "title": "Nutri-Level Food Labels and Metabolic Disease Prevention | BA Medicale",
       "views": 6,
       "activeUsers": 4,
@@ -55,18 +55,18 @@
       "bounceRate": 0.8333333333333334
     },
     {
+      "title": "Medical Education Videos | BA Medicale",
+      "views": 5,
+      "activeUsers": 2,
+      "eventCount": 10,
+      "bounceRate": 0.25
+    },
+    {
       "title": "Anti-EGFR Therapeutics | BA Medicale",
       "views": 4,
       "activeUsers": 2,
       "eventCount": 14,
       "bounceRate": 0.25
-    },
-    {
-      "title": "Medical Education Videos | BA Medicale",
-      "views": 4,
-      "activeUsers": 2,
-      "eventCount": 8,
-      "bounceRate": 0
     },
     {
       "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules | dr. Achmad Fachri, Sp.Rad(K) | BA Medicale",
@@ -86,11 +86,11 @@
   "firstUserSources": [
     {
       "label": "(direct) / (none)",
-      "activeUsers": 54
+      "activeUsers": 57
     },
     {
       "label": "google / organic",
-      "activeUsers": 38
+      "activeUsers": 37
     },
     {
       "label": "bing / organic",
@@ -99,6 +99,10 @@
     {
       "label": "m.facebook.com / referral",
       "activeUsers": 3
+    },
+    {
+      "label": "Not set",
+      "activeUsers": 2
     },
     {
       "label": "facebook.com / referral",
@@ -112,11 +116,15 @@
   "sessionSources": [
     {
       "label": "(direct) / (none)",
-      "sessions": 76
+      "sessions": 81
     },
     {
       "label": "google / organic",
-      "sessions": 65
+      "sessions": 66
+    },
+    {
+      "label": "Not set",
+      "sessions": 3
     },
     {
       "label": "bing / organic",
@@ -131,10 +139,6 @@
       "sessions": 2
     },
     {
-      "label": "Not set",
-      "sessions": 1
-    },
-    {
       "label": "l.instagram.com / referral",
       "sessions": 1
     }
@@ -145,11 +149,11 @@
       "activeUsers": 15
     },
     {
-      "label": "Not set",
-      "activeUsers": 8
+      "label": "San Jose",
+      "activeUsers": 10
     },
     {
-      "label": "San Jose",
+      "label": "Not set",
       "activeUsers": 8
     },
     {
