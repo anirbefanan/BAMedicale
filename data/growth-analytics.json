@@ -9,7 +9,7 @@
         "previousStartDate": "2026-11-27",
         "previousEndDate": "2026-11-27"
       },
-      "generatedAt": "2026-11-28T23:04:21.322Z",
+      "generatedAt": "2026-11-29T04:26:24.378Z",
       "summary": {
         "activeUsers": 2,
         "newUsers": 2,
@@ -238,7 +238,7 @@
         "previousStartDate": "2026-11-15",
         "previousEndDate": "2026-11-21"
       },
-      "generatedAt": "2026-11-28T23:04:21.322Z",
+      "generatedAt": "2026-11-29T04:26:24.378Z",
       "summary": {
         "activeUsers": 19,
         "newUsers": 16,
@@ -778,7 +778,7 @@
         "previousStartDate": "2026-10-04",
         "previousEndDate": "2026-10-31"
       },
-      "generatedAt": "2026-11-28T23:04:21.322Z",
+      "generatedAt": "2026-11-29T04:26:24.378Z",
       "summary": {
         "activeUsers": 101,
         "newUsers": 95,
@@ -2184,7 +2184,7 @@
         "previousStartDate": "2026-10-01",
         "previousEndDate": "2026-10-28"
       },
-      "generatedAt": "2026-11-28T23:04:21.322Z",
+      "generatedAt": "2026-11-29T04:26:24.378Z",
       "summary": {
         "activeUsers": 101,
         "newUsers": 95,
@@ -3590,7 +3590,7 @@
         "previousStartDate": "2026-09-01",
         "previousEndDate": "2026-09-30"
       },
-      "generatedAt": "2026-11-28T23:04:21.322Z",
+      "generatedAt": "2026-11-29T04:26:24.378Z",
       "summary": {
         "activeUsers": 90,
         "newUsers": 82,
@@ -5842,10 +5842,10 @@
     "countryMinimumActiveUsers": 5,
     "scope": "Published public routes only; no private app or participant records."
   },
-  "generatedAt": "2026-11-28T23:04:21.322Z",
+  "generatedAt": "2026-11-29T04:26:24.378Z",
   "realtime": {
     "status": "ok",
-    "generatedAt": "2026-11-28T23:04:21.322Z",
+    "generatedAt": "2026-11-29T04:26:24.378Z",
     "activeUsers": 0,
     "windowMinutes": 30
   }

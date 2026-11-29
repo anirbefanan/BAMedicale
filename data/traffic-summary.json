@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:04:21.014Z",
+  "generatedAt": "2026-11-29T04:26:23.956Z",
   "reportingPeriod": {
     "label": "Last 28 days",
     "startDate": "2026-11-01",
@@ -145,12 +145,12 @@
       "activeUsers": 15
     },
     {
-      "label": "San Jose",
+      "label": "Not set",
       "activeUsers": 8
     },
     {
-      "label": "Not set",
-      "activeUsers": 7
+      "label": "San Jose",
+      "activeUsers": 8
     },
     {
       "label": "Ashburn",
