@@ -9,7 +9,7 @@
         "previousStartDate": "2026-11-28",
         "previousEndDate": "2026-11-28"
       },
-      "generatedAt": "2026-11-29T23:27:34.818Z",
+      "generatedAt": "2026-11-30T04:57:14.623Z",
       "summary": {
         "activeUsers": 5,
         "newUsers": 4,
@@ -22,7 +22,7 @@
         "totalUsers": 7,
         "averageEngagementTimeSeconds": 71,
         "engagementRate": 0.125,
-        "returningUsers": 1
+        "returningUsers": 2
       },
       "previous": {
         "activeUsers": 2,
@@ -59,7 +59,7 @@
             "totalUsers": 7,
             "averageEngagementTimeSeconds": 71,
             "engagementRate": 0.125,
-            "returningUsers": 1
+            "returningUsers": 2
           }
         ],
         "previous": [
@@ -89,13 +89,13 @@
           },
           {
             "label": "Returning",
-            "activeUsers": 1,
-            "sessions": 1
+            "activeUsers": 2,
+            "sessions": 2
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 3
+            "sessions": 2
           }
         ]
       },
@@ -109,11 +109,6 @@
             "label": "Direct",
             "activeUsers": 4,
             "sessions": 5
-          },
-          {
-            "label": "Unassigned",
-            "activeUsers": 2,
-            "sessions": 2
           },
           {
             "label": "Organic Search",
@@ -146,18 +141,13 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 2,
+            "activeUsers": 4,
             "sessions": 5
           },
           {
             "label": "google / organic",
             "activeUsers": 1,
-            "sessions": 1
+            "sessions": 3
           }
         ]
       },
@@ -168,11 +158,6 @@
             "label": "(direct) / (none)",
             "activeUsers": 4,
             "sessions": 5
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 2,
-            "sessions": 2
           },
           {
             "label": "google / organic",
@@ -256,12 +241,6 @@
             "engagementRate": 0
           },
           {
-            "path": "/index.html",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 1,
-            "engagementRate": 0
-          },
-          {
             "path": "/library.html",
             "title": "Medical Library",
             "sessions": 1,
@@ -339,7 +318,7 @@
         "previousStartDate": "2026-11-16",
         "previousEndDate": "2026-11-22"
       },
-      "generatedAt": "2026-11-29T23:27:34.818Z",
+      "generatedAt": "2026-11-30T04:57:14.623Z",
       "summary": {
         "activeUsers": 23,
         "newUsers": 19,
@@ -352,7 +331,7 @@
         "totalUsers": 24,
         "averageEngagementTimeSeconds": 43.6522,
         "engagementRate": 0.3889,
-        "returningUsers": 4
+        "returningUsers": 5
       },
       "previous": {
         "activeUsers": 24,
@@ -479,7 +458,7 @@
             "totalUsers": 7,
             "averageEngagementTimeSeconds": 71,
             "engagementRate": 0.125,
-            "returningUsers": 1
+            "returningUsers": 2
           }
         ],
         "previous": [
@@ -593,18 +572,13 @@
           },
           {
             "label": "Returning",
-            "activeUsers": 4,
+            "activeUsers": 5,
+            "sessions": 9
+          },
+          {
+            "label": "Unclassified",
+            "activeUsers": 0,
             "sessions": 8
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 6
           }
         ]
       },
@@ -623,11 +597,6 @@
             "label": "Organic Search",
             "activeUsers": 9,
             "sessions": 14
-          },
-          {
-            "label": "Unassigned",
-            "activeUsers": 2,
-            "sessions": 2
           }
         ]
       },
@@ -666,18 +635,13 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 13,
-            "sessions": 20
+            "activeUsers": 14,
+            "sessions": 22
           },
           {
             "label": "google / organic",
             "activeUsers": 9,
-            "sessions": 12
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 2,
-            "sessions": 5
+            "sessions": 14
           }
         ]
       },
@@ -693,11 +657,6 @@
             "label": "google / organic",
             "activeUsers": 9,
             "sessions": 14
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 2,
-            "sessions": 2
           }
         ]
       },
@@ -821,12 +780,6 @@
             "engagementRate": 1
           },
           {
-            "path": "/index.html",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 2,
-            "engagementRate": 0.5
-          },
-          {
             "path": "/traffic.html",
             "title": "BA Medicale Growth & Education Impact Dashboard",
             "sessions": 2,
@@ -843,6 +796,12 @@
             "title": "Tumor vs Cancer: Understanding the Difference",
             "sessions": 1,
             "engagementRate": 0
+          },
+          {
+            "path": "/index.html",
+            "title": "BA Medicale | Medical Education for Public & Professionals",
+            "sessions": 1,
+            "engagementRate": 1
           },
           {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
@@ -904,7 +863,7 @@
         "previousStartDate": "2026-10-05",
         "previousEndDate": "2026-11-01"
       },
-      "generatedAt": "2026-11-29T23:27:34.818Z",
+      "generatedAt": "2026-11-30T04:57:14.623Z",
       "summary": {
         "activeUsers": 103,
         "newUsers": 97,
@@ -917,7 +876,7 @@
         "totalUsers": 103,
         "averageEngagementTimeSeconds": 30.6505,
         "engagementRate": 0.3631,
-        "returningUsers": 13
+        "returningUsers": 14
       },
       "previous": {
         "activeUsers": 89,
@@ -1359,7 +1318,7 @@
             "totalUsers": 7,
             "averageEngagementTimeSeconds": 71,
             "engagementRate": 0.125,
-            "returningUsers": 1
+            "returningUsers": 2
           }
         ],
         "previous": [
@@ -1767,18 +1726,13 @@
           },
           {
             "label": "Returning",
-            "activeUsers": 13,
-            "sessions": 37
+            "activeUsers": 14,
+            "sessions": 38
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 20
+            "sessions": 22
           }
         ]
       },
@@ -1805,8 +1759,8 @@
           },
           {
             "label": "Unassigned",
-            "activeUsers": 3,
-            "sessions": 3
+            "activeUsers": 1,
+            "sessions": 1
           }
         ]
       },
@@ -1851,12 +1805,12 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 57,
-            "sessions": 80
+            "sessions": 82
           },
           {
             "label": "google / organic",
             "activeUsers": 37,
-            "sessions": 64
+            "sessions": 66
           },
           {
             "label": "bing / organic",
@@ -1867,11 +1821,6 @@
             "label": "m.facebook.com / referral",
             "activeUsers": 3,
             "sessions": 3
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 2,
-            "sessions": 5
           },
           {
             "label": "facebook.com / referral",
@@ -1899,11 +1848,6 @@
             "sessions": 66
           },
           {
-            "label": "(not set)",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
             "label": "bing / organic",
             "activeUsers": 3,
             "sessions": 3
@@ -1917,6 +1861,11 @@
             "label": "facebook.com / referral",
             "activeUsers": 2,
             "sessions": 2
+          },
+          {
+            "label": "(not set)",
+            "activeUsers": 1,
+            "sessions": 1
           },
           {
             "label": "l.instagram.com / referral",
@@ -2165,12 +2114,6 @@
             "engagementRate": 0.7143
           },
           {
-            "path": "/index.html",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 6,
-            "engagementRate": 0.5
-          },
-          {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
             "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
             "sessions": 6,
@@ -2181,6 +2124,12 @@
             "title": "Front-of-Pack ‘Nutri-Level’ Labeling for Metabolic Disease Prevention",
             "sessions": 5,
             "engagementRate": 0
+          },
+          {
+            "path": "/index.html",
+            "title": "BA Medicale | Medical Education for Public & Professionals",
+            "sessions": 5,
+            "engagementRate": 0.6
           },
           {
             "path": "/traffic.html",
@@ -2320,7 +2269,7 @@
         "previousStartDate": "2026-10-01",
         "previousEndDate": "2026-10-29"
       },
-      "generatedAt": "2026-11-29T23:27:34.818Z",
+      "generatedAt": "2026-11-30T04:57:14.623Z",
       "summary": {
         "activeUsers": 105,
         "newUsers": 99,
@@ -2333,7 +2282,7 @@
         "totalUsers": 105,
         "averageEngagementTimeSeconds": 30.5143,
         "engagementRate": 0.3711,
-        "returningUsers": 13
+        "returningUsers": 14
       },
       "previous": {
         "activeUsers": 86,
@@ -2790,7 +2739,7 @@
             "totalUsers": 7,
             "averageEngagementTimeSeconds": 71,
             "engagementRate": 0.125,
-            "returningUsers": 1
+            "returningUsers": 2
           }
         ],
         "previous": [
@@ -3212,18 +3161,13 @@
           },
           {
             "label": "Returning",
-            "activeUsers": 13,
-            "sessions": 37
+            "activeUsers": 14,
+            "sessions": 38
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 20
+            "sessions": 22
           }
         ]
       },
@@ -3250,8 +3194,8 @@
           },
           {
             "label": "Unassigned",
-            "activeUsers": 3,
-            "sessions": 3
+            "activeUsers": 1,
+            "sessions": 1
           }
         ]
       },
@@ -3296,12 +3240,12 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 57,
-            "sessions": 80
+            "sessions": 82
           },
           {
             "label": "google / organic",
             "activeUsers": 39,
-            "sessions": 66
+            "sessions": 68
           },
           {
             "label": "bing / organic",
@@ -3312,11 +3256,6 @@
             "label": "m.facebook.com / referral",
             "activeUsers": 3,
             "sessions": 3
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 2,
-            "sessions": 5
           },
           {
             "label": "facebook.com / referral",
@@ -3344,11 +3283,6 @@
             "sessions": 68
           },
           {
-            "label": "(not set)",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
             "label": "bing / organic",
             "activeUsers": 3,
             "sessions": 3
@@ -3362,6 +3296,11 @@
             "label": "facebook.com / referral",
             "activeUsers": 2,
             "sessions": 2
+          },
+          {
+            "label": "(not set)",
+            "activeUsers": 1,
+            "sessions": 1
           },
           {
             "label": "l.instagram.com / referral",
@@ -3610,12 +3549,6 @@
             "engagementRate": 0.7143
           },
           {
-            "path": "/index.html",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 6,
-            "engagementRate": 0.5
-          },
-          {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
             "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
             "sessions": 6,
@@ -3626,6 +3559,12 @@
             "title": "Front-of-Pack ‘Nutri-Level’ Labeling for Metabolic Disease Prevention",
             "sessions": 5,
             "engagementRate": 0
+          },
+          {
+            "path": "/index.html",
+            "title": "BA Medicale | Medical Education for Public & Professionals",
+            "sessions": 5,
+            "engagementRate": 0.6
           },
           {
             "path": "/traffic.html",
@@ -3765,7 +3704,7 @@
         "previousStartDate": "2026-09-01",
         "previousEndDate": "2026-09-30"
       },
-      "generatedAt": "2026-11-29T23:27:34.818Z",
+      "generatedAt": "2026-11-30T04:57:14.623Z",
       "summary": {
         "activeUsers": 90,
         "newUsers": 82,
@@ -6017,10 +5956,10 @@
     "countryMinimumActiveUsers": 5,
     "scope": "Published public routes only; no private app or participant records."
   },
-  "generatedAt": "2026-11-29T23:27:34.818Z",
+  "generatedAt": "2026-11-30T04:57:14.623Z",
   "realtime": {
     "status": "ok",
-    "generatedAt": "2026-11-29T23:27:34.818Z",
+    "generatedAt": "2026-11-30T04:57:14.623Z",
     "activeUsers": 0,
     "windowMinutes": 30
   }

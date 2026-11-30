@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:27:34.355Z",
+  "generatedAt": "2026-11-30T04:57:14.141Z",
   "reportingPeriod": {
     "label": "Last 28 days",
     "startDate": "2026-11-02",
@@ -101,10 +101,6 @@
       "activeUsers": 3
     },
     {
-      "label": "Not set",
-      "activeUsers": 2
-    },
-    {
       "label": "facebook.com / referral",
       "activeUsers": 2
     },
@@ -123,10 +119,6 @@
       "sessions": 66
     },
     {
-      "label": "Not set",
-      "sessions": 3
-    },
-    {
       "label": "bing / organic",
       "sessions": 3
     },
@@ -137,6 +129,10 @@
     {
       "label": "facebook.com / referral",
       "sessions": 2
+    },
+    {
+      "label": "Not set",
+      "sessions": 1
     },
     {
       "label": "l.instagram.com / referral",
