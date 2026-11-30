@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-30T04:57:14.141Z",
+  "generatedAt": "2026-11-30T17:41:15.431Z",
   "reportingPeriod": {
     "label": "Last 28 days",
-    "startDate": "2026-11-02",
-    "endDate": "2026-11-29"
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-30"
   },
   "summary": {
-    "activeUsers": 103,
-    "newUsers": 97,
-    "averageEngagementTimeSeconds": 30.718446601941746,
-    "eventCount": 642
+    "activeUsers": 102,
+    "newUsers": 96,
+    "averageEngagementTimeSeconds": 29.705882352941178,
+    "eventCount": 620
   },
   "topPages": [
     {
       "title": "BA Medicale | Medical Education for Public & Professionals",
       "views": 55,
-      "activeUsers": 35,
-      "eventCount": 153,
+      "activeUsers": 36,
+      "eventCount": 154,
       "bounceRate": 0.6538461538461539
     },
     {
       "title": "Indonesia Cancer & Tumor Statistics 2026 | BA Medicale",
-      "views": 47,
-      "activeUsers": 36,
-      "eventCount": 200,
-      "bounceRate": 0.5
+      "views": 45,
+      "activeUsers": 33,
+      "eventCount": 187,
+      "bounceRate": 0.5454545454545454
     },
     {
       "title": "Medical Library | BA Medicale",
       "views": 25,
-      "activeUsers": 8,
-      "eventCount": 58,
-      "bounceRate": 0.5416666666666666
+      "activeUsers": 7,
+      "eventCount": 57,
+      "bounceRate": 0.6
     },
     {
       "title": "BA Medicale Growth & Education Impact Dashboard",
@@ -48,13 +48,6 @@
       "bounceRate": 0.14285714285714285
     },
     {
-      "title": "Nutri-Level Food Labels and Metabolic Disease Prevention | BA Medicale",
-      "views": 6,
-      "activeUsers": 4,
-      "eventCount": 22,
-      "bounceRate": 0.8333333333333334
-    },
-    {
       "title": "Medical Education Videos | BA Medicale",
       "views": 5,
       "activeUsers": 2,
@@ -66,6 +59,13 @@
       "views": 4,
       "activeUsers": 2,
       "eventCount": 14,
+      "bounceRate": 0.25
+    },
+    {
+      "title": "Thyroid Cancer Staging & Risk Stratification (AJCC 8th) | BA Medicale",
+      "views": 4,
+      "activeUsers": 4,
+      "eventCount": 18,
       "bounceRate": 0.25
     },
     {
@@ -86,18 +86,14 @@
   "firstUserSources": [
     {
       "label": "(direct) / (none)",
-      "activeUsers": 57
+      "activeUsers": 58
     },
     {
       "label": "google / organic",
-      "activeUsers": 37
+      "activeUsers": 36
     },
     {
       "label": "bing / organic",
-      "activeUsers": 3
-    },
-    {
-      "label": "m.facebook.com / referral",
       "activeUsers": 3
     },
     {
@@ -105,7 +101,15 @@
       "activeUsers": 2
     },
     {
+      "label": "au.search.yahoo.com / referral",
+      "activeUsers": 1
+    },
+    {
       "label": "l.instagram.com / referral",
+      "activeUsers": 1
+    },
+    {
+      "label": "m.facebook.com / referral",
       "activeUsers": 1
     }
   ],
@@ -123,10 +127,6 @@
       "sessions": 3
     },
     {
-      "label": "m.facebook.com / referral",
-      "sessions": 3
-    },
-    {
       "label": "facebook.com / referral",
       "sessions": 2
     },
@@ -135,7 +135,15 @@
       "sessions": 1
     },
     {
+      "label": "au.search.yahoo.com / referral",
+      "sessions": 1
+    },
+    {
       "label": "l.instagram.com / referral",
+      "sessions": 1
+    },
+    {
+      "label": "m.facebook.com / referral",
       "sessions": 1
     }
   ],
@@ -177,7 +185,7 @@
       "activeUsers": 2
     },
     {
-      "label": "Boardman",
+      "label": "Malang",
       "activeUsers": 2
     }
   ]

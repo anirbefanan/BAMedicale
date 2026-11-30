@@ -4,13 +4,27 @@
   "periods": {
     "daily": {
       "range": {
-        "startDate": "2026-11-29",
-        "endDate": "2026-11-29",
-        "previousStartDate": "2026-11-28",
-        "previousEndDate": "2026-11-28"
+        "startDate": "2026-11-30",
+        "endDate": "2026-11-30",
+        "previousStartDate": "2026-11-29",
+        "previousEndDate": "2026-11-29"
       },
-      "generatedAt": "2026-11-30T04:57:14.623Z",
+      "generatedAt": "2026-11-30T17:41:15.771Z",
       "summary": {
+        "activeUsers": 3,
+        "newUsers": 3,
+        "screenPageViews": 6,
+        "sessions": 6,
+        "engagedSessions": 1,
+        "userEngagementDuration": 91,
+        "eventCount": 19,
+        "keyEvents": 0,
+        "totalUsers": 6,
+        "averageEngagementTimeSeconds": 30.3333,
+        "engagementRate": 0.1667,
+        "returningUsers": 0
+      },
+      "previous": {
         "activeUsers": 5,
         "newUsers": 4,
         "screenPageViews": 12,
@@ -24,20 +38,6 @@
         "engagementRate": 0.125,
         "returningUsers": 2
       },
-      "previous": {
-        "activeUsers": 2,
-        "newUsers": 2,
-        "screenPageViews": 3,
-        "sessions": 2,
-        "engagedSessions": 1,
-        "userEngagementDuration": 26,
-        "eventCount": 9,
-        "keyEvents": 0,
-        "totalUsers": 2,
-        "averageEngagementTimeSeconds": 13,
-        "engagementRate": 0.5,
-        "returningUsers": 0
-      },
       "totals": {
         "status": "ok",
         "thresholded": false,
@@ -46,6 +46,23 @@
       "trend": {
         "status": "ok",
         "current": [
+          {
+            "date": "2026-11-30",
+            "activeUsers": 3,
+            "newUsers": 3,
+            "screenPageViews": 6,
+            "sessions": 6,
+            "engagedSessions": 1,
+            "userEngagementDuration": 91,
+            "eventCount": 19,
+            "keyEvents": 0,
+            "totalUsers": 6,
+            "averageEngagementTimeSeconds": 30.3333,
+            "engagementRate": 0.1667,
+            "returningUsers": 0
+          }
+        ],
+        "previous": [
           {
             "date": "2026-11-29",
             "activeUsers": 5,
@@ -58,24 +75,7 @@
             "keyEvents": 0,
             "totalUsers": 7,
             "averageEngagementTimeSeconds": 71,
-            "engagementRate": 0.125,
-            "returningUsers": 2
-          }
-        ],
-        "previous": [
-          {
-            "date": "2026-11-28",
-            "activeUsers": 2,
-            "newUsers": 2,
-            "screenPageViews": 3,
-            "sessions": 2,
-            "engagedSessions": 1,
-            "userEngagementDuration": 26,
-            "eventCount": 9,
-            "keyEvents": 0,
-            "totalUsers": 2,
-            "averageEngagementTimeSeconds": 13,
-            "engagementRate": 0.5
+            "engagementRate": 0.125
           }
         ]
       },
@@ -84,18 +84,23 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 4,
-            "sessions": 4
-          },
-          {
-            "label": "Returning",
-            "activeUsers": 2,
-            "sessions": 2
+            "activeUsers": 3,
+            "sessions": 3
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 2
+            "sessions": 3
+          },
+          {
+            "label": "Unclassified",
+            "activeUsers": 0,
+            "sessions": 0
+          },
+          {
+            "label": "Returning",
+            "activeUsers": 0,
+            "sessions": 0
           }
         ]
       },
@@ -107,13 +112,13 @@
         "rows": [
           {
             "label": "Direct",
-            "activeUsers": 4,
-            "sessions": 5
+            "activeUsers": 2,
+            "sessions": 4
           },
           {
             "label": "Organic Search",
             "activeUsers": 1,
-            "sessions": 3
+            "sessions": 2
           }
         ]
       },
@@ -121,14 +126,14 @@
         "status": "ok",
         "rows": [
           {
-            "label": "desktop",
-            "activeUsers": 4,
-            "sessions": 6
+            "label": "mobile",
+            "activeUsers": 2,
+            "sessions": 3
           },
           {
-            "label": "mobile",
+            "label": "desktop",
             "activeUsers": 1,
-            "sessions": 2
+            "sessions": 3
           }
         ]
       },
@@ -141,12 +146,17 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 4,
-            "sessions": 5
+            "activeUsers": 2,
+            "sessions": 2
           },
           {
-            "label": "google / organic",
+            "label": "au.search.yahoo.com / referral",
             "activeUsers": 1,
+            "sessions": 1
+          },
+          {
+            "label": "(not set)",
+            "activeUsers": 0,
             "sessions": 3
           }
         ]
@@ -156,13 +166,18 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 4,
-            "sessions": 5
+            "activeUsers": 2,
+            "sessions": 4
+          },
+          {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
           },
           {
             "label": "google / organic",
-            "activeUsers": 1,
-            "sessions": 3
+            "activeUsers": 0,
+            "sessions": 1
           }
         ]
       },
@@ -170,26 +185,17 @@
         "status": "ok",
         "rows": [
           {
-            "path": "/",
-            "title": "BA Medicale — Home",
+            "path": "/library.html",
+            "title": "Medical Library",
             "type": "Other public pages",
-            "activeUsers": 3,
-            "views": 5,
-            "eventCount": 11,
-            "engagement": 30
+            "activeUsers": 0,
+            "views": 2,
+            "eventCount": 4,
+            "engagement": null
           },
           {
-            "path": "/traffic.html",
-            "title": "BA Medicale Growth & Education Impact Dashboard",
-            "type": "Other public pages",
-            "activeUsers": 1,
-            "views": 3,
-            "eventCount": 7,
-            "engagement": 265
-          },
-          {
-            "path": "/articles/thyroid-cancer-four-main-types.html",
-            "title": "Thyroid Cancer: Understanding the Four Main Types, How They Spread, and Their Prognosis",
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
             "type": "Articles",
             "activeUsers": 1,
             "views": 1,
@@ -197,31 +203,31 @@
             "engagement": 0
           },
           {
-            "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
-            "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
-            "type": "Presentations",
+            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
+            "title": "Tumor vs Cancer: Understanding the Difference",
+            "type": "Articles",
             "activeUsers": 1,
             "views": 1,
-            "eventCount": 5,
-            "engagement": 0
+            "eventCount": 6,
+            "engagement": 91
           },
           {
-            "path": "/library.html",
-            "title": "Medical Library",
+            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
+            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
+            "type": "Articles",
+            "activeUsers": 0,
+            "views": 1,
+            "eventCount": 2,
+            "engagement": null
+          },
+          {
+            "path": "/",
+            "title": "BA Medicale — Home",
             "type": "Other public pages",
-            "activeUsers": 0,
+            "activeUsers": 1,
             "views": 1,
-            "eventCount": 2,
-            "engagement": null
-          },
-          {
-            "path": "/videos.html",
-            "title": "Medical Education Videos",
-            "type": "Videos",
-            "activeUsers": 0,
-            "views": 1,
-            "eventCount": 2,
-            "engagement": null
+            "eventCount": 3,
+            "engagement": 0
           }
         ]
       },
@@ -229,40 +235,34 @@
         "status": "ok",
         "rows": [
           {
-            "path": "/",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
+            "path": "/library.html",
+            "title": "Medical Library",
             "sessions": 2,
             "engagementRate": 0
           },
           {
-            "path": "/articles/thyroid-cancer-four-main-types.html",
-            "title": "Thyroid Cancer: Understanding the Four Main Types, How They Spread, and Their Prognosis",
+            "path": "/",
+            "title": "BA Medicale | Medical Education for Public & Professionals",
             "sessions": 1,
             "engagementRate": 0
           },
           {
-            "path": "/library.html",
-            "title": "Medical Library",
+            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
+            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "sessions": 1,
             "engagementRate": 0
           },
           {
-            "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
-            "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
             "sessions": 1,
             "engagementRate": 0
           },
           {
-            "path": "/traffic.html",
-            "title": "BA Medicale Growth & Education Impact Dashboard",
+            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
+            "title": "Tumor vs Cancer: Understanding the Difference",
             "sessions": 1,
             "engagementRate": 1
-          },
-          {
-            "path": "/videos.html",
-            "title": "Medical Education Videos",
-            "sessions": 1,
-            "engagementRate": 0
           }
         ]
       },
@@ -270,22 +270,16 @@
         "status": "ok",
         "rows": [
           {
+            "title": "Articles",
+            "activeUsers": 2,
+            "views": 3,
+            "engagement": 45.5
+          },
+          {
             "title": "Videos",
             "activeUsers": 0,
-            "views": 1,
+            "views": 0,
             "engagement": null
-          },
-          {
-            "title": "Articles",
-            "activeUsers": 1,
-            "views": 1,
-            "engagement": 0
-          },
-          {
-            "title": "Presentations",
-            "activeUsers": 1,
-            "views": 1,
-            "engagement": 0
           },
           {
             "title": "Case Reports",
@@ -295,6 +289,12 @@
           },
           {
             "title": "Seminars / Events",
+            "activeUsers": 0,
+            "views": 0,
+            "engagement": null
+          },
+          {
+            "title": "Presentations",
             "activeUsers": 0,
             "views": 0,
             "engagement": null
@@ -313,39 +313,39 @@
     },
     "7d": {
       "range": {
-        "startDate": "2026-11-23",
-        "endDate": "2026-11-29",
-        "previousStartDate": "2026-11-16",
-        "previousEndDate": "2026-11-22"
+        "startDate": "2026-11-24",
+        "endDate": "2026-11-30",
+        "previousStartDate": "2026-11-17",
+        "previousEndDate": "2026-11-23"
       },
-      "generatedAt": "2026-11-30T04:57:14.623Z",
+      "generatedAt": "2026-11-30T17:41:15.771Z",
       "summary": {
-        "activeUsers": 23,
+        "activeUsers": 22,
         "newUsers": 19,
-        "screenPageViews": 48,
-        "sessions": 36,
-        "engagedSessions": 14,
-        "userEngagementDuration": 1004,
-        "eventCount": 143,
+        "screenPageViews": 42,
+        "sessions": 34,
+        "engagedSessions": 11,
+        "userEngagementDuration": 1026,
+        "eventCount": 129,
         "keyEvents": 0,
         "totalUsers": 24,
-        "averageEngagementTimeSeconds": 43.6522,
-        "engagementRate": 0.3889,
-        "returningUsers": 5
+        "averageEngagementTimeSeconds": 46.6364,
+        "engagementRate": 0.3235,
+        "returningUsers": 4
       },
       "previous": {
-        "activeUsers": 24,
-        "newUsers": 21,
-        "screenPageViews": 45,
-        "sessions": 36,
-        "engagedSessions": 13,
-        "userEngagementDuration": 496,
-        "eventCount": 143,
+        "activeUsers": 26,
+        "newUsers": 22,
+        "screenPageViews": 49,
+        "sessions": 38,
+        "engagedSessions": 15,
+        "userEngagementDuration": 540,
+        "eventCount": 153,
         "keyEvents": 0,
-        "totalUsers": 26,
-        "averageEngagementTimeSeconds": 20.6667,
-        "engagementRate": 0.3611,
-        "returningUsers": 5
+        "totalUsers": 27,
+        "averageEngagementTimeSeconds": 20.7692,
+        "engagementRate": 0.3947,
+        "returningUsers": 6
       },
       "totals": {
         "status": "ok",
@@ -355,21 +355,6 @@
       "trend": {
         "status": "ok",
         "current": [
-          {
-            "date": "2026-11-23",
-            "activeUsers": 6,
-            "newUsers": 3,
-            "screenPageViews": 12,
-            "sessions": 8,
-            "engagedSessions": 4,
-            "userEngagementDuration": 69,
-            "eventCount": 33,
-            "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 11.5,
-            "engagementRate": 0.5,
-            "returningUsers": 3
-          },
           {
             "date": "2026-11-24",
             "activeUsers": 4,
@@ -459,23 +444,24 @@
             "averageEngagementTimeSeconds": 71,
             "engagementRate": 0.125,
             "returningUsers": 2
+          },
+          {
+            "date": "2026-11-30",
+            "activeUsers": 3,
+            "newUsers": 3,
+            "screenPageViews": 6,
+            "sessions": 6,
+            "engagedSessions": 1,
+            "userEngagementDuration": 91,
+            "eventCount": 19,
+            "keyEvents": 0,
+            "totalUsers": 6,
+            "averageEngagementTimeSeconds": 30.3333,
+            "engagementRate": 0.1667,
+            "returningUsers": 0
           }
         ],
         "previous": [
-          {
-            "date": "2026-11-16",
-            "activeUsers": 3,
-            "newUsers": 2,
-            "screenPageViews": 8,
-            "sessions": 6,
-            "engagedSessions": 2,
-            "userEngagementDuration": 25,
-            "eventCount": 23,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 8.3333,
-            "engagementRate": 0.3333
-          },
           {
             "date": "2026-11-17",
             "activeUsers": 0,
@@ -559,6 +545,20 @@
             "totalUsers": 1,
             "averageEngagementTimeSeconds": 45,
             "engagementRate": 1
+          },
+          {
+            "date": "2026-11-23",
+            "activeUsers": 6,
+            "newUsers": 3,
+            "screenPageViews": 12,
+            "sessions": 8,
+            "engagedSessions": 4,
+            "userEngagementDuration": 69,
+            "eventCount": 33,
+            "keyEvents": 0,
+            "totalUsers": 6,
+            "averageEngagementTimeSeconds": 11.5,
+            "engagementRate": 0.5
           }
         ]
       },
@@ -572,8 +572,13 @@
           },
           {
             "label": "Returning",
-            "activeUsers": 5,
-            "sessions": 9
+            "activeUsers": 4,
+            "sessions": 4
+          },
+          {
+            "label": "Unclassified",
+            "activeUsers": 0,
+            "sessions": 3
           },
           {
             "label": "Unclassified",
@@ -595,8 +600,8 @@
           },
           {
             "label": "Organic Search",
-            "activeUsers": 9,
-            "sessions": 14
+            "activeUsers": 8,
+            "sessions": 12
           }
         ]
       },
@@ -605,13 +610,13 @@
         "rows": [
           {
             "label": "desktop",
-            "activeUsers": 17,
-            "sessions": 26
+            "activeUsers": 15,
+            "sessions": 22
           },
           {
             "label": "mobile",
-            "activeUsers": 6,
-            "sessions": 10
+            "activeUsers": 7,
+            "sessions": 12
           }
         ]
       },
@@ -620,13 +625,13 @@
         "rows": [
           {
             "label": "Indonesia",
-            "activeUsers": 8,
-            "sessions": 19
+            "activeUsers": 6,
+            "sessions": 16
           },
           {
             "label": "United States",
-            "activeUsers": 7,
-            "sessions": 7
+            "activeUsers": 6,
+            "sessions": 6
           }
         ]
       },
@@ -636,12 +641,22 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 14,
-            "sessions": 22
+            "sessions": 20
           },
           {
             "label": "google / organic",
-            "activeUsers": 9,
-            "sessions": 14
+            "activeUsers": 7,
+            "sessions": 10
+          },
+          {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
+            "label": "(not set)",
+            "activeUsers": 0,
+            "sessions": 3
           }
         ]
       },
@@ -655,8 +670,13 @@
           },
           {
             "label": "google / organic",
-            "activeUsers": 9,
-            "sessions": 14
+            "activeUsers": 7,
+            "sessions": 11
+          },
+          {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
           }
         ]
       },
@@ -667,46 +687,55 @@
             "path": "/",
             "title": "BA Medicale — Home",
             "type": "Other public pages",
-            "activeUsers": 12,
-            "views": 14,
-            "eventCount": 41,
-            "engagement": 10.4167
+            "activeUsers": 9,
+            "views": 11,
+            "eventCount": 29,
+            "engagement": 11.2222
           },
           {
             "path": "/library.html",
             "title": "Medical Library",
             "type": "Other public pages",
-            "activeUsers": 3,
-            "views": 11,
-            "eventCount": 21,
-            "engagement": 15.6667
+            "activeUsers": 2,
+            "views": 9,
+            "eventCount": 18,
+            "engagement": 2
           },
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "type": "Articles",
-            "activeUsers": 4,
+            "activeUsers": 3,
             "views": 7,
-            "eventCount": 29,
-            "engagement": 54
-          },
-          {
-            "path": "/traffic.html",
-            "title": "BA Medicale Growth & Education Impact Dashboard",
-            "type": "Other public pages",
-            "activeUsers": 2,
-            "views": 5,
-            "eventCount": 13,
-            "engagement": 133.5
+            "eventCount": 27,
+            "engagement": 72
           },
           {
             "path": "/videos.html",
             "title": "Medical Education Videos",
             "type": "Videos",
             "activeUsers": 2,
-            "views": 5,
-            "eventCount": 10,
+            "views": 4,
+            "eventCount": 9,
             "engagement": 11.5
+          },
+          {
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "type": "Articles",
+            "activeUsers": 3,
+            "views": 3,
+            "eventCount": 14,
+            "engagement": 8.6667
+          },
+          {
+            "path": "/traffic.html",
+            "title": "BA Medicale Growth & Education Impact Dashboard",
+            "type": "Other public pages",
+            "activeUsers": 1,
+            "views": 3,
+            "eventCount": 7,
+            "engagement": 265
           },
           {
             "path": "/articles/thyroid-cancer-four-main-types.html",
@@ -718,22 +747,13 @@
             "engagement": 150
           },
           {
-            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
-            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
+            "title": "Tumor vs Cancer: Understanding the Difference",
             "type": "Articles",
             "activeUsers": 2,
             "views": 2,
             "eventCount": 10,
-            "engagement": 13
-          },
-          {
-            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
-            "title": "Tumor vs Cancer: Understanding the Difference",
-            "type": "Articles",
-            "activeUsers": 1,
-            "views": 1,
-            "eventCount": 4,
-            "engagement": 0
+            "engagement": 45.5
           },
           {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
@@ -750,16 +770,16 @@
         "status": "ok",
         "rows": [
           {
-            "path": "/",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 9,
-            "engagementRate": 0
-          },
-          {
             "path": "/library.html",
             "title": "Medical Library",
             "sessions": 8,
-            "engagementRate": 0.5
+            "engagementRate": 0.25
+          },
+          {
+            "path": "/",
+            "title": "BA Medicale | Medical Education for Public & Professionals",
+            "sessions": 7,
+            "engagementRate": 0
           },
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
@@ -768,22 +788,22 @@
             "engagementRate": 0.4286
           },
           {
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "sessions": 3,
+            "engagementRate": 0.6667
+          },
+          {
             "path": "/articles/thyroid-cancer-four-main-types.html",
             "title": "Thyroid Cancer: Understanding the Four Main Types, How They Spread, and Their Prognosis",
             "sessions": 2,
             "engagementRate": 0.5
           },
           {
-            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
-            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
+            "title": "Tumor vs Cancer: Understanding the Difference",
             "sessions": 2,
-            "engagementRate": 1
-          },
-          {
-            "path": "/traffic.html",
-            "title": "BA Medicale Growth & Education Impact Dashboard",
-            "sessions": 2,
-            "engagementRate": 1
+            "engagementRate": 0.5
           },
           {
             "path": "/videos.html",
@@ -792,22 +812,16 @@
             "engagementRate": 0.5
           },
           {
-            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
-            "title": "Tumor vs Cancer: Understanding the Difference",
-            "sessions": 1,
-            "engagementRate": 0
-          },
-          {
-            "path": "/index.html",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 1,
-            "engagementRate": 1
-          },
-          {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
             "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
             "sessions": 1,
             "engagementRate": 0
+          },
+          {
+            "path": "/traffic.html",
+            "title": "BA Medicale Growth & Education Impact Dashboard",
+            "sessions": 1,
+            "engagementRate": 1
           }
         ]
       },
@@ -816,14 +830,14 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 9,
-            "views": 12,
-            "engagement": 60.2222
+            "activeUsers": 10,
+            "views": 14,
+            "engagement": 63.3
           },
           {
             "title": "Videos",
             "activeUsers": 2,
-            "views": 5,
+            "views": 4,
             "engagement": 11.5
           },
           {
@@ -858,38 +872,38 @@
     },
     "28d": {
       "range": {
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-29",
-        "previousStartDate": "2026-10-05",
-        "previousEndDate": "2026-11-01"
+        "startDate": "2026-11-03",
+        "endDate": "2026-11-30",
+        "previousStartDate": "2026-10-06",
+        "previousEndDate": "2026-11-02"
       },
-      "generatedAt": "2026-11-30T04:57:14.623Z",
+      "generatedAt": "2026-11-30T17:41:15.771Z",
       "summary": {
-        "activeUsers": 103,
-        "newUsers": 97,
-        "screenPageViews": 199,
-        "sessions": 157,
-        "engagedSessions": 57,
-        "userEngagementDuration": 3157,
-        "eventCount": 640,
+        "activeUsers": 102,
+        "newUsers": 96,
+        "screenPageViews": 194,
+        "sessions": 156,
+        "engagedSessions": 55,
+        "userEngagementDuration": 3023,
+        "eventCount": 618,
         "keyEvents": 0,
-        "totalUsers": 103,
-        "averageEngagementTimeSeconds": 30.6505,
-        "engagementRate": 0.3631,
+        "totalUsers": 102,
+        "averageEngagementTimeSeconds": 29.6373,
+        "engagementRate": 0.3526,
         "returningUsers": 14
       },
       "previous": {
-        "activeUsers": 89,
-        "newUsers": 81,
-        "screenPageViews": 361,
-        "sessions": 173,
+        "activeUsers": 93,
+        "newUsers": 85,
+        "screenPageViews": 357,
+        "sessions": 174,
         "engagedSessions": 79,
-        "userEngagementDuration": 8605,
-        "eventCount": 1081,
+        "userEngagementDuration": 8727,
+        "eventCount": 1085,
         "keyEvents": 0,
-        "totalUsers": 92,
-        "averageEngagementTimeSeconds": 96.6854,
-        "engagementRate": 0.4566,
+        "totalUsers": 95,
+        "averageEngagementTimeSeconds": 93.8387,
+        "engagementRate": 0.454,
         "returningUsers": 22
       },
       "totals": {
@@ -900,21 +914,6 @@
       "trend": {
         "status": "ok",
         "current": [
-          {
-            "date": "2026-11-02",
-            "activeUsers": 5,
-            "newUsers": 4,
-            "screenPageViews": 11,
-            "sessions": 7,
-            "engagedSessions": 3,
-            "userEngagementDuration": 225,
-            "eventCount": 41,
-            "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 45,
-            "engagementRate": 0.4286,
-            "returningUsers": 1
-          },
           {
             "date": "2026-11-03",
             "activeUsers": 7,
@@ -1319,23 +1318,24 @@
             "averageEngagementTimeSeconds": 71,
             "engagementRate": 0.125,
             "returningUsers": 2
+          },
+          {
+            "date": "2026-11-30",
+            "activeUsers": 3,
+            "newUsers": 3,
+            "screenPageViews": 6,
+            "sessions": 6,
+            "engagedSessions": 1,
+            "userEngagementDuration": 91,
+            "eventCount": 19,
+            "keyEvents": 0,
+            "totalUsers": 6,
+            "averageEngagementTimeSeconds": 30.3333,
+            "engagementRate": 0.1667,
+            "returningUsers": 0
           }
         ],
         "previous": [
-          {
-            "date": "2026-10-05",
-            "activeUsers": 3,
-            "newUsers": 0,
-            "screenPageViews": 15,
-            "sessions": 6,
-            "engagedSessions": 3,
-            "userEngagementDuration": 103,
-            "eventCount": 37,
-            "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 34.3333,
-            "engagementRate": 0.5
-          },
           {
             "date": "2026-10-06",
             "activeUsers": 8,
@@ -1713,6 +1713,20 @@
             "totalUsers": 2,
             "averageEngagementTimeSeconds": 23.5,
             "engagementRate": 1
+          },
+          {
+            "date": "2026-11-02",
+            "activeUsers": 5,
+            "newUsers": 4,
+            "screenPageViews": 11,
+            "sessions": 7,
+            "engagedSessions": 3,
+            "userEngagementDuration": 225,
+            "eventCount": 41,
+            "keyEvents": 0,
+            "totalUsers": 6,
+            "averageEngagementTimeSeconds": 45,
+            "engagementRate": 0.4286
           }
         ]
       },
@@ -1721,18 +1735,23 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 97,
-            "sessions": 97
+            "activeUsers": 96,
+            "sessions": 96
           },
           {
             "label": "Returning",
             "activeUsers": 14,
-            "sessions": 38
+            "sessions": 36
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 22
+            "sessions": 3
+          },
+          {
+            "label": "Unclassified",
+            "activeUsers": 0,
+            "sessions": 21
           }
         ]
       },
@@ -1750,12 +1769,12 @@
           {
             "label": "Organic Search",
             "activeUsers": 40,
-            "sessions": 69
+            "sessions": 70
           },
           {
             "label": "Organic Social",
-            "activeUsers": 6,
-            "sessions": 6
+            "activeUsers": 4,
+            "sessions": 4
           },
           {
             "label": "Unassigned",
@@ -1770,11 +1789,11 @@
           {
             "label": "desktop",
             "activeUsers": 80,
-            "sessions": 122
+            "sessions": 121
           },
           {
             "label": "mobile",
-            "activeUsers": 23,
+            "activeUsers": 22,
             "sessions": 35
           }
         ]
@@ -1784,18 +1803,18 @@
         "rows": [
           {
             "label": "Indonesia",
-            "activeUsers": 39,
-            "sessions": 89
+            "activeUsers": 37,
+            "sessions": 87
           },
           {
             "label": "United States",
-            "activeUsers": 34,
-            "sessions": 35
+            "activeUsers": 33,
+            "sessions": 34
           },
           {
             "label": "China",
-            "activeUsers": 8,
-            "sessions": 8
+            "activeUsers": 9,
+            "sessions": 9
           }
         ]
       },
@@ -1804,21 +1823,16 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 57,
-            "sessions": 82
+            "activeUsers": 58,
+            "sessions": 80
           },
           {
             "label": "google / organic",
-            "activeUsers": 37,
-            "sessions": 66
+            "activeUsers": 36,
+            "sessions": 65
           },
           {
             "label": "bing / organic",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
-            "label": "m.facebook.com / referral",
             "activeUsers": 3,
             "sessions": 3
           },
@@ -1828,9 +1842,24 @@
             "sessions": 2
           },
           {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
             "label": "l.instagram.com / referral",
             "activeUsers": 1,
             "sessions": 1
+          },
+          {
+            "label": "m.facebook.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
+            "label": "(not set)",
+            "activeUsers": 0,
+            "sessions": 3
           }
         ]
       },
@@ -1844,16 +1873,11 @@
           },
           {
             "label": "google / organic",
-            "activeUsers": 37,
+            "activeUsers": 36,
             "sessions": 66
           },
           {
             "label": "bing / organic",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
-            "label": "m.facebook.com / referral",
             "activeUsers": 3,
             "sessions": 3
           },
@@ -1868,7 +1892,17 @@
             "sessions": 1
           },
           {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
             "label": "l.instagram.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
+            "label": "m.facebook.com / referral",
             "activeUsers": 1,
             "sessions": 1
           }
@@ -1881,28 +1915,28 @@
             "path": "/",
             "title": "BA Medicale — Home",
             "type": "Other public pages",
-            "activeUsers": 35,
+            "activeUsers": 36,
             "views": 55,
-            "eventCount": 153,
-            "engagement": 11.8857
+            "eventCount": 154,
+            "engagement": 11.5556
           },
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "type": "Articles",
-            "activeUsers": 36,
-            "views": 47,
-            "eventCount": 210,
-            "engagement": 31.4722
+            "activeUsers": 33,
+            "views": 45,
+            "eventCount": 197,
+            "engagement": 29.2727
           },
           {
             "path": "/library.html",
             "title": "Medical Library",
             "type": "Other public pages",
-            "activeUsers": 8,
+            "activeUsers": 7,
             "views": 25,
-            "eventCount": 58,
-            "engagement": 13.875
+            "eventCount": 57,
+            "engagement": 11.4286
           },
           {
             "path": "/videos.html",
@@ -1932,13 +1966,13 @@
             "engagement": 65
           },
           {
-            "path": "/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html",
-            "title": "Front-of-Pack ‘Nutri-Level’ Labeling for Metabolic Disease Prevention",
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
             "type": "Articles",
             "activeUsers": 4,
-            "views": 6,
-            "eventCount": 22,
-            "engagement": 5.5
+            "views": 4,
+            "eventCount": 18,
+            "engagement": 26
           },
           {
             "path": "/articles/targeted-oncology-anti-egfr-therapeutics.html",
@@ -1950,22 +1984,13 @@
             "engagement": 33.5
           },
           {
-            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
-            "title": "Thyroid Cancer Staging & Risk Stratification",
-            "type": "Articles",
-            "activeUsers": 3,
-            "views": 3,
-            "eventCount": 14,
-            "engagement": 34.6667
-          },
-          {
             "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
             "title": "Tumor vs Cancer: Understanding the Difference",
             "type": "Articles",
             "activeUsers": 3,
             "views": 3,
-            "eventCount": 11,
-            "engagement": 2
+            "eventCount": 13,
+            "engagement": 30.3333
           },
           {
             "path": "/clinical.html",
@@ -2002,6 +2027,15 @@
             "views": 3,
             "eventCount": 6,
             "engagement": 9.6667
+          },
+          {
+            "path": "/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html",
+            "title": "Front-of-Pack ‘Nutri-Level’ Labeling for Metabolic Disease Prevention",
+            "type": "Articles",
+            "activeUsers": 2,
+            "views": 2,
+            "eventCount": 7,
+            "engagement": 0.5
           },
           {
             "path": "/articles/thyroid-cancer-four-main-types.html",
@@ -2092,8 +2126,8 @@
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "sessions": 44,
-            "engagementRate": 0.5227
+            "sessions": 42,
+            "engagementRate": 0.4762
           },
           {
             "path": "/",
@@ -2104,8 +2138,8 @@
           {
             "path": "/library.html",
             "title": "Medical Library",
-            "sessions": 16,
-            "engagementRate": 0.3125
+            "sessions": 18,
+            "engagementRate": 0.2778
           },
           {
             "path": "/videos.html",
@@ -2118,12 +2152,6 @@
             "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
             "sessions": 6,
             "engagementRate": 0.6667
-          },
-          {
-            "path": "/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html",
-            "title": "Front-of-Pack ‘Nutri-Level’ Labeling for Metabolic Disease Prevention",
-            "sessions": 5,
-            "engagementRate": 0
           },
           {
             "path": "/index.html",
@@ -2144,6 +2172,18 @@
             "engagementRate": 0.6667
           },
           {
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "sessions": 3,
+            "engagementRate": 0.6667
+          },
+          {
+            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
+            "title": "Tumor vs Cancer: Understanding the Difference",
+            "sessions": 3,
+            "engagementRate": 0.3333
+          },
+          {
             "path": "/events/management-thyroid-nodules-2026.html",
             "title": "Management of Thyroid Nodules — How to Make a Good Diagnosis?",
             "sessions": 3,
@@ -2156,22 +2196,16 @@
             "engagementRate": 0
           },
           {
+            "path": "/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html",
+            "title": "Front-of-Pack ‘Nutri-Level’ Labeling for Metabolic Disease Prevention",
+            "sessions": 2,
+            "engagementRate": 0
+          },
+          {
             "path": "/articles/thyroid-cancer-four-main-types.html",
             "title": "Thyroid Cancer: Understanding the Four Main Types, How They Spread, and Their Prognosis",
             "sessions": 2,
             "engagementRate": 0.5
-          },
-          {
-            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
-            "title": "Thyroid Cancer Staging & Risk Stratification",
-            "sessions": 2,
-            "engagementRate": 1
-          },
-          {
-            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
-            "title": "Tumor vs Cancer: Understanding the Difference",
-            "sessions": 2,
-            "engagementRate": 0
           },
           {
             "path": "/clinical.html",
@@ -2222,9 +2256,9 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 47,
-            "views": 65,
-            "engagement": 34.7234
+            "activeUsers": 45,
+            "views": 60,
+            "engagement": 33.9778
           },
           {
             "title": "Videos",
@@ -2262,40 +2296,41 @@
         "status": "passed"
       }
     },
-    "mtd": {
+    "mtd": null,
+    "monthly": {
       "range": {
         "startDate": "2026-11-01",
-        "endDate": "2026-11-29",
+        "endDate": "2026-11-30",
         "previousStartDate": "2026-10-01",
-        "previousEndDate": "2026-10-29"
+        "previousEndDate": "2026-10-31"
       },
-      "generatedAt": "2026-11-30T04:57:14.623Z",
+      "generatedAt": "2026-11-30T17:41:15.771Z",
       "summary": {
-        "activeUsers": 105,
-        "newUsers": 99,
-        "screenPageViews": 203,
-        "sessions": 159,
-        "engagedSessions": 59,
-        "userEngagementDuration": 3204,
-        "eventCount": 655,
+        "activeUsers": 108,
+        "newUsers": 102,
+        "screenPageViews": 209,
+        "sessions": 165,
+        "engagedSessions": 60,
+        "userEngagementDuration": 3295,
+        "eventCount": 674,
         "keyEvents": 0,
-        "totalUsers": 105,
-        "averageEngagementTimeSeconds": 30.5143,
-        "engagementRate": 0.3711,
+        "totalUsers": 108,
+        "averageEngagementTimeSeconds": 30.5093,
+        "engagementRate": 0.3636,
         "returningUsers": 14
       },
       "previous": {
-        "activeUsers": 86,
-        "newUsers": 78,
-        "screenPageViews": 376,
-        "sessions": 181,
-        "engagedSessions": 80,
-        "userEngagementDuration": 8692,
-        "eventCount": 1101,
+        "activeUsers": 90,
+        "newUsers": 82,
+        "screenPageViews": 382,
+        "sessions": 186,
+        "engagedSessions": 84,
+        "userEngagementDuration": 8760,
+        "eventCount": 1121,
         "keyEvents": 0,
-        "totalUsers": 89,
-        "averageEngagementTimeSeconds": 101.0698,
-        "engagementRate": 0.442,
+        "totalUsers": 93,
+        "averageEngagementTimeSeconds": 97.3333,
+        "engagementRate": 0.4516,
         "returningUsers": 23
       },
       "totals": {
@@ -2740,6 +2775,21 @@
             "averageEngagementTimeSeconds": 71,
             "engagementRate": 0.125,
             "returningUsers": 2
+          },
+          {
+            "date": "2026-11-30",
+            "activeUsers": 3,
+            "newUsers": 3,
+            "screenPageViews": 6,
+            "sessions": 6,
+            "engagedSessions": 1,
+            "userEngagementDuration": 91,
+            "eventCount": 19,
+            "keyEvents": 0,
+            "totalUsers": 6,
+            "averageEngagementTimeSeconds": 30.3333,
+            "engagementRate": 0.1667,
+            "returningUsers": 0
           }
         ],
         "previous": [
@@ -3148,6 +3198,34 @@
             "totalUsers": 5,
             "averageEngagementTimeSeconds": 8.6667,
             "engagementRate": 0.2
+          },
+          {
+            "date": "2026-10-30",
+            "activeUsers": 4,
+            "newUsers": 4,
+            "screenPageViews": 6,
+            "sessions": 5,
+            "engagedSessions": 4,
+            "userEngagementDuration": 68,
+            "eventCount": 20,
+            "keyEvents": 0,
+            "totalUsers": 5,
+            "averageEngagementTimeSeconds": 17,
+            "engagementRate": 0.8
+          },
+          {
+            "date": "2026-10-31",
+            "activeUsers": 0,
+            "newUsers": 0,
+            "screenPageViews": 0,
+            "sessions": 0,
+            "engagedSessions": 0,
+            "userEngagementDuration": 0,
+            "eventCount": 0,
+            "keyEvents": 0,
+            "totalUsers": 0,
+            "averageEngagementTimeSeconds": null,
+            "engagementRate": null
           }
         ]
       },
@@ -3156,13 +3234,18 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 99,
-            "sessions": 99
+            "activeUsers": 102,
+            "sessions": 102
           },
           {
             "label": "Returning",
             "activeUsers": 14,
             "sessions": 38
+          },
+          {
+            "label": "Unclassified",
+            "activeUsers": 0,
+            "sessions": 3
           },
           {
             "label": "Unclassified",
@@ -3179,13 +3262,13 @@
         "rows": [
           {
             "label": "Direct",
-            "activeUsers": 57,
-            "sessions": 81
+            "activeUsers": 59,
+            "sessions": 85
           },
           {
             "label": "Organic Search",
-            "activeUsers": 42,
-            "sessions": 71
+            "activeUsers": 43,
+            "sessions": 73
           },
           {
             "label": "Organic Social",
@@ -3204,13 +3287,13 @@
         "rows": [
           {
             "label": "desktop",
-            "activeUsers": 81,
-            "sessions": 123
+            "activeUsers": 82,
+            "sessions": 126
           },
           {
             "label": "mobile",
-            "activeUsers": 24,
-            "sessions": 36
+            "activeUsers": 26,
+            "sessions": 39
           }
         ]
       },
@@ -3220,7 +3303,7 @@
           {
             "label": "Indonesia",
             "activeUsers": 40,
-            "sessions": 90
+            "sessions": 93
           },
           {
             "label": "United States",
@@ -3229,8 +3312,8 @@
           },
           {
             "label": "China",
-            "activeUsers": 8,
-            "sessions": 8
+            "activeUsers": 9,
+            "sessions": 9
           }
         ]
       },
@@ -3239,8 +3322,8 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 57,
-            "sessions": 82
+            "activeUsers": 59,
+            "sessions": 84
           },
           {
             "label": "google / organic",
@@ -3263,9 +3346,19 @@
             "sessions": 2
           },
           {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
             "label": "l.instagram.com / referral",
             "activeUsers": 1,
             "sessions": 1
+          },
+          {
+            "label": "(not set)",
+            "activeUsers": 0,
+            "sessions": 3
           }
         ]
       },
@@ -3274,13 +3367,13 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 57,
-            "sessions": 81
+            "activeUsers": 59,
+            "sessions": 85
           },
           {
             "label": "google / organic",
             "activeUsers": 39,
-            "sessions": 68
+            "sessions": 69
           },
           {
             "label": "bing / organic",
@@ -3303,6 +3396,11 @@
             "sessions": 1
           },
           {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
             "label": "l.instagram.com / referral",
             "activeUsers": 1,
             "sessions": 1
@@ -3316,18 +3414,18 @@
             "path": "/",
             "title": "BA Medicale — Home",
             "type": "Other public pages",
-            "activeUsers": 36,
-            "views": 57,
-            "eventCount": 159,
-            "engagement": 11.7222
+            "activeUsers": 37,
+            "views": 58,
+            "eventCount": 162,
+            "engagement": 11.4054
           },
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "type": "Articles",
             "activeUsers": 37,
-            "views": 49,
-            "eventCount": 219,
+            "views": 50,
+            "eventCount": 221,
             "engagement": 31.7297
           },
           {
@@ -3335,8 +3433,8 @@
             "title": "Medical Library",
             "type": "Other public pages",
             "activeUsers": 8,
-            "views": 25,
-            "eventCount": 58,
+            "views": 27,
+            "eventCount": 62,
             "engagement": 13.875
           },
           {
@@ -3376,6 +3474,24 @@
             "engagement": 5.5
           },
           {
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "type": "Articles",
+            "activeUsers": 4,
+            "views": 4,
+            "eventCount": 18,
+            "engagement": 26
+          },
+          {
+            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
+            "title": "Tumor vs Cancer: Understanding the Difference",
+            "type": "Articles",
+            "activeUsers": 4,
+            "views": 4,
+            "eventCount": 17,
+            "engagement": 24.25
+          },
+          {
             "path": "/articles/targeted-oncology-anti-egfr-therapeutics.html",
             "title": "TARGETED ONCOLOGY: ANTI-EGFR THERAPEUTICS",
             "type": "Articles",
@@ -3383,24 +3499,6 @@
             "views": 4,
             "eventCount": 14,
             "engagement": 33.5
-          },
-          {
-            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
-            "title": "Thyroid Cancer Staging & Risk Stratification",
-            "type": "Articles",
-            "activeUsers": 3,
-            "views": 3,
-            "eventCount": 14,
-            "engagement": 34.6667
-          },
-          {
-            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
-            "title": "Tumor vs Cancer: Understanding the Difference",
-            "type": "Articles",
-            "activeUsers": 3,
-            "views": 3,
-            "eventCount": 11,
-            "engagement": 2
           },
           {
             "path": "/clinical.html",
@@ -3527,20 +3625,20 @@
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "sessions": 45,
-            "engagementRate": 0.5333
+            "sessions": 46,
+            "engagementRate": 0.5217
           },
           {
             "path": "/",
             "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 36,
-            "engagementRate": 0.1944
+            "sessions": 37,
+            "engagementRate": 0.1892
           },
           {
             "path": "/library.html",
             "title": "Medical Library",
-            "sessions": 16,
-            "engagementRate": 0.3125
+            "sessions": 18,
+            "engagementRate": 0.2778
           },
           {
             "path": "/videos.html",
@@ -3579,6 +3677,18 @@
             "engagementRate": 0.6667
           },
           {
+            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
+            "title": "Thyroid Cancer Staging & Risk Stratification",
+            "sessions": 3,
+            "engagementRate": 0.6667
+          },
+          {
+            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
+            "title": "Tumor vs Cancer: Understanding the Difference",
+            "sessions": 3,
+            "engagementRate": 0.3333
+          },
+          {
             "path": "/events/management-thyroid-nodules-2026.html",
             "title": "Management of Thyroid Nodules — How to Make a Good Diagnosis?",
             "sessions": 3,
@@ -3595,18 +3705,6 @@
             "title": "Thyroid Cancer: Understanding the Four Main Types, How They Spread, and Their Prognosis",
             "sessions": 2,
             "engagementRate": 0.5
-          },
-          {
-            "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
-            "title": "Thyroid Cancer Staging & Risk Stratification",
-            "sessions": 2,
-            "engagementRate": 1
-          },
-          {
-            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
-            "title": "Tumor vs Cancer: Understanding the Difference",
-            "sessions": 2,
-            "engagementRate": 0
           },
           {
             "path": "/clinical.html",
@@ -3657,9 +3755,9 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 48,
-            "views": 67,
-            "engagement": 34.8542
+            "activeUsers": 50,
+            "views": 70,
+            "engagement": 35.28
           },
           {
             "title": "Videos",
@@ -3690,1505 +3788,6 @@
             "activeUsers": 0,
             "views": 0,
             "engagement": null
-          }
-        ]
-      },
-      "reconciliation": {
-        "status": "passed"
-      }
-    },
-    "monthly": {
-      "range": {
-        "startDate": "2026-10-01",
-        "endDate": "2026-10-31",
-        "previousStartDate": "2026-09-01",
-        "previousEndDate": "2026-09-30"
-      },
-      "generatedAt": "2026-11-30T04:57:14.623Z",
-      "summary": {
-        "activeUsers": 90,
-        "newUsers": 82,
-        "screenPageViews": 382,
-        "sessions": 186,
-        "engagedSessions": 84,
-        "userEngagementDuration": 8760,
-        "eventCount": 1121,
-        "keyEvents": 0,
-        "totalUsers": 93,
-        "averageEngagementTimeSeconds": 97.3333,
-        "engagementRate": 0.4516,
-        "returningUsers": 23
-      },
-      "previous": {
-        "activeUsers": 225,
-        "newUsers": 218,
-        "screenPageViews": 1420,
-        "sessions": 484,
-        "engagedSessions": 295,
-        "userEngagementDuration": 29407,
-        "eventCount": 4113,
-        "keyEvents": 0,
-        "totalUsers": 227,
-        "averageEngagementTimeSeconds": 130.6978,
-        "engagementRate": 0.6095,
-        "returningUsers": 50
-      },
-      "totals": {
-        "status": "ok",
-        "thresholded": false,
-        "sampled": false
-      },
-      "trend": {
-        "status": "ok",
-        "current": [
-          {
-            "date": "2026-10-01",
-            "activeUsers": 0,
-            "newUsers": 0,
-            "screenPageViews": 2,
-            "sessions": 2,
-            "engagedSessions": 0,
-            "userEngagementDuration": 0,
-            "eventCount": 4,
-            "keyEvents": 0,
-            "totalUsers": 2,
-            "averageEngagementTimeSeconds": null,
-            "engagementRate": 0,
-            "returningUsers": 0
-          },
-          {
-            "date": "2026-10-02",
-            "activeUsers": 2,
-            "newUsers": 1,
-            "screenPageViews": 10,
-            "sessions": 6,
-            "engagedSessions": 1,
-            "userEngagementDuration": 91,
-            "eventCount": 23,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 45.5,
-            "engagementRate": 0.1667,
-            "returningUsers": 2
-          },
-          {
-            "date": "2026-10-03",
-            "activeUsers": 3,
-            "newUsers": 2,
-            "screenPageViews": 10,
-            "sessions": 5,
-            "engagedSessions": 5,
-            "userEngagementDuration": 91,
-            "eventCount": 21,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 30.3333,
-            "engagementRate": 1,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-04",
-            "activeUsers": 1,
-            "newUsers": 0,
-            "screenPageViews": 3,
-            "sessions": 2,
-            "engagedSessions": 1,
-            "userEngagementDuration": 20,
-            "eventCount": 7,
-            "keyEvents": 0,
-            "totalUsers": 2,
-            "averageEngagementTimeSeconds": 20,
-            "engagementRate": 0.5,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-05",
-            "activeUsers": 3,
-            "newUsers": 0,
-            "screenPageViews": 15,
-            "sessions": 6,
-            "engagedSessions": 3,
-            "userEngagementDuration": 103,
-            "eventCount": 37,
-            "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 34.3333,
-            "engagementRate": 0.5,
-            "returningUsers": 3
-          },
-          {
-            "date": "2026-10-06",
-            "activeUsers": 8,
-            "newUsers": 4,
-            "screenPageViews": 70,
-            "sessions": 14,
-            "engagedSessions": 8,
-            "userEngagementDuration": 1399,
-            "eventCount": 209,
-            "keyEvents": 0,
-            "totalUsers": 8,
-            "averageEngagementTimeSeconds": 174.875,
-            "engagementRate": 0.5714,
-            "returningUsers": 4
-          },
-          {
-            "date": "2026-10-07",
-            "activeUsers": 3,
-            "newUsers": 0,
-            "screenPageViews": 7,
-            "sessions": 6,
-            "engagedSessions": 2,
-            "userEngagementDuration": 15,
-            "eventCount": 23,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 5,
-            "engagementRate": 0.3333,
-            "returningUsers": 3
-          },
-          {
-            "date": "2026-10-08",
-            "activeUsers": 2,
-            "newUsers": 2,
-            "screenPageViews": 13,
-            "sessions": 4,
-            "engagedSessions": 1,
-            "userEngagementDuration": 274,
-            "eventCount": 38,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 137,
-            "engagementRate": 0.25,
-            "returningUsers": 0
-          },
-          {
-            "date": "2026-10-09",
-            "activeUsers": 3,
-            "newUsers": 2,
-            "screenPageViews": 13,
-            "sessions": 4,
-            "engagedSessions": 1,
-            "userEngagementDuration": 601,
-            "eventCount": 39,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 200.3333,
-            "engagementRate": 0.25,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-10",
-            "activeUsers": 1,
-            "newUsers": 1,
-            "screenPageViews": 1,
-            "sessions": 1,
-            "engagedSessions": 0,
-            "userEngagementDuration": 0,
-            "eventCount": 3,
-            "keyEvents": 0,
-            "totalUsers": 1,
-            "averageEngagementTimeSeconds": 0,
-            "engagementRate": 0,
-            "returningUsers": 0
-          },
-          {
-            "date": "2026-10-11",
-            "activeUsers": 0,
-            "newUsers": 0,
-            "screenPageViews": 0,
-            "sessions": 0,
-            "engagedSessions": 0,
-            "userEngagementDuration": 0,
-            "eventCount": 0,
-            "keyEvents": 0,
-            "totalUsers": 0,
-            "averageEngagementTimeSeconds": null,
-            "engagementRate": null,
-            "returningUsers": 0
-          },
-          {
-            "date": "2026-10-12",
-            "activeUsers": 4,
-            "newUsers": 3,
-            "screenPageViews": 9,
-            "sessions": 6,
-            "engagedSessions": 3,
-            "userEngagementDuration": 327,
-            "eventCount": 32,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 81.75,
-            "engagementRate": 0.5,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-13",
-            "activeUsers": 4,
-            "newUsers": 0,
-            "screenPageViews": 7,
-            "sessions": 6,
-            "engagedSessions": 3,
-            "userEngagementDuration": 107,
-            "eventCount": 24,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 26.75,
-            "engagementRate": 0.5,
-            "returningUsers": 4
-          },
-          {
-            "date": "2026-10-14",
-            "activeUsers": 10,
-            "newUsers": 8,
-            "screenPageViews": 27,
-            "sessions": 11,
-            "engagedSessions": 4,
-            "userEngagementDuration": 302,
-            "eventCount": 92,
-            "keyEvents": 0,
-            "totalUsers": 11,
-            "averageEngagementTimeSeconds": 30.2,
-            "engagementRate": 0.3636,
-            "returningUsers": 2
-          },
-          {
-            "date": "2026-10-15",
-            "activeUsers": 5,
-            "newUsers": 4,
-            "screenPageViews": 16,
-            "sessions": 13,
-            "engagedSessions": 4,
-            "userEngagementDuration": 107,
-            "eventCount": 43,
-            "keyEvents": 0,
-            "totalUsers": 8,
-            "averageEngagementTimeSeconds": 21.4,
-            "engagementRate": 0.3077,
-            "returningUsers": 2
-          },
-          {
-            "date": "2026-10-16",
-            "activeUsers": 15,
-            "newUsers": 15,
-            "screenPageViews": 53,
-            "sessions": 25,
-            "engagedSessions": 13,
-            "userEngagementDuration": 532,
-            "eventCount": 129,
-            "keyEvents": 0,
-            "totalUsers": 18,
-            "averageEngagementTimeSeconds": 35.4667,
-            "engagementRate": 0.52,
-            "returningUsers": 3
-          },
-          {
-            "date": "2026-10-17",
-            "activeUsers": 4,
-            "newUsers": 3,
-            "screenPageViews": 7,
-            "sessions": 5,
-            "engagedSessions": 3,
-            "userEngagementDuration": 50,
-            "eventCount": 19,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 12.5,
-            "engagementRate": 0.6,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-18",
-            "activeUsers": 2,
-            "newUsers": 1,
-            "screenPageViews": 3,
-            "sessions": 3,
-            "engagedSessions": 2,
-            "userEngagementDuration": 29,
-            "eventCount": 10,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 14.5,
-            "engagementRate": 0.6667,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-19",
-            "activeUsers": 5,
-            "newUsers": 4,
-            "screenPageViews": 11,
-            "sessions": 7,
-            "engagedSessions": 2,
-            "userEngagementDuration": 270,
-            "eventCount": 34,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 54,
-            "engagementRate": 0.2857,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-20",
-            "activeUsers": 4,
-            "newUsers": 1,
-            "screenPageViews": 11,
-            "sessions": 4,
-            "engagedSessions": 4,
-            "userEngagementDuration": 504,
-            "eventCount": 32,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 126,
-            "engagementRate": 1,
-            "returningUsers": 3
-          },
-          {
-            "date": "2026-10-21",
-            "activeUsers": 7,
-            "newUsers": 4,
-            "screenPageViews": 20,
-            "sessions": 7,
-            "engagedSessions": 4,
-            "userEngagementDuration": 275,
-            "eventCount": 61,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 39.2857,
-            "engagementRate": 0.5714,
-            "returningUsers": 3
-          },
-          {
-            "date": "2026-10-22",
-            "activeUsers": 3,
-            "newUsers": 2,
-            "screenPageViews": 8,
-            "sessions": 6,
-            "engagedSessions": 2,
-            "userEngagementDuration": 16,
-            "eventCount": 24,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 5.3333,
-            "engagementRate": 0.3333,
-            "returningUsers": 3
-          },
-          {
-            "date": "2026-10-23",
-            "activeUsers": 8,
-            "newUsers": 6,
-            "screenPageViews": 11,
-            "sessions": 9,
-            "engagedSessions": 5,
-            "userEngagementDuration": 212,
-            "eventCount": 44,
-            "keyEvents": 0,
-            "totalUsers": 8,
-            "averageEngagementTimeSeconds": 26.5,
-            "engagementRate": 0.5556,
-            "returningUsers": 2
-          },
-          {
-            "date": "2026-10-24",
-            "activeUsers": 6,
-            "newUsers": 5,
-            "screenPageViews": 7,
-            "sessions": 6,
-            "engagedSessions": 2,
-            "userEngagementDuration": 332,
-            "eventCount": 29,
-            "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 55.3333,
-            "engagementRate": 0.3333,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-25",
-            "activeUsers": 5,
-            "newUsers": 4,
-            "screenPageViews": 24,
-            "sessions": 9,
-            "engagedSessions": 3,
-            "userEngagementDuration": 2505,
-            "eventCount": 68,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 501,
-            "engagementRate": 0.3333,
-            "returningUsers": 3
-          },
-          {
-            "date": "2026-10-26",
-            "activeUsers": 2,
-            "newUsers": 1,
-            "screenPageViews": 3,
-            "sessions": 3,
-            "engagedSessions": 1,
-            "userEngagementDuration": 34,
-            "eventCount": 11,
-            "keyEvents": 0,
-            "totalUsers": 2,
-            "averageEngagementTimeSeconds": 17,
-            "engagementRate": 0.3333,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-27",
-            "activeUsers": 1,
-            "newUsers": 0,
-            "screenPageViews": 5,
-            "sessions": 2,
-            "engagedSessions": 1,
-            "userEngagementDuration": 354,
-            "eventCount": 13,
-            "keyEvents": 0,
-            "totalUsers": 1,
-            "averageEngagementTimeSeconds": 354,
-            "engagementRate": 0.5,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-28",
-            "activeUsers": 3,
-            "newUsers": 3,
-            "screenPageViews": 3,
-            "sessions": 4,
-            "engagedSessions": 1,
-            "userEngagementDuration": 116,
-            "eventCount": 13,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 38.6667,
-            "engagementRate": 0.25,
-            "returningUsers": 0
-          },
-          {
-            "date": "2026-10-29",
-            "activeUsers": 3,
-            "newUsers": 2,
-            "screenPageViews": 7,
-            "sessions": 5,
-            "engagedSessions": 1,
-            "userEngagementDuration": 26,
-            "eventCount": 19,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 8.6667,
-            "engagementRate": 0.2,
-            "returningUsers": 1
-          },
-          {
-            "date": "2026-10-30",
-            "activeUsers": 4,
-            "newUsers": 4,
-            "screenPageViews": 6,
-            "sessions": 5,
-            "engagedSessions": 4,
-            "userEngagementDuration": 68,
-            "eventCount": 20,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 17,
-            "engagementRate": 0.8,
-            "returningUsers": 0
-          },
-          {
-            "date": "2026-10-31",
-            "activeUsers": 0,
-            "newUsers": 0,
-            "screenPageViews": 0,
-            "sessions": 0,
-            "engagedSessions": 0,
-            "userEngagementDuration": 0,
-            "eventCount": 0,
-            "keyEvents": 0,
-            "totalUsers": 0,
-            "averageEngagementTimeSeconds": null,
-            "engagementRate": null,
-            "returningUsers": 0
-          }
-        ],
-        "previous": [
-          {
-            "date": "2026-09-01",
-            "activeUsers": 6,
-            "newUsers": 3,
-            "screenPageViews": 115,
-            "sessions": 16,
-            "engagedSessions": 12,
-            "userEngagementDuration": 2560,
-            "eventCount": 289,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 426.6667,
-            "engagementRate": 0.75
-          },
-          {
-            "date": "2026-09-02",
-            "activeUsers": 2,
-            "newUsers": 1,
-            "screenPageViews": 29,
-            "sessions": 5,
-            "engagedSessions": 4,
-            "userEngagementDuration": 572,
-            "eventCount": 70,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 286,
-            "engagementRate": 0.8
-          },
-          {
-            "date": "2026-09-03",
-            "activeUsers": 6,
-            "newUsers": 2,
-            "screenPageViews": 35,
-            "sessions": 12,
-            "engagedSessions": 7,
-            "userEngagementDuration": 781,
-            "eventCount": 81,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 130.1667,
-            "engagementRate": 0.5833
-          },
-          {
-            "date": "2026-09-04",
-            "activeUsers": 4,
-            "newUsers": 1,
-            "screenPageViews": 7,
-            "sessions": 4,
-            "engagedSessions": 3,
-            "userEngagementDuration": 156,
-            "eventCount": 20,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 39,
-            "engagementRate": 0.75
-          },
-          {
-            "date": "2026-09-05",
-            "activeUsers": 3,
-            "newUsers": 0,
-            "screenPageViews": 16,
-            "sessions": 7,
-            "engagedSessions": 3,
-            "userEngagementDuration": 255,
-            "eventCount": 43,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 85,
-            "engagementRate": 0.4286
-          },
-          {
-            "date": "2026-09-06",
-            "activeUsers": 3,
-            "newUsers": 1,
-            "screenPageViews": 8,
-            "sessions": 6,
-            "engagedSessions": 3,
-            "userEngagementDuration": 45,
-            "eventCount": 25,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 15,
-            "engagementRate": 0.5
-          },
-          {
-            "date": "2026-09-07",
-            "activeUsers": 4,
-            "newUsers": 3,
-            "screenPageViews": 9,
-            "sessions": 6,
-            "engagedSessions": 4,
-            "userEngagementDuration": 14,
-            "eventCount": 23,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 3.5,
-            "engagementRate": 0.6667
-          },
-          {
-            "date": "2026-09-08",
-            "activeUsers": 8,
-            "newUsers": 5,
-            "screenPageViews": 30,
-            "sessions": 12,
-            "engagedSessions": 7,
-            "userEngagementDuration": 439,
-            "eventCount": 85,
-            "keyEvents": 0,
-            "totalUsers": 9,
-            "averageEngagementTimeSeconds": 54.875,
-            "engagementRate": 0.5833
-          },
-          {
-            "date": "2026-09-09",
-            "activeUsers": 2,
-            "newUsers": 0,
-            "screenPageViews": 9,
-            "sessions": 4,
-            "engagedSessions": 3,
-            "userEngagementDuration": 93,
-            "eventCount": 23,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 46.5,
-            "engagementRate": 0.75
-          },
-          {
-            "date": "2026-09-10",
-            "activeUsers": 6,
-            "newUsers": 6,
-            "screenPageViews": 21,
-            "sessions": 8,
-            "engagedSessions": 5,
-            "userEngagementDuration": 1710,
-            "eventCount": 66,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 285,
-            "engagementRate": 0.625
-          },
-          {
-            "date": "2026-09-11",
-            "activeUsers": 2,
-            "newUsers": 1,
-            "screenPageViews": 15,
-            "sessions": 6,
-            "engagedSessions": 3,
-            "userEngagementDuration": 70,
-            "eventCount": 31,
-            "keyEvents": 0,
-            "totalUsers": 2,
-            "averageEngagementTimeSeconds": 35,
-            "engagementRate": 0.5
-          },
-          {
-            "date": "2026-09-12",
-            "activeUsers": 1,
-            "newUsers": 0,
-            "screenPageViews": 10,
-            "sessions": 4,
-            "engagedSessions": 2,
-            "userEngagementDuration": 149,
-            "eventCount": 24,
-            "keyEvents": 0,
-            "totalUsers": 2,
-            "averageEngagementTimeSeconds": 149,
-            "engagementRate": 0.5
-          },
-          {
-            "date": "2026-09-13",
-            "activeUsers": 7,
-            "newUsers": 5,
-            "screenPageViews": 60,
-            "sessions": 19,
-            "engagedSessions": 13,
-            "userEngagementDuration": 1216,
-            "eventCount": 152,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 173.7143,
-            "engagementRate": 0.6842
-          },
-          {
-            "date": "2026-09-14",
-            "activeUsers": 4,
-            "newUsers": 2,
-            "screenPageViews": 9,
-            "sessions": 4,
-            "engagedSessions": 2,
-            "userEngagementDuration": 529,
-            "eventCount": 26,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 132.25,
-            "engagementRate": 0.5
-          },
-          {
-            "date": "2026-09-15",
-            "activeUsers": 5,
-            "newUsers": 2,
-            "screenPageViews": 22,
-            "sessions": 6,
-            "engagedSessions": 4,
-            "userEngagementDuration": 633,
-            "eventCount": 57,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 126.6,
-            "engagementRate": 0.6667
-          },
-          {
-            "date": "2026-09-16",
-            "activeUsers": 4,
-            "newUsers": 2,
-            "screenPageViews": 13,
-            "sessions": 5,
-            "engagedSessions": 4,
-            "userEngagementDuration": 30,
-            "eventCount": 27,
-            "keyEvents": 0,
-            "totalUsers": 4,
-            "averageEngagementTimeSeconds": 7.5,
-            "engagementRate": 0.8
-          },
-          {
-            "date": "2026-09-17",
-            "activeUsers": 4,
-            "newUsers": 2,
-            "screenPageViews": 15,
-            "sessions": 8,
-            "engagedSessions": 3,
-            "userEngagementDuration": 73,
-            "eventCount": 34,
-            "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 18.25,
-            "engagementRate": 0.375
-          },
-          {
-            "date": "2026-09-18",
-            "activeUsers": 9,
-            "newUsers": 4,
-            "screenPageViews": 65,
-            "sessions": 12,
-            "engagedSessions": 7,
-            "userEngagementDuration": 1545,
-            "eventCount": 196,
-            "keyEvents": 0,
-            "totalUsers": 9,
-            "averageEngagementTimeSeconds": 171.6667,
-            "engagementRate": 0.5833
-          },
-          {
-            "date": "2026-09-19",
-            "activeUsers": 159,
-            "newUsers": 154,
-            "screenPageViews": 410,
-            "sessions": 200,
-            "engagedSessions": 125,
-            "userEngagementDuration": 9066,
-            "eventCount": 1551,
-            "keyEvents": 0,
-            "totalUsers": 159,
-            "averageEngagementTimeSeconds": 57.0189,
-            "engagementRate": 0.625
-          },
-          {
-            "date": "2026-09-20",
-            "activeUsers": 10,
-            "newUsers": 3,
-            "screenPageViews": 85,
-            "sessions": 25,
-            "engagedSessions": 16,
-            "userEngagementDuration": 2274,
-            "eventCount": 218,
-            "keyEvents": 0,
-            "totalUsers": 11,
-            "averageEngagementTimeSeconds": 227.4,
-            "engagementRate": 0.64
-          },
-          {
-            "date": "2026-09-21",
-            "activeUsers": 4,
-            "newUsers": 2,
-            "screenPageViews": 12,
-            "sessions": 11,
-            "engagedSessions": 5,
-            "userEngagementDuration": 253,
-            "eventCount": 34,
-            "keyEvents": 0,
-            "totalUsers": 9,
-            "averageEngagementTimeSeconds": 63.25,
-            "engagementRate": 0.4545
-          },
-          {
-            "date": "2026-09-22",
-            "activeUsers": 5,
-            "newUsers": 3,
-            "screenPageViews": 37,
-            "sessions": 13,
-            "engagedSessions": 8,
-            "userEngagementDuration": 420,
-            "eventCount": 97,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 84,
-            "engagementRate": 0.6154
-          },
-          {
-            "date": "2026-09-23",
-            "activeUsers": 7,
-            "newUsers": 2,
-            "screenPageViews": 142,
-            "sessions": 20,
-            "engagedSessions": 14,
-            "userEngagementDuration": 3731,
-            "eventCount": 343,
-            "keyEvents": 0,
-            "totalUsers": 9,
-            "averageEngagementTimeSeconds": 533,
-            "engagementRate": 0.7
-          },
-          {
-            "date": "2026-09-24",
-            "activeUsers": 5,
-            "newUsers": 3,
-            "screenPageViews": 38,
-            "sessions": 15,
-            "engagedSessions": 8,
-            "userEngagementDuration": 532,
-            "eventCount": 89,
-            "keyEvents": 0,
-            "totalUsers": 8,
-            "averageEngagementTimeSeconds": 106.4,
-            "engagementRate": 0.5333
-          },
-          {
-            "date": "2026-09-25",
-            "activeUsers": 7,
-            "newUsers": 1,
-            "screenPageViews": 114,
-            "sessions": 22,
-            "engagedSessions": 14,
-            "userEngagementDuration": 1398,
-            "eventCount": 281,
-            "keyEvents": 0,
-            "totalUsers": 12,
-            "averageEngagementTimeSeconds": 199.7143,
-            "engagementRate": 0.6364
-          },
-          {
-            "date": "2026-09-26",
-            "activeUsers": 4,
-            "newUsers": 0,
-            "screenPageViews": 36,
-            "sessions": 12,
-            "engagedSessions": 7,
-            "userEngagementDuration": 392,
-            "eventCount": 85,
-            "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 98,
-            "engagementRate": 0.5833
-          },
-          {
-            "date": "2026-09-27",
-            "activeUsers": 5,
-            "newUsers": 4,
-            "screenPageViews": 13,
-            "sessions": 5,
-            "engagedSessions": 2,
-            "userEngagementDuration": 155,
-            "eventCount": 34,
-            "keyEvents": 0,
-            "totalUsers": 5,
-            "averageEngagementTimeSeconds": 31,
-            "engagementRate": 0.4
-          },
-          {
-            "date": "2026-09-28",
-            "activeUsers": 2,
-            "newUsers": 0,
-            "screenPageViews": 6,
-            "sessions": 3,
-            "engagedSessions": 1,
-            "userEngagementDuration": 74,
-            "eventCount": 13,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 37,
-            "engagementRate": 0.3333
-          },
-          {
-            "date": "2026-09-29",
-            "activeUsers": 6,
-            "newUsers": 4,
-            "screenPageViews": 34,
-            "sessions": 12,
-            "engagedSessions": 7,
-            "userEngagementDuration": 238,
-            "eventCount": 82,
-            "keyEvents": 0,
-            "totalUsers": 7,
-            "averageEngagementTimeSeconds": 39.6667,
-            "engagementRate": 0.5833
-          },
-          {
-            "date": "2026-09-30",
-            "activeUsers": 2,
-            "newUsers": 2,
-            "screenPageViews": 5,
-            "sessions": 4,
-            "engagedSessions": 1,
-            "userEngagementDuration": 4,
-            "eventCount": 14,
-            "keyEvents": 0,
-            "totalUsers": 3,
-            "averageEngagementTimeSeconds": 2,
-            "engagementRate": 0.25
-          }
-        ]
-      },
-      "audience": {
-        "status": "ok",
-        "rows": [
-          {
-            "label": "New",
-            "activeUsers": 82,
-            "sessions": 82
-          },
-          {
-            "label": "Returning",
-            "activeUsers": 23,
-            "sessions": 72
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 32
-          }
-        ]
-      },
-      "returningTrend": {
-        "status": "ok"
-      },
-      "channels": {
-        "status": "ok",
-        "rows": [
-          {
-            "label": "Direct",
-            "activeUsers": 45,
-            "sessions": 80
-          },
-          {
-            "label": "Organic Search",
-            "activeUsers": 37,
-            "sessions": 95
-          },
-          {
-            "label": "Organic Social",
-            "activeUsers": 8,
-            "sessions": 8
-          },
-          {
-            "label": "Referral",
-            "activeUsers": 1,
-            "sessions": 2
-          },
-          {
-            "label": "Unassigned",
-            "activeUsers": 1,
-            "sessions": 1
-          }
-        ]
-      },
-      "devices": {
-        "status": "ok",
-        "rows": [
-          {
-            "label": "desktop",
-            "activeUsers": 57,
-            "sessions": 118
-          },
-          {
-            "label": "mobile",
-            "activeUsers": 33,
-            "sessions": 68
-          }
-        ]
-      },
-      "countries": {
-        "status": "ok",
-        "rows": [
-          {
-            "label": "Indonesia",
-            "activeUsers": 48,
-            "sessions": 139
-          },
-          {
-            "label": "United States",
-            "activeUsers": 18,
-            "sessions": 21
-          }
-        ]
-      },
-      "firstSources": {
-        "status": "ok",
-        "rows": [
-          {
-            "label": "(direct) / (none)",
-            "activeUsers": 46,
-            "sessions": 92
-          },
-          {
-            "label": "google / organic",
-            "activeUsers": 33,
-            "sessions": 78
-          },
-          {
-            "label": "facebook.com / referral",
-            "activeUsers": 4,
-            "sessions": 4
-          },
-          {
-            "label": "bing / organic",
-            "activeUsers": 3,
-            "sessions": 8
-          },
-          {
-            "label": "l.instagram.com / referral",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
-            "label": "m.facebook.com / referral",
-            "activeUsers": 1,
-            "sessions": 1
-          }
-        ]
-      },
-      "sessionSources": {
-        "status": "ok",
-        "rows": [
-          {
-            "label": "(direct) / (none)",
-            "activeUsers": 45,
-            "sessions": 80
-          },
-          {
-            "label": "google / organic",
-            "activeUsers": 34,
-            "sessions": 87
-          },
-          {
-            "label": "facebook.com / referral",
-            "activeUsers": 4,
-            "sessions": 4
-          },
-          {
-            "label": "bing / organic",
-            "activeUsers": 3,
-            "sessions": 8
-          },
-          {
-            "label": "l.instagram.com / referral",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 1,
-            "sessions": 1
-          },
-          {
-            "label": "keep.google.com / referral",
-            "activeUsers": 1,
-            "sessions": 2
-          },
-          {
-            "label": "m.facebook.com / referral",
-            "activeUsers": 1,
-            "sessions": 1
-          }
-        ]
-      },
-      "pages": {
-        "status": "ok",
-        "rows": [
-          {
-            "path": "/",
-            "title": "BA Medicale — Home",
-            "type": "Other public pages",
-            "activeUsers": 55,
-            "views": 166,
-            "eventCount": 484,
-            "engagement": 74.8182
-          },
-          {
-            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
-            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "type": "Articles",
-            "activeUsers": 24,
-            "views": 36,
-            "eventCount": 163,
-            "engagement": 29.8333
-          },
-          {
-            "path": "/videos.html",
-            "title": "Medical Education Videos",
-            "type": "Videos",
-            "activeUsers": 6,
-            "views": 29,
-            "eventCount": 62,
-            "engagement": 50.3333
-          },
-          {
-            "path": "/library.html",
-            "title": "Medical Library",
-            "type": "Other public pages",
-            "activeUsers": 7,
-            "views": 23,
-            "eventCount": 60,
-            "engagement": 81.2857
-          },
-          {
-            "path": "/team.html",
-            "title": "BA Medicale Team | Physician-Led Medical Education",
-            "type": "Other public pages",
-            "activeUsers": 7,
-            "views": 17,
-            "eventCount": 39,
-            "engagement": 62.7143
-          },
-          {
-            "path": "/clinical.html",
-            "title": "Medical Education for Doctors",
-            "type": "Other public pages",
-            "activeUsers": 7,
-            "views": 14,
-            "eventCount": 35,
-            "engagement": 23.4286
-          },
-          {
-            "path": "/traffic.html",
-            "title": "BA Medicale Growth & Education Impact Dashboard",
-            "type": "Other public pages",
-            "activeUsers": 4,
-            "views": 13,
-            "eventCount": 38,
-            "engagement": 197.5
-          },
-          {
-            "path": "/nana-febrina-profile.html",
-            "title": "Nana Febrina | AI & Digital Transformation",
-            "type": "Other public pages",
-            "activeUsers": 4,
-            "views": 12,
-            "eventCount": 20,
-            "engagement": 40.25
-          },
-          {
-            "path": "/about.html",
-            "title": "About BA Medicale | Medical Learning for Better Care",
-            "type": "Other public pages",
-            "activeUsers": 5,
-            "views": 10,
-            "eventCount": 24,
-            "engagement": 17.2
-          },
-          {
-            "path": "/ebooks/feline-fungal-zoonoses-cat-transmitted-sporotrichosis.html",
-            "title": "Feline Fungal Zoonoses & Cat-Transmitted Sporotrichosis",
-            "type": "eBooks",
-            "activeUsers": 3,
-            "views": 9,
-            "eventCount": 33,
-            "engagement": 60
-          },
-          {
-            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
-            "title": "Tumor vs Cancer: Understanding the Difference",
-            "type": "Articles",
-            "activeUsers": 3,
-            "views": 8,
-            "eventCount": 36,
-            "engagement": 30
-          },
-          {
-            "path": "/contact.html",
-            "title": "Contact BA Medicale | Medical Education Enquiries",
-            "type": "Other public pages",
-            "activeUsers": 3,
-            "views": 7,
-            "eventCount": 20,
-            "engagement": 61.6667
-          },
-          {
-            "path": "/articles/parotid-gland-metastasis-from-breast-cancer.html",
-            "title": "Parotid Gland Metastasis From Breast Cancer: A Case Report",
-            "type": "Case Reports",
-            "activeUsers": 3,
-            "views": 4,
-            "eventCount": 8,
-            "engagement": 0.3333
-          },
-          {
-            "path": "/dr-bob-profile.html",
-            "title": "Dr. dr. Bob Andinata, Sp.B., Subsp. Onk(K)",
-            "type": "Other public pages",
-            "activeUsers": 3,
-            "views": 4,
-            "eventCount": 8,
-            "engagement": 57.3333
-          },
-          {
-            "path": "/ebooks.html",
-            "title": "Digital Bookshelf",
-            "type": "Other public pages",
-            "activeUsers": 2,
-            "views": 4,
-            "eventCount": 11,
-            "engagement": 109
-          },
-          {
-            "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
-            "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
-            "type": "Presentations",
-            "activeUsers": 3,
-            "views": 3,
-            "eventCount": 11,
-            "engagement": 50.3333
-          },
-          {
-            "path": "/events/management-thyroid-nodules-2026.html",
-            "title": "Management of Thyroid Nodules — How to Make a Good Diagnosis?",
-            "type": "Seminars / Events",
-            "activeUsers": 2,
-            "views": 3,
-            "eventCount": 14,
-            "engagement": 10
-          },
-          {
-            "path": "/public.html",
-            "title": "Medical Education for the Public",
-            "type": "Other public pages",
-            "activeUsers": 2,
-            "views": 3,
-            "eventCount": 10,
-            "engagement": 37
-          },
-          {
-            "path": "/search.html",
-            "title": "Search",
-            "type": "Other public pages",
-            "activeUsers": 2,
-            "views": 3,
-            "eventCount": 9,
-            "engagement": 42
-          },
-          {
-            "path": "/seminar.html",
-            "title": "Medical Courses & Seminars",
-            "type": "Other public pages",
-            "activeUsers": 1,
-            "views": 3,
-            "eventCount": 6,
-            "engagement": 20
-          },
-          {
-            "path": "/ebooks/advanced-diagnostics-and-management-of-thyroid-nodules.html",
-            "title": "Advanced Diagnostics and Management of Thyroid Nodules",
-            "type": "eBooks",
-            "activeUsers": 2,
-            "views": 2,
-            "eventCount": 6,
-            "engagement": 11
-          },
-          {
-            "path": "/healthcare-workers.html",
-            "title": "Medical Education for Healthcare Professionals",
-            "type": "Other public pages",
-            "activeUsers": 2,
-            "views": 2,
-            "eventCount": 6,
-            "engagement": 20
-          },
-          {
-            "path": "/privacy-policy.html",
-            "title": "Privacy Policy & User Data Deletion",
-            "type": "Other public pages",
-            "activeUsers": 2,
-            "views": 2,
-            "eventCount": 6,
-            "engagement": 30.5
-          },
-          {
-            "path": "/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html",
-            "title": "Front-of-Pack ‘Nutri-Level’ Labeling for Metabolic Disease Prevention",
-            "type": "Articles",
-            "activeUsers": 1,
-            "views": 1,
-            "eventCount": 2,
-            "engagement": 0
-          },
-          {
-            "path": "/articles/thyroid-cancer-four-main-types.html",
-            "title": "Thyroid Cancer: Understanding the Four Main Types, How They Spread, and Their Prognosis",
-            "type": "Articles",
-            "activeUsers": 1,
-            "views": 1,
-            "eventCount": 4,
-            "engagement": 37
-          },
-          {
-            "path": "/ebooks/the-silent-elevation-understanding-high-blood-pressure.html",
-            "title": "The Silent Elevation: Understanding High Blood Pressure",
-            "type": "eBooks",
-            "activeUsers": 1,
-            "views": 1,
-            "eventCount": 2,
-            "engagement": 0
-          },
-          {
-            "path": "/resources.html",
-            "title": "Resources",
-            "type": "Other public pages",
-            "activeUsers": 1,
-            "views": 1,
-            "eventCount": 2,
-            "engagement": 36
-          },
-          {
-            "path": "/yudi-febriadi-profile.html",
-            "title": "dr. Yudi Febriadi MARS | Hospital Management Journey",
-            "type": "Other public pages",
-            "activeUsers": 1,
-            "views": 1,
-            "eventCount": 2,
-            "engagement": 27
-          }
-        ]
-      },
-      "landing": {
-        "status": "ok",
-        "rows": [
-          {
-            "path": "/",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 90,
-            "engagementRate": 0.4444
-          },
-          {
-            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
-            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "sessions": 28,
-            "engagementRate": 0.3929
-          },
-          {
-            "path": "/index.html",
-            "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 21,
-            "engagementRate": 0.5238
-          },
-          {
-            "path": "/about.html",
-            "title": "About BA Medicale | Medical Learning for Better Care",
-            "sessions": 5,
-            "engagementRate": 0.2
-          },
-          {
-            "path": "/library.html",
-            "title": "Medical Library",
-            "sessions": 5,
-            "engagementRate": 0.4
-          },
-          {
-            "path": "/videos.html",
-            "title": "Medical Education Videos",
-            "sessions": 5,
-            "engagementRate": 0.8
-          },
-          {
-            "path": "/clinical.html",
-            "title": "Medical Education for Doctors",
-            "sessions": 4,
-            "engagementRate": 0.5
-          },
-          {
-            "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
-            "title": "Tumor vs Cancer: Understanding the Difference",
-            "sessions": 3,
-            "engagementRate": 0.6667
-          },
-          {
-            "path": "/events/management-thyroid-nodules-2026.html",
-            "title": "Management of Thyroid Nodules — How to Make a Good Diagnosis?",
-            "sessions": 3,
-            "engagementRate": 0.6667
-          },
-          {
-            "path": "/nana-febrina-profile.html",
-            "title": "Nana Febrina | AI & Digital Transformation",
-            "sessions": 3,
-            "engagementRate": 0.6667
-          },
-          {
-            "path": "/ebooks/feline-fungal-zoonoses-cat-transmitted-sporotrichosis.html",
-            "title": "Feline Fungal Zoonoses & Cat-Transmitted Sporotrichosis",
-            "sessions": 2,
-            "engagementRate": 0
-          },
-          {
-            "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
-            "title": "Ultrasound Imaging and TIRADS Classification in Thyroid Nodules",
-            "sessions": 2,
-            "engagementRate": 1
-          },
-          {
-            "path": "/public.html",
-            "title": "Medical Education for the Public",
-            "sessions": 2,
-            "engagementRate": 1
-          },
-          {
-            "path": "/ebooks.html",
-            "title": "Digital Bookshelf",
-            "sessions": 1,
-            "engagementRate": 0
-          },
-          {
-            "path": "/team.html",
-            "title": "BA Medicale Team | Physician-Led Medical Education",
-            "sessions": 1,
-            "engagementRate": 1
-          },
-          {
-            "path": "/traffic.html",
-            "title": "BA Medicale Growth & Education Impact Dashboard",
-            "sessions": 1,
-            "engagementRate": 1
-          }
-        ]
-      },
-      "content": {
-        "status": "ok",
-        "rows": [
-          {
-            "title": "Articles",
-            "activeUsers": 26,
-            "views": 46,
-            "engagement": 32.4231
-          },
-          {
-            "title": "Videos",
-            "activeUsers": 6,
-            "views": 29,
-            "engagement": 50.3333
-          },
-          {
-            "title": "eBooks",
-            "activeUsers": 5,
-            "views": 12,
-            "engagement": 40.4
-          },
-          {
-            "title": "Case Reports",
-            "activeUsers": 3,
-            "views": 4,
-            "engagement": 0.3333
-          },
-          {
-            "title": "Seminars / Events",
-            "activeUsers": 2,
-            "views": 3,
-            "engagement": 10
-          },
-          {
-            "title": "Presentations",
-            "activeUsers": 3,
-            "views": 3,
-            "engagement": 50.3333
           }
         ]
       },
@@ -5956,10 +4555,10 @@
     "countryMinimumActiveUsers": 5,
     "scope": "Published public routes only; no private app or participant records."
   },
-  "generatedAt": "2026-11-30T04:57:14.623Z",
+  "generatedAt": "2026-11-30T17:41:15.771Z",
   "realtime": {
     "status": "ok",
-    "generatedAt": "2026-11-30T04:57:14.623Z",
+    "generatedAt": "2026-11-30T17:41:15.771Z",
     "activeUsers": 0,
     "windowMinutes": 30
   }
