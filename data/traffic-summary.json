@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-30T17:41:15.431Z",
+  "generatedAt": "2026-12-01T08:02:34.042Z",
   "reportingPeriod": {
     "label": "Last 28 days",
     "startDate": "2026-11-03",
     "endDate": "2026-11-30"
   },
   "summary": {
-    "activeUsers": 102,
-    "newUsers": 96,
-    "averageEngagementTimeSeconds": 29.705882352941178,
-    "eventCount": 620
+    "activeUsers": 103,
+    "newUsers": 97,
+    "averageEngagementTimeSeconds": 29.864077669902912,
+    "eventCount": 629
   },
   "topPages": [
     {
@@ -21,10 +21,10 @@
     },
     {
       "title": "Indonesia Cancer & Tumor Statistics 2026 | BA Medicale",
-      "views": 45,
-      "activeUsers": 33,
-      "eventCount": 187,
-      "bounceRate": 0.5454545454545454
+      "views": 46,
+      "activeUsers": 34,
+      "eventCount": 192,
+      "bounceRate": 0.5333333333333333
     },
     {
       "title": "Medical Library | BA Medicale",
@@ -49,10 +49,10 @@
     },
     {
       "title": "Medical Education Videos | BA Medicale",
-      "views": 5,
+      "views": 6,
       "activeUsers": 2,
-      "eventCount": 10,
-      "bounceRate": 0.25
+      "eventCount": 14,
+      "bounceRate": 0.2
     },
     {
       "title": "Anti-EGFR Therapeutics | BA Medicale",
@@ -90,7 +90,7 @@
     },
     {
       "label": "google / organic",
-      "activeUsers": 36
+      "activeUsers": 37
     },
     {
       "label": "bing / organic",
@@ -116,11 +116,11 @@
   "sessionSources": [
     {
       "label": "(direct) / (none)",
-      "sessions": 81
+      "sessions": 82
     },
     {
       "label": "google / organic",
-      "sessions": 66
+      "sessions": 67
     },
     {
       "label": "bing / organic",
@@ -150,7 +150,7 @@
   "cities": [
     {
       "label": "Jakarta",
-      "activeUsers": 15
+      "activeUsers": 16
     },
     {
       "label": "San Jose",
@@ -158,7 +158,7 @@
     },
     {
       "label": "Not set",
-      "activeUsers": 8
+      "activeUsers": 9
     },
     {
       "label": "Ashburn",

@@ -9,20 +9,20 @@
         "previousStartDate": "2026-11-29",
         "previousEndDate": "2026-11-29"
       },
-      "generatedAt": "2026-11-30T17:41:15.771Z",
+      "generatedAt": "2026-12-01T08:02:34.459Z",
       "summary": {
-        "activeUsers": 3,
-        "newUsers": 3,
-        "screenPageViews": 6,
-        "sessions": 6,
-        "engagedSessions": 1,
-        "userEngagementDuration": 91,
-        "eventCount": 19,
+        "activeUsers": 5,
+        "newUsers": 4,
+        "screenPageViews": 8,
+        "sessions": 8,
+        "engagedSessions": 3,
+        "userEngagementDuration": 137,
+        "eventCount": 28,
         "keyEvents": 0,
-        "totalUsers": 6,
-        "averageEngagementTimeSeconds": 30.3333,
-        "engagementRate": 0.1667,
-        "returningUsers": 0
+        "totalUsers": 8,
+        "averageEngagementTimeSeconds": 27.4,
+        "engagementRate": 0.375,
+        "returningUsers": 1
       },
       "previous": {
         "activeUsers": 5,
@@ -48,18 +48,18 @@
         "current": [
           {
             "date": "2026-11-30",
-            "activeUsers": 3,
-            "newUsers": 3,
-            "screenPageViews": 6,
-            "sessions": 6,
-            "engagedSessions": 1,
-            "userEngagementDuration": 91,
-            "eventCount": 19,
+            "activeUsers": 5,
+            "newUsers": 4,
+            "screenPageViews": 8,
+            "sessions": 8,
+            "engagedSessions": 3,
+            "userEngagementDuration": 137,
+            "eventCount": 28,
             "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 30.3333,
-            "engagementRate": 0.1667,
-            "returningUsers": 0
+            "totalUsers": 8,
+            "averageEngagementTimeSeconds": 27.4,
+            "engagementRate": 0.375,
+            "returningUsers": 1
           }
         ],
         "previous": [
@@ -84,23 +84,18 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 3,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 0
+            "activeUsers": 4,
+            "sessions": 4
           },
           {
             "label": "Returning",
+            "activeUsers": 1,
+            "sessions": 1
+          },
+          {
+            "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 0
+            "sessions": 3
           }
         ]
       },
@@ -112,13 +107,13 @@
         "rows": [
           {
             "label": "Direct",
-            "activeUsers": 2,
-            "sessions": 4
+            "activeUsers": 3,
+            "sessions": 5
           },
           {
             "label": "Organic Search",
-            "activeUsers": 1,
-            "sessions": 2
+            "activeUsers": 2,
+            "sessions": 3
           }
         ]
       },
@@ -127,8 +122,8 @@
         "rows": [
           {
             "label": "mobile",
-            "activeUsers": 2,
-            "sessions": 3
+            "activeUsers": 4,
+            "sessions": 5
           },
           {
             "label": "desktop",
@@ -146,28 +141,8 @@
         "rows": [
           {
             "label": "(direct) / (none)",
-            "activeUsers": 2,
-            "sessions": 2
-          },
-          {
-            "label": "au.search.yahoo.com / referral",
-            "activeUsers": 1,
-            "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
-            "sessions": 3
-          }
-        ]
-      },
-      "sessionSources": {
-        "status": "ok",
-        "rows": [
-          {
-            "label": "(direct) / (none)",
-            "activeUsers": 2,
-            "sessions": 4
+            "activeUsers": 3,
+            "sessions": 5
           },
           {
             "label": "au.search.yahoo.com / referral",
@@ -176,14 +151,43 @@
           },
           {
             "label": "google / organic",
-            "activeUsers": 0,
+            "activeUsers": 1,
+            "sessions": 2
+          }
+        ]
+      },
+      "sessionSources": {
+        "status": "ok",
+        "rows": [
+          {
+            "label": "(direct) / (none)",
+            "activeUsers": 3,
+            "sessions": 5
+          },
+          {
+            "label": "au.search.yahoo.com / referral",
+            "activeUsers": 1,
             "sessions": 1
+          },
+          {
+            "label": "google / organic",
+            "activeUsers": 1,
+            "sessions": 2
           }
         ]
       },
       "pages": {
         "status": "ok",
         "rows": [
+          {
+            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
+            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
+            "type": "Articles",
+            "activeUsers": 1,
+            "views": 2,
+            "eventCount": 7,
+            "engagement": 10
+          },
           {
             "path": "/library.html",
             "title": "Medical Library",
@@ -212,13 +216,13 @@
             "engagement": 91
           },
           {
-            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
-            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "type": "Articles",
-            "activeUsers": 0,
+            "path": "/videos.html",
+            "title": "Medical Education Videos",
+            "type": "Videos",
+            "activeUsers": 1,
             "views": 1,
-            "eventCount": 2,
-            "engagement": null
+            "eventCount": 4,
+            "engagement": 36
           },
           {
             "path": "/",
@@ -235,6 +239,12 @@
         "status": "ok",
         "rows": [
           {
+            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
+            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
+            "sessions": 2,
+            "engagementRate": 0.5
+          },
+          {
             "path": "/library.html",
             "title": "Medical Library",
             "sessions": 2,
@@ -243,12 +253,6 @@
           {
             "path": "/",
             "title": "BA Medicale | Medical Education for Public & Professionals",
-            "sessions": 1,
-            "engagementRate": 0
-          },
-          {
-            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
-            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "sessions": 1,
             "engagementRate": 0
           },
@@ -263,6 +267,12 @@
             "title": "Tumor vs Cancer: Understanding the Difference",
             "sessions": 1,
             "engagementRate": 1
+          },
+          {
+            "path": "/videos.html",
+            "title": "Medical Education Videos",
+            "sessions": 1,
+            "engagementRate": 1
           }
         ]
       },
@@ -271,15 +281,15 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 2,
-            "views": 3,
-            "engagement": 45.5
+            "activeUsers": 3,
+            "views": 4,
+            "engagement": 33.6667
           },
           {
             "title": "Videos",
-            "activeUsers": 0,
-            "views": 0,
-            "engagement": null
+            "activeUsers": 1,
+            "views": 1,
+            "engagement": 36
           },
           {
             "title": "Case Reports",
@@ -318,20 +328,20 @@
         "previousStartDate": "2026-11-17",
         "previousEndDate": "2026-11-23"
       },
-      "generatedAt": "2026-11-30T17:41:15.771Z",
+      "generatedAt": "2026-12-01T08:02:34.459Z",
       "summary": {
-        "activeUsers": 22,
-        "newUsers": 19,
-        "screenPageViews": 42,
-        "sessions": 34,
-        "engagedSessions": 11,
-        "userEngagementDuration": 1026,
-        "eventCount": 129,
+        "activeUsers": 23,
+        "newUsers": 20,
+        "screenPageViews": 44,
+        "sessions": 36,
+        "engagedSessions": 13,
+        "userEngagementDuration": 1072,
+        "eventCount": 138,
         "keyEvents": 0,
-        "totalUsers": 24,
-        "averageEngagementTimeSeconds": 46.6364,
-        "engagementRate": 0.3235,
-        "returningUsers": 4
+        "totalUsers": 25,
+        "averageEngagementTimeSeconds": 46.6087,
+        "engagementRate": 0.3611,
+        "returningUsers": 5
       },
       "previous": {
         "activeUsers": 26,
@@ -447,18 +457,18 @@
           },
           {
             "date": "2026-11-30",
-            "activeUsers": 3,
-            "newUsers": 3,
-            "screenPageViews": 6,
-            "sessions": 6,
-            "engagedSessions": 1,
-            "userEngagementDuration": 91,
-            "eventCount": 19,
+            "activeUsers": 5,
+            "newUsers": 4,
+            "screenPageViews": 8,
+            "sessions": 8,
+            "engagedSessions": 3,
+            "userEngagementDuration": 137,
+            "eventCount": 28,
             "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 30.3333,
-            "engagementRate": 0.1667,
-            "returningUsers": 0
+            "totalUsers": 8,
+            "averageEngagementTimeSeconds": 27.4,
+            "engagementRate": 0.375,
+            "returningUsers": 1
           }
         ],
         "previous": [
@@ -567,23 +577,18 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 19,
-            "sessions": 19
+            "activeUsers": 20,
+            "sessions": 20
           },
           {
             "label": "Returning",
-            "activeUsers": 4,
-            "sessions": 4
+            "activeUsers": 5,
+            "sessions": 5
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 8
+            "sessions": 11
           }
         ]
       },
@@ -596,12 +601,12 @@
           {
             "label": "Direct",
             "activeUsers": 14,
-            "sessions": 22
+            "sessions": 23
           },
           {
             "label": "Organic Search",
-            "activeUsers": 8,
-            "sessions": 12
+            "activeUsers": 9,
+            "sessions": 13
           }
         ]
       },
@@ -615,8 +620,8 @@
           },
           {
             "label": "mobile",
-            "activeUsers": 7,
-            "sessions": 12
+            "activeUsers": 8,
+            "sessions": 14
           }
         ]
       },
@@ -625,8 +630,8 @@
         "rows": [
           {
             "label": "Indonesia",
-            "activeUsers": 6,
-            "sessions": 16
+            "activeUsers": 7,
+            "sessions": 17
           },
           {
             "label": "United States",
@@ -641,22 +646,17 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 14,
-            "sessions": 20
+            "sessions": 23
           },
           {
             "label": "google / organic",
-            "activeUsers": 7,
-            "sessions": 10
+            "activeUsers": 8,
+            "sessions": 12
           },
           {
             "label": "au.search.yahoo.com / referral",
             "activeUsers": 1,
             "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
-            "sessions": 3
           }
         ]
       },
@@ -666,12 +666,12 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 14,
-            "sessions": 22
+            "sessions": 23
           },
           {
             "label": "google / organic",
-            "activeUsers": 7,
-            "sessions": 11
+            "activeUsers": 8,
+            "sessions": 12
           },
           {
             "label": "au.search.yahoo.com / referral",
@@ -705,19 +705,19 @@
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "type": "Articles",
-            "activeUsers": 3,
-            "views": 7,
-            "eventCount": 27,
-            "engagement": 72
+            "activeUsers": 4,
+            "views": 8,
+            "eventCount": 32,
+            "engagement": 56.5
           },
           {
             "path": "/videos.html",
             "title": "Medical Education Videos",
             "type": "Videos",
             "activeUsers": 2,
-            "views": 4,
-            "eventCount": 9,
-            "engagement": 11.5
+            "views": 5,
+            "eventCount": 13,
+            "engagement": 29.5
           },
           {
             "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
@@ -770,6 +770,12 @@
         "status": "ok",
         "rows": [
           {
+            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
+            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
+            "sessions": 8,
+            "engagementRate": 0.5
+          },
+          {
             "path": "/library.html",
             "title": "Medical Library",
             "sessions": 8,
@@ -782,14 +788,14 @@
             "engagementRate": 0
           },
           {
-            "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
-            "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "sessions": 7,
-            "engagementRate": 0.4286
-          },
-          {
             "path": "/articles/thyroid-cancer-staging-risk-stratification.html",
             "title": "Thyroid Cancer Staging & Risk Stratification",
+            "sessions": 3,
+            "engagementRate": 0.6667
+          },
+          {
+            "path": "/videos.html",
+            "title": "Medical Education Videos",
             "sessions": 3,
             "engagementRate": 0.6667
           },
@@ -802,12 +808,6 @@
           {
             "path": "/articles/tumor-vs-cancer-understanding-the-difference.html",
             "title": "Tumor vs Cancer: Understanding the Difference",
-            "sessions": 2,
-            "engagementRate": 0.5
-          },
-          {
-            "path": "/videos.html",
-            "title": "Medical Education Videos",
             "sessions": 2,
             "engagementRate": 0.5
           },
@@ -830,15 +830,15 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 10,
-            "views": 14,
-            "engagement": 63.3
+            "activeUsers": 11,
+            "views": 15,
+            "engagement": 58.4545
           },
           {
             "title": "Videos",
             "activeUsers": 2,
-            "views": 4,
-            "engagement": 11.5
+            "views": 5,
+            "engagement": 29.5
           },
           {
             "title": "Presentations",
@@ -877,20 +877,20 @@
         "previousStartDate": "2026-10-06",
         "previousEndDate": "2026-11-02"
       },
-      "generatedAt": "2026-11-30T17:41:15.771Z",
+      "generatedAt": "2026-12-01T08:02:34.459Z",
       "summary": {
-        "activeUsers": 102,
-        "newUsers": 96,
-        "screenPageViews": 194,
-        "sessions": 156,
-        "engagedSessions": 55,
-        "userEngagementDuration": 3023,
-        "eventCount": 618,
+        "activeUsers": 103,
+        "newUsers": 97,
+        "screenPageViews": 196,
+        "sessions": 158,
+        "engagedSessions": 57,
+        "userEngagementDuration": 3069,
+        "eventCount": 627,
         "keyEvents": 0,
-        "totalUsers": 102,
-        "averageEngagementTimeSeconds": 29.6373,
-        "engagementRate": 0.3526,
-        "returningUsers": 14
+        "totalUsers": 103,
+        "averageEngagementTimeSeconds": 29.7961,
+        "engagementRate": 0.3608,
+        "returningUsers": 15
       },
       "previous": {
         "activeUsers": 93,
@@ -1321,18 +1321,18 @@
           },
           {
             "date": "2026-11-30",
-            "activeUsers": 3,
-            "newUsers": 3,
-            "screenPageViews": 6,
-            "sessions": 6,
-            "engagedSessions": 1,
-            "userEngagementDuration": 91,
-            "eventCount": 19,
+            "activeUsers": 5,
+            "newUsers": 4,
+            "screenPageViews": 8,
+            "sessions": 8,
+            "engagedSessions": 3,
+            "userEngagementDuration": 137,
+            "eventCount": 28,
             "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 30.3333,
-            "engagementRate": 0.1667,
-            "returningUsers": 0
+            "totalUsers": 8,
+            "averageEngagementTimeSeconds": 27.4,
+            "engagementRate": 0.375,
+            "returningUsers": 1
           }
         ],
         "previous": [
@@ -1735,23 +1735,18 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 96,
-            "sessions": 96
+            "activeUsers": 97,
+            "sessions": 97
           },
           {
             "label": "Returning",
-            "activeUsers": 14,
-            "sessions": 36
+            "activeUsers": 15,
+            "sessions": 37
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 21
+            "sessions": 24
           }
         ]
       },
@@ -1764,12 +1759,12 @@
           {
             "label": "Direct",
             "activeUsers": 57,
-            "sessions": 81
+            "sessions": 82
           },
           {
             "label": "Organic Search",
-            "activeUsers": 40,
-            "sessions": 70
+            "activeUsers": 41,
+            "sessions": 71
           },
           {
             "label": "Organic Social",
@@ -1793,8 +1788,8 @@
           },
           {
             "label": "mobile",
-            "activeUsers": 22,
-            "sessions": 35
+            "activeUsers": 23,
+            "sessions": 37
           }
         ]
       },
@@ -1803,8 +1798,8 @@
         "rows": [
           {
             "label": "Indonesia",
-            "activeUsers": 37,
-            "sessions": 87
+            "activeUsers": 38,
+            "sessions": 88
           },
           {
             "label": "United States",
@@ -1824,12 +1819,12 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 58,
-            "sessions": 80
+            "sessions": 83
           },
           {
             "label": "google / organic",
-            "activeUsers": 36,
-            "sessions": 65
+            "activeUsers": 37,
+            "sessions": 67
           },
           {
             "label": "bing / organic",
@@ -1855,11 +1850,6 @@
             "label": "m.facebook.com / referral",
             "activeUsers": 1,
             "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
-            "sessions": 3
           }
         ]
       },
@@ -1869,12 +1859,12 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 57,
-            "sessions": 81
+            "sessions": 82
           },
           {
             "label": "google / organic",
-            "activeUsers": 36,
-            "sessions": 66
+            "activeUsers": 37,
+            "sessions": 67
           },
           {
             "label": "bing / organic",
@@ -1924,10 +1914,10 @@
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "type": "Articles",
-            "activeUsers": 33,
-            "views": 45,
-            "eventCount": 197,
-            "engagement": 29.2727
+            "activeUsers": 34,
+            "views": 46,
+            "eventCount": 202,
+            "engagement": 28.7059
           },
           {
             "path": "/library.html",
@@ -1943,9 +1933,9 @@
             "title": "Medical Education Videos",
             "type": "Videos",
             "activeUsers": 4,
-            "views": 14,
-            "eventCount": 28,
-            "engagement": 12.5
+            "views": 15,
+            "eventCount": 32,
+            "engagement": 21.5
           },
           {
             "path": "/traffic.html",
@@ -2126,8 +2116,8 @@
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "sessions": 42,
-            "engagementRate": 0.4762
+            "sessions": 43,
+            "engagementRate": 0.4884
           },
           {
             "path": "/",
@@ -2144,8 +2134,8 @@
           {
             "path": "/videos.html",
             "title": "Medical Education Videos",
-            "sessions": 7,
-            "engagementRate": 0.7143
+            "sessions": 8,
+            "engagementRate": 0.75
           },
           {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
@@ -2256,15 +2246,15 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 45,
-            "views": 60,
-            "engagement": 33.9778
+            "activeUsers": 46,
+            "views": 61,
+            "engagement": 33.4565
           },
           {
             "title": "Videos",
             "activeUsers": 4,
-            "views": 14,
-            "engagement": 12.5
+            "views": 15,
+            "engagement": 21.5
           },
           {
             "title": "Presentations",
@@ -2304,20 +2294,20 @@
         "previousStartDate": "2026-10-01",
         "previousEndDate": "2026-10-31"
       },
-      "generatedAt": "2026-11-30T17:41:15.771Z",
+      "generatedAt": "2026-12-01T08:02:34.459Z",
       "summary": {
-        "activeUsers": 108,
-        "newUsers": 102,
-        "screenPageViews": 209,
-        "sessions": 165,
-        "engagedSessions": 60,
-        "userEngagementDuration": 3295,
-        "eventCount": 674,
+        "activeUsers": 109,
+        "newUsers": 103,
+        "screenPageViews": 211,
+        "sessions": 167,
+        "engagedSessions": 62,
+        "userEngagementDuration": 3341,
+        "eventCount": 683,
         "keyEvents": 0,
-        "totalUsers": 108,
-        "averageEngagementTimeSeconds": 30.5093,
-        "engagementRate": 0.3636,
-        "returningUsers": 14
+        "totalUsers": 109,
+        "averageEngagementTimeSeconds": 30.6514,
+        "engagementRate": 0.3713,
+        "returningUsers": 15
       },
       "previous": {
         "activeUsers": 90,
@@ -2778,18 +2768,18 @@
           },
           {
             "date": "2026-11-30",
-            "activeUsers": 3,
-            "newUsers": 3,
-            "screenPageViews": 6,
-            "sessions": 6,
-            "engagedSessions": 1,
-            "userEngagementDuration": 91,
-            "eventCount": 19,
+            "activeUsers": 5,
+            "newUsers": 4,
+            "screenPageViews": 8,
+            "sessions": 8,
+            "engagedSessions": 3,
+            "userEngagementDuration": 137,
+            "eventCount": 28,
             "keyEvents": 0,
-            "totalUsers": 6,
-            "averageEngagementTimeSeconds": 30.3333,
-            "engagementRate": 0.1667,
-            "returningUsers": 0
+            "totalUsers": 8,
+            "averageEngagementTimeSeconds": 27.4,
+            "engagementRate": 0.375,
+            "returningUsers": 1
           }
         ],
         "previous": [
@@ -3234,23 +3224,18 @@
         "rows": [
           {
             "label": "New",
-            "activeUsers": 102,
-            "sessions": 102
+            "activeUsers": 103,
+            "sessions": 103
           },
           {
             "label": "Returning",
-            "activeUsers": 14,
-            "sessions": 38
+            "activeUsers": 15,
+            "sessions": 39
           },
           {
             "label": "Unclassified",
             "activeUsers": 0,
-            "sessions": 3
-          },
-          {
-            "label": "Unclassified",
-            "activeUsers": 0,
-            "sessions": 22
+            "sessions": 25
           }
         ]
       },
@@ -3263,12 +3248,12 @@
           {
             "label": "Direct",
             "activeUsers": 59,
-            "sessions": 85
+            "sessions": 86
           },
           {
             "label": "Organic Search",
-            "activeUsers": 43,
-            "sessions": 73
+            "activeUsers": 44,
+            "sessions": 74
           },
           {
             "label": "Organic Social",
@@ -3292,8 +3277,8 @@
           },
           {
             "label": "mobile",
-            "activeUsers": 26,
-            "sessions": 39
+            "activeUsers": 27,
+            "sessions": 41
           }
         ]
       },
@@ -3302,8 +3287,8 @@
         "rows": [
           {
             "label": "Indonesia",
-            "activeUsers": 40,
-            "sessions": 93
+            "activeUsers": 41,
+            "sessions": 94
           },
           {
             "label": "United States",
@@ -3323,12 +3308,12 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 59,
-            "sessions": 84
+            "sessions": 87
           },
           {
             "label": "google / organic",
-            "activeUsers": 39,
-            "sessions": 68
+            "activeUsers": 40,
+            "sessions": 70
           },
           {
             "label": "bing / organic",
@@ -3354,11 +3339,6 @@
             "label": "l.instagram.com / referral",
             "activeUsers": 1,
             "sessions": 1
-          },
-          {
-            "label": "(not set)",
-            "activeUsers": 0,
-            "sessions": 3
           }
         ]
       },
@@ -3368,12 +3348,12 @@
           {
             "label": "(direct) / (none)",
             "activeUsers": 59,
-            "sessions": 85
+            "sessions": 86
           },
           {
             "label": "google / organic",
-            "activeUsers": 39,
-            "sessions": 69
+            "activeUsers": 40,
+            "sessions": 70
           },
           {
             "label": "bing / organic",
@@ -3423,10 +3403,10 @@
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
             "type": "Articles",
-            "activeUsers": 37,
-            "views": 50,
-            "eventCount": 221,
-            "engagement": 31.7297
+            "activeUsers": 38,
+            "views": 51,
+            "eventCount": 226,
+            "engagement": 31.1579
           },
           {
             "path": "/library.html",
@@ -3442,9 +3422,9 @@
             "title": "Medical Education Videos",
             "type": "Videos",
             "activeUsers": 4,
-            "views": 14,
-            "eventCount": 28,
-            "engagement": 12.5
+            "views": 15,
+            "eventCount": 32,
+            "engagement": 21.5
           },
           {
             "path": "/traffic.html",
@@ -3625,8 +3605,8 @@
           {
             "path": "/articles/indonesia-cancer-tumor-statistics-2026-policy-update.html",
             "title": "Indonesia Cancer & Tumor Statistics: 2026 Policy Update",
-            "sessions": 46,
-            "engagementRate": 0.5217
+            "sessions": 47,
+            "engagementRate": 0.5319
           },
           {
             "path": "/",
@@ -3643,8 +3623,8 @@
           {
             "path": "/videos.html",
             "title": "Medical Education Videos",
-            "sessions": 7,
-            "engagementRate": 0.7143
+            "sessions": 8,
+            "engagementRate": 0.75
           },
           {
             "path": "/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules.html",
@@ -3755,15 +3735,15 @@
         "rows": [
           {
             "title": "Articles",
-            "activeUsers": 50,
-            "views": 70,
-            "engagement": 35.28
+            "activeUsers": 51,
+            "views": 71,
+            "engagement": 34.7843
           },
           {
             "title": "Videos",
             "activeUsers": 4,
-            "views": 14,
-            "engagement": 12.5
+            "views": 15,
+            "engagement": 21.5
           },
           {
             "title": "Presentations",
@@ -4555,10 +4535,10 @@
     "countryMinimumActiveUsers": 5,
     "scope": "Published public routes only; no private app or participant records."
   },
-  "generatedAt": "2026-11-30T17:41:15.771Z",
+  "generatedAt": "2026-12-01T08:02:34.459Z",
   "realtime": {
     "status": "ok",
-    "generatedAt": "2026-11-30T17:41:15.771Z",
+    "generatedAt": "2026-12-01T08:02:34.459Z",
     "activeUsers": 0,
     "windowMinutes": 30
   }
