@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-01T08:02:34.042Z",
+  "generatedAt": "2026-12-02T09:41:18.642Z",
   "reportingPeriod": {
     "label": "Last 28 days",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-30"
+    "startDate": "2026-11-04",
+    "endDate": "2026-12-01"
   },
   "summary": {
-    "activeUsers": 103,
-    "newUsers": 97,
-    "averageEngagementTimeSeconds": 29.864077669902912,
-    "eventCount": 629
+    "activeUsers": 98,
+    "newUsers": 93,
+    "averageEngagementTimeSeconds": 29.785714285714285,
+    "eventCount": 609
   },
   "topPages": [
     {
       "title": "BA Medicale | Medical Education for Public & Professionals",
-      "views": 55,
-      "activeUsers": 36,
-      "eventCount": 154,
-      "bounceRate": 0.6538461538461539
+      "views": 52,
+      "activeUsers": 32,
+      "eventCount": 146,
+      "bounceRate": 0.673469387755102
     },
     {
       "title": "Indonesia Cancer & Tumor Statistics 2026 | BA Medicale",
-      "views": 46,
-      "activeUsers": 34,
-      "eventCount": 192,
-      "bounceRate": 0.5333333333333333
+      "views": 45,
+      "activeUsers": 33,
+      "eventCount": 186,
+      "bounceRate": 0.5348837209302325
     },
     {
       "title": "Medical Library | BA Medicale",
-      "views": 25,
+      "views": 26,
       "activeUsers": 7,
-      "eventCount": 57,
-      "bounceRate": 0.6
+      "eventCount": 59,
+      "bounceRate": 0.6153846153846154
     },
     {
       "title": "BA Medicale Growth & Education Impact Dashboard",
@@ -90,18 +90,18 @@
     },
     {
       "label": "google / organic",
-      "activeUsers": 37
+      "activeUsers": 33
     },
     {
       "label": "bing / organic",
       "activeUsers": 3
     },
     {
-      "label": "facebook.com / referral",
-      "activeUsers": 2
+      "label": "au.search.yahoo.com / referral",
+      "activeUsers": 1
     },
     {
-      "label": "au.search.yahoo.com / referral",
+      "label": "facebook.com / referral",
       "activeUsers": 1
     },
     {
@@ -116,26 +116,22 @@
   "sessionSources": [
     {
       "label": "(direct) / (none)",
-      "sessions": 82
+      "sessions": 84
     },
     {
       "label": "google / organic",
-      "sessions": 67
+      "sessions": 63
     },
     {
       "label": "bing / organic",
       "sessions": 3
     },
     {
-      "label": "facebook.com / referral",
-      "sessions": 2
-    },
-    {
-      "label": "Not set",
+      "label": "au.search.yahoo.com / referral",
       "sessions": 1
     },
     {
-      "label": "au.search.yahoo.com / referral",
+      "label": "facebook.com / referral",
       "sessions": 1
     },
     {
@@ -150,7 +146,7 @@
   "cities": [
     {
       "label": "Jakarta",
-      "activeUsers": 16
+      "activeUsers": 15
     },
     {
       "label": "San Jose",
@@ -158,18 +154,18 @@
     },
     {
       "label": "Not set",
-      "activeUsers": 9
+      "activeUsers": 8
     },
     {
       "label": "Ashburn",
       "activeUsers": 7
     },
     {
-      "label": "Bandung",
-      "activeUsers": 3
+      "label": "Surabaya",
+      "activeUsers": 4
     },
     {
-      "label": "Depok",
+      "label": "Bandung",
       "activeUsers": 3
     },
     {
@@ -177,15 +173,15 @@
       "activeUsers": 3
     },
     {
-      "label": "Surabaya",
-      "activeUsers": 3
-    },
-    {
       "label": "Beijing",
       "activeUsers": 2
     },
     {
-      "label": "Malang",
+      "label": "Depok",
+      "activeUsers": 2
+    },
+    {
+      "label": "Medan",
       "activeUsers": 2
     }
   ]
