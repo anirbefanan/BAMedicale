@@ -92,7 +92,7 @@ test("Anti-EGFR article preserves the approved source, citation mapping, figures
   assert.match(references[7], /^\[8\] Planchard D, Jänne PA, Cheng Y, et al\./);
   assert.doesNotMatch(body, /MARIPOSA|PAPILLON|11\.1.month response|ORR 40%/i);
   assert.equal(manifest.paragraphs.filter(block => block.tag === "table").length, 2);
-  assert.equal(manifest.paragraphs.filter(block => block.tag === "figure").length, 2);
+  assert.equal(manifest.paragraphs.filter(block => block.tag === "figure").length, 3);
   for (const block of manifest.paragraphs) {
     if (block.text) assert.ok(html.includes(escape(block.text)), `Missing source text: ${block.text.slice(0, 60)}`);
     if (block.tag === "table") for (const row of block.rows) for (const cell of row) assert.ok(html.includes(escape(cell)));

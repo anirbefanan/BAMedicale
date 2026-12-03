@@ -753,10 +753,9 @@ function initArticleReader() {
   if ((!triggers.length && !document.querySelector("[data-article-library]")) || !data.articles) return;
   const dialog = document.createElement("dialog");
   dialog.className = "article-reader";
-  dialog.innerHTML = `<div class="article-reader__shell"><div class="article-reader__bar"><p>BA Medicale digital reader</p><div><a data-article-pdf target="_blank" rel="noopener noreferrer">Open source PDF</a><button type="button" data-article-close aria-label="Close article reader">Close</button></div></div><article class="article-reader__body" tabindex="0"></article></div>`;
+  dialog.innerHTML = `<div class="article-reader__shell"><div class="article-reader__bar"><p>BA Medicale digital reader</p><div><button type="button" data-article-close aria-label="Close article reader">Close</button></div></div><article class="article-reader__body" tabindex="0"></article></div>`;
   document.body.append(dialog);
   const body = dialog.querySelector(".article-reader__body");
-  const pdf = dialog.querySelector("[data-article-pdf]");
   const close = dialog.querySelector("[data-article-close]");
   const renderCompare = (rows = []) => {
     if (!rows.length) return "";
@@ -771,12 +770,6 @@ function initArticleReader() {
     const presentation = data.presentations?.[id];
     const article = presentation || data.articles[id];
     if (!article) return;
-    if (presentation) {
-      pdf.remove();
-    } else {
-      if (!pdf.isConnected) close.before(pdf);
-      pdf.href = safeInternalUrl(article.sourcePdf);
-    }
     body.innerHTML = presentation ? `<header class="article-reader__hero"><p class="eyebrow">Quick Read · Presentation summary</p><h1 id="presentation-quick-title">${escapeHtml(presentation.title)}</h1><p>${escapeHtml(presentation.author.name)}</p><small>${escapeHtml(data.seminars?.[presentation.eventId]?.title||"BA Medicale seminar")} · Source-grounded summary</small></header>${(presentation.quickRead||[]).map(section => `<section class="article-reader__section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.body)}</p><small>Source slides ${escapeHtml(section.pages)}</small></section>`).join("")}<section class="article-page-tools"><a class="button button-dark" href="${safeInternalUrl(`/${presentation.canonicalUrl}`)}">Full Read</a></section>` : `<header class="article-reader__hero"><p class="eyebrow">${escapeHtml(article.label)}</p><div class="article-page-badges"><span>${escapeHtml(articlePrimaryAudience(article))}</span><span>${escapeHtml(diseaseGroupById(article.primaryDiseaseGroup)?.name || "General medical education")}</span>${articleDiseaseCondition(article) ? `<span>${escapeHtml(articleDiseaseCondition(article))}</span>` : ""}</div><h1>${escapeHtml(article.title)}</h1><p>${escapeHtml(article.dek)}</p><small class="article-byline">By ${escapeHtml(articleAuthor(article))}${article.publishedDate ? ` · Published: ${escapeHtml(formatPublishedDate(article.publishedDate))}` : ""}</small>${article.stats?.length ? `<div class="article-reader__stats">${article.stats.map(([value, label]) => `<div><strong>${escapeHtml(value)}</strong><span>${escapeHtml(label)}</span></div>`).join("")}</div>` : ""}</header><section class="article-reader__intro">${article.intro.map((item) => `<p>${escapeHtml(item)}</p>`).join("")}</section>${article.sections.map(renderSection).join("")}<section class="article-reader__takeaways"><p class="eyebrow">Key educational takeaways</p><h2>What to carry into the next conversation.</h2><ul>${article.takeaways.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul></section><section class="article-reader__references"><p class="eyebrow">References and sources</p>${article.references.map((item) => `<p>${escapeHtml(item)}</p>`).join("")}</section>`;
     dialog.querySelector(".article-reader__actions")?.remove();
     dialog.classList.toggle("article-reader--presentation", Boolean(presentation));
@@ -1456,6 +1449,7 @@ function renderVideoHub() {
     if (posterUrl) media.poster = posterUrl;
     media.title = String(video.title || "BA Medicale video");
     media.controls = true;
+    media.setAttribute("controlslist", "nodownload");
     media.preload = autoplay ? "metadata" : "none";
     media.autoplay = Boolean(autoplay);
     media.playsInline = true;

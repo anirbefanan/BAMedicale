@@ -4,8 +4,8 @@ function render(root,book){
   const base=path.dirname(book.pageManifest),file=path.join(root,base,'full-read.json');
   if(!fs.existsSync(file))throw Error(`${book.id}: Full Read preparation is required before publication`);
   const data=JSON.parse(fs.readFileSync(file,'utf8'));
-  const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,book.sourcePdf))).digest('hex');
-  if(data.sourceSha256!==hash||data.pages.length!==book.pages.length)throw Error('Full Read source integrity mismatch');
+  const manifest=JSON.parse(fs.readFileSync(path.join(root,book.pageManifest),'utf8'));
+  if(!/^[a-f0-9]{64}$/.test(data.sourceSha256)||data.sourceSha256!==manifest.sourceSha256||data.pages.length!==book.pages.length)throw Error('Full Read source integrity mismatch');
   const toc=[];
   const body=data.pages.map((page,i)=>{
     let furniture=[];
@@ -19,7 +19,7 @@ function render(root,book){
         if(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,base,s.image))).digest('hex')!==s.sha256)throw Error('Full Read figure integrity mismatch');
         const label=s.type==='table-image'?'Source table':s.type==='source-fragment'?'Original source detail':'Source figure';
         if(s.rows)return `<div class="source-table" role="region" tabindex="0" aria-label="Source table, original PDF page ${i+1}"><table>${s.rows.map((row,r)=>'<tr>'+row.map(cell=>`<${r?'td':'th scope="col"'}>${esc(cell).replace(/\n/g,'<br>')}</${r?'td':'th'}>`).join('')+'</tr>').join('')}</table></div>`;
-        return `<figure class="ebook-source-figure"><div class="ebook-source-visual${s.type==='table-image'?' ebook-source-visual--table':''}" tabindex="0" role="region" aria-label="${label}, original PDF page ${i+1}"><a href="/${esc(base+'/'+s.image)}" target="_blank" rel="noopener noreferrer" aria-label="Enlarge ${label.toLowerCase()}"><img src="/${esc(base+'/'+s.image)}" width="${Number(s.width)}" height="${Number(s.height)}" alt="${label}, preserved from original PDF page ${i+1}" loading="lazy" decoding="async"></a></div><figcaption>${s.caption?esc(s.caption)+' · ':''}<a href="/${esc(book.sourcePdf)}#page=${i+1}">Inspect original ${label.toLowerCase()}</a></figcaption></figure>`;
+        return `<figure class="ebook-source-figure"><div class="ebook-source-visual${s.type==='table-image'?' ebook-source-visual--table':''}" tabindex="0" role="region" aria-label="${label}, original PDF page ${i+1}"><a href="/${esc(base+'/'+s.image)}" target="_blank" rel="noopener noreferrer" aria-label="Enlarge ${label.toLowerCase()}"><img src="/${esc(base+'/'+s.image)}" width="${Number(s.width)}" height="${Number(s.height)}" alt="${label}, preserved from original PDF page ${i+1}" loading="lazy" decoding="async"></a></div>${s.caption?`<figcaption>${esc(s.caption)}</figcaption>`:''}</figure>`;
       }
       return s.type==='list-item'?`<ul class="ebook-source-list"><li>${esc(s.text)}</li></ul>`:`<p>${esc(s.text)}</p>`;
     }).join('');

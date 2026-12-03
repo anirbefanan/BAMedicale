@@ -36,7 +36,7 @@ test("Article release contract produces only canonical public record and receipt
   const f=fixture("Article");t.after(()=>fs.rmSync(f.root,{recursive:true,force:true}));
   const result=applyPublication(f.root,f.request);
   assert.equal(result.record.slug,f.manifest.slug);
-  assert.equal(result.record.sourcePdf,f.manifest.assets.source.path);
+  assert.equal(result.record.sourcePdf,undefined);
   assert.equal(result.record.cover,f.manifest.assets.artwork.path);
   assert.match(fs.readFileSync(path.join(f.root,"content.js"),"utf8"),/qa-source-article/);
   const receipt=JSON.parse(fs.readFileSync(path.join(f.root,"data/jumi-publications",`${f.manifest.contentId}.json`),"utf8"));
@@ -67,7 +67,7 @@ test("private Article source provenance crosses the contract as a hash, not a pu
   fs.writeFileSync(path.join(f.root,f.request),JSON.stringify(f.manifest,null,2));
   fs.unlinkSync(path.join(f.root,`assets/articles/${f.manifest.slug}/source.pdf`));
   const result=applyPublication(f.root,f.request,{dryRun:true});
-  assert.equal(result.record.sourcePdf,"");
+  assert.equal(result.record.sourcePdf,undefined);
   assert.equal(result.receipt.sourceSha256,f.manifest.assets.source.sha256);
   assert.doesNotMatch(JSON.stringify(result.record),/Drive|folder|admin|private/i);
   assert.throws(()=>validateReleasePaths(f.manifest,[`assets/articles/${f.manifest.slug}/source.pdf`]),/disallowed paths/);
@@ -93,7 +93,7 @@ test("eBook release requires explicit public-reader source approval",t=>{
   assert.throws(()=>validateManifest(f.manifest,f.root,{requirePrepared:false}),/explicit approval/);
 });
 
-test("Seminar release produces the canonical event record without private operational data",t=>{const f=fixture("Seminar");t.after(()=>fs.rmSync(f.root,{recursive:true,force:true}));const result=applyPublication(f.root,f.request,{dryRun:true}),html=renderEvent({event:result.record,index:0,seminars:[result.record],diseaseGroup:{name:"Endocrine & Metabolic Diseases"},domain:"https://bamedicale.com"});assert.equal(result.record.id,f.manifest.slug);assert.equal(result.record.artwork,f.manifest.assets.artwork.path);assert.equal(result.receipt.publicUrl,`https://bamedicale.com/events/${f.manifest.slug}.html`);assert.match(html,/Registration tools/);assert.match(html,/Google Calendar/);assert.match(html,/Add to Calendar \(\.ics\)/);assert.doesNotMatch(JSON.stringify(result.record)+html,/registrant|payment status|attendance status|Drive|folder id|admin identity/i);});
+test("Seminar release produces the canonical event record without private operational data",t=>{const f=fixture("Seminar");t.after(()=>fs.rmSync(f.root,{recursive:true,force:true}));const result=applyPublication(f.root,f.request,{dryRun:true}),html=renderEvent({event:result.record,index:0,seminars:[result.record],diseaseGroup:{name:"Endocrine & Metabolic Diseases"},domain:"https://bamedicale.com"});assert.equal(result.record.id,f.manifest.slug);assert.equal(result.record.artwork,f.manifest.assets.artwork.path);assert.equal(result.receipt.publicUrl,`https://bamedicale.com/events/${f.manifest.slug}.html`);assert.match(html,/Registration tools/);assert.match(html,/Google Calendar/);assert.doesNotMatch(html,/<a[^>]*\sdownload/);assert.doesNotMatch(JSON.stringify(result.record)+html,/registrant|payment status|attendance status|Drive|folder id|admin identity/i);});
 
 test("Seminar preparation creates verified permanent-registration QR and calendar assets",async t=>{const f=fixture("Seminar");t.after(()=>fs.rmSync(f.root,{recursive:true,force:true}));await prepareSeminar(f.root,f.request,`assets/events/${f.manifest.slug}`);const folder=path.join(f.root,"assets/events",f.manifest.slug);for(const name of["registration-qr.svg","registration-qr.png",`${f.manifest.slug}.ics`])assert.equal(fs.existsSync(path.join(folder,name)),true);const calendar=fs.readFileSync(path.join(folder,`${f.manifest.slug}.ics`),"utf8");assert.match(calendar,/BEGIN:VEVENT/);assert.match(calendar,/DTSTART:20261020T020000Z/);assert.match(calendar,/DTEND:20261020T040000Z/);assert.match(calendar,/LOCATION:Zoom/);assert.match(calendar,/URL:https:\/\/bamedicale\.com\/events\/qa-source-seminar\.html/);assert.doesNotMatch(calendar,/Drive|token|admin|registrant/i);});
 
@@ -109,7 +109,7 @@ test("Presentation contract keeps download approval, association, Quick Read, me
   const pages=JSON.parse(fs.readFileSync(path.join(f.root,base,"pages.json"),"utf8"));pages.videoSha256=sha(video);fs.writeFileSync(path.join(f.root,base,"pages.json"),JSON.stringify(pages,null,2));
   fs.writeFileSync(path.join(f.root,f.request),JSON.stringify(f.manifest,null,2));
   const result=applyPublication(f.root,f.request,{dryRun:true});
-  assert.equal(result.record.video,`${base}/video.mp4`);assert.equal(result.record.videoPage,1);assert.equal(result.record.cover,`${base}/infographic.png`);assert.equal(result.record.downloadable,true);
+  assert.equal(result.record.video,`${base}/video.mp4`);assert.equal(result.record.videoPage,1);assert.equal(result.record.cover,`${base}/infographic.png`);assert.equal(result.record.downloadable,undefined);
   const privateSource=structuredClone(f.manifest);privateSource.assets.source.public=false;privateSource.assets.source.path="";privateSource.metadata.publication.sourceDownloadApproved=false;
   assert.throws(()=>validateManifest(privateSource,f.root,{requirePrepared:false}),/explicit approval/);
   const wrongSpeaker=structuredClone(f.manifest);wrongSpeaker.metadata.publication.speakerId="unknown-speaker";

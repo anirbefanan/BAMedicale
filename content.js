@@ -93,7 +93,7 @@ window.BAMEDICALE_DATA = {
       updatedDate: "",
       sortOrder: 1,
       focalPosition: "50% 50%",
-      sourcePdf: "assets/articles/indonesia-cancer-statistics-report.pdf",
+      originalPages: "assets/articles/indonesia-cancer-tumor-statistics-2026-policy-update/original-pages.json",
       cover: "assets/articles/indonesia-cancer-statistics-2026-cover.jpg",
       label: "Health policy brief",
       stats: [
@@ -202,7 +202,7 @@ window.BAMEDICALE_DATA = {
       updatedDate: "",
       sortOrder: 0,
       focalPosition: "50% 50%",
-      sourcePdf: "assets/articles/nutri-level-metabolic-disease-prevention-source.pdf",
+      originalPages: "assets/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention/original-pages.json",
       cover: "assets/articles/nutri-level-metabolic-disease-prevention-cover.jpg",
       label: "Patient guide",
       intro: [
@@ -347,7 +347,7 @@ window.BAMEDICALE_DATA = {
       updatedDate: "",
       sortOrder: 2,
       focalPosition: "50% 50%",
-      sourcePdf: "assets/articles/tumor-vs-cancer-educational-article.pdf",
+      originalPages: "assets/articles/tumor-vs-cancer-understanding-the-difference/original-pages.json",
       cover: "assets/articles/tumor-vs-cancer-educational-guide.jpg",
       label: "Public education guide",
       intro: [
@@ -461,7 +461,6 @@ window.BAMEDICALE_DATA = {
       sortOrder: 4,
       focalPosition: "50% 50%",
       cover: "assets/articles/thyroid-cancer-four-main-types/poster.jpg",
-      sourceFile: "assets/articles/thyroid-cancer-four-main-types/source.docx",
       sourceManifest: "assets/articles/thyroid-cancer-four-main-types/manuscript.json",
       label: "Doctor education article",
       intro: [],
@@ -503,7 +502,6 @@ window.BAMEDICALE_DATA = {
       sortOrder: 6,
       focalPosition: "50% 50%",
       cover: "assets/articles/thyroid-cancer-staging-risk-stratification/poster.jpg",
-      sourceFile: "assets/articles/thyroid-cancer-staging-risk-stratification/source.docx",
       sourceManifest: "assets/articles/thyroid-cancer-staging-risk-stratification/manuscript.json",
       label: "Doctor education article",
       intro: [],
@@ -542,7 +540,6 @@ window.BAMEDICALE_DATA = {
       sortOrder: 5,
       focalPosition: "50% 50%",
       cover: "assets/articles/targeted-oncology-anti-egfr-therapeutics/poster.jpg",
-      sourceFile: "assets/articles/targeted-oncology-anti-egfr-therapeutics/source.docx",
       sourceManifest: "assets/articles/targeted-oncology-anti-egfr-therapeutics/manuscript.json",
       label: "Doctor education article",
       intro: [],
@@ -703,9 +700,7 @@ window.BAMEDICALE_DATA = {
     "cover": "",
     "author": null,
     "description": "Placeholder catalog preview. Content coming soon.",
-    "sourcePdf": null,
     "pages": [],
-    "downloadable": false,
     "access": "free",
     "commerceStatus": "not-for-sale"
   },
@@ -748,7 +743,6 @@ window.BAMEDICALE_DATA = {
     },
     "publisher": "BA Medicale Medical Series",
     "description": "Ultrasonographic evaluation, Bethesda risk stratification, and targeted therapeutic strategies for thyroid nodules. A nine-page clinical reference from BA Medicale Medical Series.",
-    "sourcePdf": "assets/ebooks/advanced-diagnostics-and-management-of-thyroid-nodules/source.pdf",
     "sourcePages": true,
     "pageAspect": 1.2941176470588236,
     "pageManifest": "assets/ebooks/advanced-diagnostics-and-management-of-thyroid-nodules/pages.json",
@@ -790,7 +784,6 @@ window.BAMEDICALE_DATA = {
         "title": "Source PDF page 9"
       }
     ],
-    "downloadable": false,
     "access": "free",
     "commerceStatus": "not-for-sale"
   },
@@ -809,9 +802,7 @@ window.BAMEDICALE_DATA = {
     "cover": "",
     "author": null,
     "description": "Placeholder catalog preview. Content coming soon.",
-    "sourcePdf": null,
     "pages": [],
-    "downloadable": false,
     "access": "free",
     "commerceStatus": "not-for-sale"
   },
@@ -830,9 +821,7 @@ window.BAMEDICALE_DATA = {
     "cover": "",
     "author": null,
     "description": "Placeholder catalog preview. Content coming soon.",
-    "sourcePdf": null,
     "pages": [],
-    "downloadable": false,
     "access": "free",
     "commerceStatus": "not-for-sale"
   },
@@ -851,9 +840,7 @@ window.BAMEDICALE_DATA = {
     "cover": "",
     "author": null,
     "description": "Placeholder catalog preview. Content coming soon.",
-    "sourcePdf": null,
     "pages": [],
-    "downloadable": false,
     "access": "free",
     "commerceStatus": "not-for-sale"
   }
@@ -970,7 +957,6 @@ window.BAMEDICALE_JUMI_PUBLICATIONS = {
       "description": "This physician-led educational monograph translates complex vascular pathophysiology, clinical metrics, screening protocols, and dual-pillar treatment strategies into clear, digestible, and actionable health literacy.",
       "sourceAttribution": "BA Medicale Clinical Monograph Series",
       "sourcePublicationDate": "",
-      "sourcePdf": "assets/ebooks/the-silent-elevation-understanding-high-blood-pressure/source.pdf",
       "sourcePages": true,
       "pageAspect": 1.4142851383223918,
       "pageManifest": "assets/ebooks/the-silent-elevation-understanding-high-blood-pressure/pages.json",
@@ -1000,7 +986,6 @@ window.BAMEDICALE_JUMI_PUBLICATIONS = {
           "title": "Source PDF page 6"
         }
       ],
-      "downloadable": false,
       "access": "free",
       "commerceStatus": "not-for-sale"
     },
@@ -1048,7 +1033,6 @@ window.BAMEDICALE_JUMI_PUBLICATIONS = {
       "description": "A clinical guide to cat-transmitted Sporothrix brasiliensis infection, covering pathogen biology, transmission, feline and human manifestations, diagnosis, treatment, and coordinated One Health prevention.",
       "sourceAttribution": "BA Medicale Clinical Educational Series — Monograph Vol. 12",
       "sourcePublicationDate": "",
-      "sourcePdf": "assets/ebooks/feline-fungal-zoonoses-cat-transmitted-sporotrichosis/source.pdf",
       "sourcePages": true,
       "pageAspect": 1.4142851383223918,
       "pageManifest": "assets/ebooks/feline-fungal-zoonoses-cat-transmitted-sporotrichosis/pages.json",
@@ -1102,7 +1086,6 @@ window.BAMEDICALE_JUMI_PUBLICATIONS = {
           "title": "Source PDF page 12"
         }
       ],
-      "downloadable": false,
       "access": "free",
       "commerceStatus": "not-for-sale"
     },
@@ -1139,7 +1122,6 @@ window.BAMEDICALE_DATA.presentations = {
     indexable: true,
     canonicalUrl: "presentations/current-diagnostic-approach-and-therapy-selection-for-thyroid-nodules.html",
     cover: "assets/presentations/current-diagnostic-approach-and-therapy-selection-for-thyroid-nodules/infographic.png",
-    sourcePdf: "assets/presentations/current-diagnostic-approach-and-therapy-selection-for-thyroid-nodules/current-diagnostic-approach-and-therapy-selection-for-thyroid-nodules.pdf",
     video: "assets/presentations/current-diagnostic-approach-and-therapy-selection-for-thyroid-nodules/presentation-video.mp4",
     sourceManifest: "data/thyroid-presentation-source.json",
     sourceAttribution: "Original presentation supplied for the 19 September 2026 thyroid-nodule seminar",
@@ -1180,10 +1162,7 @@ window.BAMEDICALE_DATA.presentations = {
   "coverWidth": 1280,
   "coverHeight": 720,
   "infographic": true,
-  "sourceFile": "assets/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules/original.pptx",
   "sourceFormat": "PPTX",
-  "downloadFile": "assets/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules/original.pdf",
-  "downloadFormat": "PDF",
   "sourceManifest": "assets/presentations/ultrasound-imaging-and-tirads-classification-in-thyroid-nodules/pages.json",
   "sourceAttribution": "Original presentation supplied for the 19 September 2026 thyroid-nodule seminar",
   "summary": "A 25-slide presentation on ultrasound imaging, thyroid anatomy, ACR TI-RADS, risk stratification and source references.",
@@ -1234,10 +1213,7 @@ window.BAMEDICALE_DATA.presentations = {
   "coverWidth": 1280,
   "coverHeight": 720,
   "infographic": true,
-  "sourceFile": "assets/presentations/bethesda-system-for-reporting-thyroid-cytopathology/original.pptx",
   "sourceFormat": "PPTX",
-  "downloadFile": "assets/presentations/bethesda-system-for-reporting-thyroid-cytopathology/original.pdf",
-  "downloadFormat": "PDF",
   "sourceManifest": "assets/presentations/bethesda-system-for-reporting-thyroid-cytopathology/pages.json",
   "sourceAttribution": "Original presentation supplied for the 19 September 2026 thyroid-nodule seminar",
   "summary": "Standardized cytologic diagnosis for thyroid FNA",

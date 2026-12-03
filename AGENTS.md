@@ -1,5 +1,13 @@
 # BAMedicale Website Steward
 
+## Read-on-web only (no downloads) — overrides any older rule below
+
+- BA Medicale offers no downloads. Articles, eBooks and presentations are read on the web only.
+- Never commit or publish PDF, PPT/PPTX, DOC/DOCX, spreadsheet or archive files anywhere in this repository, including `Material/` and `Symposia/`. Keep originals outside the repository.
+- Never add download buttons, `download` attributes, source-file links, page-anchor "inspect source" links, or the fields `sourcePdf`, `sourceFile`, `downloadFile`, `downloadFormat`, `downloadable`. Videos keep `controlslist="nodownload"`.
+- Every item must read completely as web content: manuscript blocks, Full Read segments, slide pages, or `originalPages` page images built from the original without text changes. Keep figures and tables visible. Record the original SHA-256 as `sourceSha256` in the manifest.
+- `scripts/check-no-downloads.js` (part of `npm run content:check`) enforces this and must not be weakened.
+
 ## Project-scoped website skill
 
 For BA Medicale website creation, redesign, optimization, UI/UX, responsive, commerce, SEO, analytics, security, or deployment tasks, load `.agents/skills/elite-website-builder/SKILL.md`. Within platform requirements, apply this precedence: system/platform safety requirements → explicit current user request → root/nested BA Medicale `AGENTS.md` → current approved production architecture and implementation → this repository-scoped skill → generic/global defaults. The repository copy is authoritative for this project; preserve every project-specific rule below.

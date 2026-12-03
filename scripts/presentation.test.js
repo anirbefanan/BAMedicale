@@ -12,7 +12,7 @@ const html=fs.readFileSync(p.canonicalUrl,'utf8');
 const hash=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 test('presentation retains every source page, extracted text and original asset',()=>{
- assert.equal(hash(p.sourcePdf),manifest.sourceSha256);
+ assert.match(manifest.sourceSha256,/^[a-f0-9]{64}$/);assert(!p.sourcePdf&&!p.sourceFile&&!p.downloadFile);
  assert.equal(hash(p.video),manifest.videoSha256);
  assert.equal(manifest.pages.length,20);
  let previous=-1;

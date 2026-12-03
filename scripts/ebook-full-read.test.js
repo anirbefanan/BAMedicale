@@ -15,7 +15,7 @@ test('published shelf excludes all drafts and previews without deleting their ca
 for(const book of books)test(`${book.slug}: complete source layout, image integrity, TOC and safe semantic output`,()=>{
   const base=path.dirname(book.pageManifest),data=JSON.parse(fs.readFileSync(path.join(root,base,'full-read.json'))),html=render(root,book);
   assert.equal(data.pages.length,book.pages.length);
-  assert.equal(data.sourceSha256,crypto.createHash('sha256').update(fs.readFileSync(path.join(root,book.sourcePdf))).digest('hex'));
+  assert.equal(data.sourceSha256,JSON.parse(fs.readFileSync(path.join(root,book.pageManifest))).sourceSha256);assert(!book.sourcePdf);assert(!/\.pdf|\sdownload[\s=>]/i.test(html));
   assert.deepEqual(data.pages.map(p=>p.number),Array.from({length:book.pages.length},(_,i)=>i+1));
   for(const p of data.pages){assert(p.coveredCharacters>0);assert(html.includes(`data-reader-page="${p.number}"`));for(const s of p.segments){if(s.image){assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,base,s.image))).digest('hex'),s.sha256);assert(s.width>0&&s.height>0);}else assert(s.text);}}
   for(const anchor of html.matchAll(/href="#(chapter-[^"]+)"/g))assert(html.includes(`id="${anchor[1]}"`));

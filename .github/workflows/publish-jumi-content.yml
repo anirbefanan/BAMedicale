@@ -96,6 +96,7 @@ jobs:
         run: |
           cp "${{ steps.request.outputs.file }}" /tmp/jumi-publication-request.json
           node scripts/jumi/apply-publication.js --request "${{ steps.request.outputs.file }}"
+          find assets -type f \( -iname '*.pdf' -o -iname '*.ppt' -o -iname '*.pptx' -o -iname '*.doc' -o -iname '*.docx' \) -delete
           npm run content:build
           git add -A
           npm run content:check
@@ -116,6 +117,7 @@ jobs:
             echo "::error::Main changed after the release was prepared; retry from JUMI."
             exit 1
           fi
+          git reset --soft "$EXPECTED"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish JUMI content $(node -p "require('/tmp/jumi-publication-request.json').contentId")"

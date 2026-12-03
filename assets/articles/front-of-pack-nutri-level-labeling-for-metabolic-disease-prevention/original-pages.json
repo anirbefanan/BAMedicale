@@ -1,0 +1,40 @@
+{
+  "sourceSha256": "5471c7b182166030fe4a40e2dfe296cba999f61b57d2912919275bf8ab613135",
+  "pages": [
+    {
+      "page": 1,
+      "image": "assets/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention/original-page-1.jpg",
+      "width": 1401,
+      "height": 1981,
+      "imageSha256": "b6254705384ead05a6f9d931f58ebdff5b4f9025cdd75381e600bb00bf84cf19"
+    },
+    {
+      "page": 2,
+      "image": "assets/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention/original-page-2.jpg",
+      "width": 1401,
+      "height": 1981,
+      "imageSha256": "c4da5e878ad48742f0dfa1542097cb3fd157c9c41d895bb01c959b63b93d56cc"
+    },
+    {
+      "page": 3,
+      "image": "assets/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention/original-page-3.jpg",
+      "width": 1401,
+      "height": 1981,
+      "imageSha256": "80d278581225a0cbb41f799f3cdb771de92921eed8b7f2cdfb181c193db82b49"
+    },
+    {
+      "page": 4,
+      "image": "assets/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention/original-page-4.jpg",
+      "width": 1401,
+      "height": 1981,
+      "imageSha256": "54e5cefeca73973217f199eea77b226a78a28756aa42801efcce2bc3843f4b4c"
+    },
+    {
+      "page": 5,
+      "image": "assets/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention/original-page-5.jpg",
+      "width": 1401,
+      "height": 1981,
+      "imageSha256": "8af8849bb8400563b75ada2d0b678f9da1d8591d936f7709650cd692ffbf4f94"
+    }
+  ]
+}

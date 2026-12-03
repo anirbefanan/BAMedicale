@@ -39,11 +39,9 @@ const sourceManuscripts = new Map();
 const readSourceManuscript = (article) => {
   if (!article.sourceManifest) return null;
   const manifestPath = path.resolve(root, article.sourceManifest);
-  const sourcePath = path.resolve(root, article.sourceFile || "");
-  assert(manifestPath.startsWith(root + path.sep) && sourcePath.startsWith(root + path.sep), `${article.id}: source paths must stay inside the repository`);
+  assert(manifestPath.startsWith(root + path.sep), `${article.id}: source paths must stay inside the repository`);
   const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
-  const actualHash = crypto.createHash("sha256").update(fs.readFileSync(sourcePath)).digest("hex");
-  assert(manifest.sourceSha256 === actualHash, `${article.id}: manuscript no longer matches its author-supplied DOCX`);
+  assert(/^[a-f0-9]{64}$/.test(manifest.sourceSha256), `${article.id}: manuscript must record its source checksum`);
   assert(Array.isArray(manifest.paragraphs) && manifest.paragraphs.length > 0, `${article.id}: source manuscript is empty`);
   assert(manifest.paragraphs.every((entry) => {
     if (["p", "h2", "h3", "li"].includes(entry.tag)) return typeof entry.text === "string" && entry.text.trim();
@@ -116,6 +114,17 @@ const renderSourceManuscript = (blocks) => {
   if (listOpen) html += "</ul>";
   return `<section class="seo-article-section seo-article-manuscript" data-source-manuscript>${html}</section>`;
 };
+const renderOriginalPages = (article) => {
+  if (!article.originalPages) return "";
+  const data = JSON.parse(fs.readFileSync(path.join(root, article.originalPages), "utf8"));
+  assert(/^[a-f0-9]{64}$/.test(data.sourceSha256) && data.pages.length, `${article.id}: original page view is incomplete`);
+  const pages = data.pages.map((page, index) => {
+    assert(page.page === index + 1 && crypto.createHash("sha256").update(fs.readFileSync(path.join(root, page.image))).digest("hex") === page.imageSha256, `${article.id}: original page ${index + 1} is missing or modified`);
+    const alt = `${article.title}: original document page ${page.page} of ${data.pages.length}`;
+    return `<figure class="seo-article-manuscript-figure seo-article-original-page"><button type="button" data-lightbox-image="${relative(page.image)}" data-lightbox-alt="${escape(alt)}" aria-label="Enlarge original page ${page.page}"><img src="${relative(page.image)}" alt="${escape(alt)}" width="${page.width}" height="${page.height}" loading="lazy"></button>${page.text ? `<details><summary>Read page ${page.page} as text</summary><p style="white-space:pre-line">${escape(page.text).replace(/\n/g, "&#10;")}</p></details>` : ""}</figure>`;
+  }).join("");
+  return `<section class="seo-article-section seo-article-original" data-original-pages><h2>Original document, page by page</h2>${pages}</section>`;
+};
 const renderPaperSource = (article, authorNames) => {
   const paper = article.paper;
   if (!paper) return "";
@@ -156,7 +165,7 @@ const renderPage = (article, index) => {
   const relatedContent = contentRegistry.related(article.id, contentRegistry.query().length)
     .filter((record) => record.audiences.includes(article.primaryAudience)).slice(0, 3);
   const socialText = `${article.title} — ${canonical}`;
-  const renderedReferences = `<section class="seo-article-section seo-article-references"><h2>${escape(article.referencesTitle || "References and sources")}</h2>${article.referencesOrdered ? `<ol>${article.references.map((text) => `<li>${escape(text)}</li>`).join("")}</ol>` : `<ul>${article.references.map((text) => `<li>${escape(text)}</li>`).join("")}</ul>`}${article.sourcePdf ? `<a class="button button-outline" href="${relative(article.sourcePdf)}">Open source PDF</a>` : ""}</section>`;
+  const renderedReferences = `<section class="seo-article-section seo-article-references"><h2>${escape(article.referencesTitle || "References and sources")}</h2>${article.referencesOrdered ? `<ol>${article.references.map((text) => `<li>${escape(text)}</li>`).join("")}</ol>` : `<ul>${article.references.map((text) => `<li>${escape(text)}</li>`).join("")}</ul>`}</section>`;
   const renderedSections = article.sections.map(renderSection).join("");
   const bodySections = sourceManuscripts.has(article.id) ? renderSourceManuscript(sourceManuscripts.get(article.id)) : article.paper ? [
     renderPaperSource(article, authorNames),
@@ -212,7 +221,7 @@ const renderPage = (article, index) => {
         <div class="seo-article-heading"><p class="eyebrow">${escape(article.label)}</p><div class="article-page-badges">${article.scientificWork ? [registryApi.publicAudienceLabel(article.primaryAudience), ...(article.secondaryDiseaseGroups || []).map((id) => diseaseGroups.get(id)?.name).filter(Boolean), diseaseGroup.name, article.primaryTopic].map((label) => `<span>${escape(label)}</span>`).join("") : `<span>${escape(registryApi.publicAudienceLabel(article.primaryAudience))}</span><span>${escape(diseaseGroup.name)}</span>${article.diseaseCondition ? `<span>${escape(article.diseaseCondition)}</span>` : ""}<span>${escape(article.primaryTopic)}</span>`}</div><h1>${escape(article.title)}</h1><p>${escape(article.dek)}</p><div class="seo-article-meta"><small class="article-byline">By ${escape(authorNames)} · Published: ${escape(publicationDate)}</small>${originalPublication ? `<small class="article-source-meta">Original publication: ${escape(originalPublication)}</small>` : ""}<small class="article-source-meta">${article.scientificWork ? "Journal" : "Sources"}: ${escape(article.sourceAttribution)}</small></div></div>
       </header>
       <div class="seo-article-body">
-      ${bodySections}
+      ${bodySections}${renderOriginalPages(article)}
       </div>${relatedContent.length ? `
       <section class="seo-related seo-related--publications"><h2>Related learning</h2>${require('./related-learning').render(relatedContent)}</section>` : ""}
       <section class="article-page-tools"><div class="article-share"><button type="button" class="button button-outline" data-share-toggle aria-expanded="false">Share</button><div class="article-share__menu" data-share-menu hidden><div class="article-share__menu-head"><b>Share article</b><button type="button" data-share-close aria-label="Close share options">Close</button></div><a target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=${encodeURIComponent(socialText)}">WhatsApp</a><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(canonical)}">Facebook</a><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(article.title)}&url=${encodeURIComponent(canonical)}">X</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(canonical)}">LinkedIn</a><button type="button" data-copy-link="${canonical}">Copy Link</button></div></div><button type="button" class="button button-dark" data-promote-open>Promote Article</button></section>

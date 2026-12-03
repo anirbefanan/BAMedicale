@@ -77,7 +77,8 @@ test('locked renderer owns SEO, social logo, source-date display, discovery, and
 test('canonical thyroid eBook keeps approved source and cover byte hashes',()=>{
   const base=path.join(root,'assets/ebooks/advanced-diagnostics-and-management-of-thyroid-nodules');
   const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(path.join(base,file))).digest('hex');
-  assert.equal(hash('source.pdf'),'f4f343127249471198573576b0b2a73b9a4a070001ff0c0a8c0d32e9eff98c7e');
+  assert.equal(fs.existsSync(path.join(base,'source.pdf')),false);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(base,'pages.json'),'utf8')).sourceSha256,'f4f343127249471198573576b0b2a73b9a4a070001ff0c0a8c0d32e9eff98c7e');
   assert.equal(hash('cover.jpg'),'318214abe46c3b7cbcef795dafb3bff2815d8879303ceee1cf4b79b441035249');
   const manifest=JSON.parse(fs.readFileSync(path.join(base,'pages.json'),'utf8'));
   assert.equal(manifest.pages.length,9);
