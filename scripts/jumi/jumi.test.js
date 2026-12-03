@@ -116,8 +116,7 @@ test("JUMI Content OS adds type-specific publishing without replacing seminar CR
   for(const label of ["Publishing Trend","Content Mix","Audience Coverage","Content Inventory","Coverage Gaps","Content Calendar","Recent Publishing Activity","Seminar Operations","Content Health","System Health"])assert.match(client,new RegExp(label));
   for(const tab of ["Seminars","Articles","eBooks","Event Details","Event Tools"])assert.match(client,new RegExp(tab));
   assert.doesNotMatch(client,/\bDoD\b|day-over-day/i);
-  assert.match(backend,/jumiTrafficSnapshot_/);
-  assert.match(backend,/traffic-summary\.json/);
+  assert.doesNotMatch(backend,/jumiTrafficSnapshot_|traffic-summary/);
 });
 
 test("content lifecycle and publication actions remain server-authorized and auditable",()=>{

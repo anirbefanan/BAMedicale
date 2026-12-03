@@ -130,5 +130,4 @@ test('19 Sep Seminar, attendance, quizzes, presentation, lifecycle hooks, and Co
   assert.match(client,/Attendance validation → eligibility → review → generate → approve → send/);
   assert.match(client,/BA Medicale participation certificates remain separate from official SKP\/LMS certificates/);
   assert.match(client,/Seminar Operations/);
-  assert.match(backend,/traffic-summary\.json/);
 });
