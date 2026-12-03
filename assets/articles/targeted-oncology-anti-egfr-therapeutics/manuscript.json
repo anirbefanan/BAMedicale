@@ -168,17 +168,6 @@
     },
     {
       "tag": "h3",
-      "text": "Historical approval timeline (source figure retained for editorial reference)"
-    },
-    {
-      "tag": "figure",
-      "src": "assets/articles/targeted-oncology-anti-egfr-therapeutics/approval-timeline.png",
-      "alt": "Historical approval timeline (source figure retained for editorial reference)",
-      "width": 840,
-      "height": 390
-    },
-    {
-      "tag": "h3",
       "text": "Molecular mechanisms of action and cellular pathways"
     },
     {

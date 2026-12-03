@@ -1,5 +1,12 @@
 # BAMedicale Website Steward
 
+## Content protection (permanent) — overrides any older rule below
+
+- Never edit, rewrite, correct, crop or redesign approved or doctor-made articles, eBooks, presentations or media unless Nana explicitly asks for that specific change.
+- This includes wording, spelling, figures, tables, slides, images, video and layout inside the content, and adding or removing material from it.
+- If you find a problem, report it and leave the content as is.
+- A task about access or publishing (links, files, formats) changes only access. If an item cannot be handled without changing its content, leave that item and report it.
+
 ## Read-on-web only (no downloads) — overrides any older rule below
 
 - BA Medicale offers no downloads. Articles, eBooks and presentations are read on the web only.
