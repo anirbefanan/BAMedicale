@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-02T09:41:18.642Z",
+  "generatedAt": "2026-12-03T14:03:14.486Z",
   "reportingPeriod": {
     "label": "Last 28 days",
-    "startDate": "2026-11-04",
-    "endDate": "2026-12-01"
+    "startDate": "2026-11-05",
+    "endDate": "2026-12-02"
   },
   "summary": {
-    "activeUsers": 98,
-    "newUsers": 93,
-    "averageEngagementTimeSeconds": 29.785714285714285,
-    "eventCount": 609
+    "activeUsers": 96,
+    "newUsers": 90,
+    "averageEngagementTimeSeconds": 30.739583333333332,
+    "eventCount": 604
   },
   "topPages": [
     {
       "title": "BA Medicale | Medical Education for Public & Professionals",
-      "views": 52,
-      "activeUsers": 32,
-      "eventCount": 146,
-      "bounceRate": 0.673469387755102
+      "views": 50,
+      "activeUsers": 31,
+      "eventCount": 141,
+      "bounceRate": 0.6382978723404256
     },
     {
       "title": "Indonesia Cancer & Tumor Statistics 2026 | BA Medicale",
-      "views": 45,
-      "activeUsers": 33,
-      "eventCount": 186,
-      "bounceRate": 0.5348837209302325
+      "views": 44,
+      "activeUsers": 32,
+      "eventCount": 183,
+      "bounceRate": 0.5238095238095238
     },
     {
       "title": "Medical Library | BA Medicale",
@@ -35,10 +35,10 @@
     },
     {
       "title": "BA Medicale Growth & Education Impact Dashboard",
-      "views": 10,
-      "activeUsers": 3,
-      "eventCount": 30,
-      "bounceRate": 0.14285714285714285
+      "views": 11,
+      "activeUsers": 4,
+      "eventCount": 33,
+      "bounceRate": 0.2222222222222222
     },
     {
       "title": "Videos | BA Medicale",
@@ -86,11 +86,11 @@
   "firstUserSources": [
     {
       "label": "(direct) / (none)",
-      "activeUsers": 58
+      "activeUsers": 55
     },
     {
       "label": "google / organic",
-      "activeUsers": 33
+      "activeUsers": 34
     },
     {
       "label": "bing / organic",
@@ -116,11 +116,11 @@
   "sessionSources": [
     {
       "label": "(direct) / (none)",
-      "sessions": 84
+      "sessions": 80
     },
     {
       "label": "google / organic",
-      "sessions": 63
+      "sessions": 65
     },
     {
       "label": "bing / organic",
@@ -146,14 +146,14 @@
   "cities": [
     {
       "label": "Jakarta",
-      "activeUsers": 15
-    },
-    {
-      "label": "San Jose",
-      "activeUsers": 10
+      "activeUsers": 16
     },
     {
       "label": "Not set",
+      "activeUsers": 8
+    },
+    {
+      "label": "San Jose",
       "activeUsers": 8
     },
     {
@@ -173,15 +173,15 @@
       "activeUsers": 3
     },
     {
-      "label": "Beijing",
-      "activeUsers": 2
-    },
-    {
       "label": "Depok",
       "activeUsers": 2
     },
     {
       "label": "Medan",
+      "activeUsers": 2
+    },
+    {
+      "label": "Padang",
       "activeUsers": 2
     }
   ]
