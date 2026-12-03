@@ -106,7 +106,7 @@ const route = window.location.pathname.split("/").pop().replace(".html", "") || 
 document.body.classList.add(`route-${route}`);
 const routePath = window.location.pathname.toLowerCase();
 const mediumImmersionRoutes = new Set(["public", "clinical", "healthcare-workers", "about", "team", "seminar", "videos", "ebooks", "resources", "contact", "symposia"]);
-const readingImmersionRoutes = new Set(["library", "search", "privacy-policy", "login", "traffic", "ebook-detail", "dr-bob-profile", "nana-febrina-profile", "melati-noerwa-profile", "adlina-karisyah-profile", "yudi-febriadi-profile"]);
+const readingImmersionRoutes = new Set(["library", "search", "privacy-policy", "login", "ebook-detail", "dr-bob-profile", "nana-febrina-profile", "melati-noerwa-profile", "adlina-karisyah-profile", "yudi-febriadi-profile"]);
 const immersionLevel = route === "index" ? "high" : routePath.includes("/articles/") || routePath.includes("/events/") || readingImmersionRoutes.has(route) ? "reading" : mediumImmersionRoutes.has(route) ? "medium" : "reading";
 document.body.classList.add(`immersion-${immersionLevel}`);
 const escapeHtml = (value = "") => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[char]));
@@ -474,7 +474,6 @@ const PRIMARY_NAVIGATION = Object.freeze([
   { label: "About", items: [
     { label: "BA Medicale", href: "about.html" },
     { label: "Team", href: "team.html" },
-    { label: "Traffic", href: "traffic.html" },
     { label: "Contact Us", href: "contact.html" }
   ] }
 ]);
@@ -494,7 +493,6 @@ const navigationContext = () => {
   if (route === "login.html") return { top: "member" };
   if (route === "about.html") return { group: "About", child: "about.html" };
   if (route === "team.html" || route.endsWith("-profile.html")) return { group: "About", child: "team.html" };
-  if (route === "traffic.html") return { group: "About", child: "traffic.html" };
   return { group: "About", child: route === "contact.html" ? "contact.html" : null };
 };
 const navigationLink = (item, className = "") => {
@@ -522,7 +520,7 @@ function shell() {
     target.innerHTML = `<footer class="site-footer">
       <div class="footer-brand"><a class="brand brand--footer" href="${navigationHref("index.html")}"><img src="${navigationHref(BRAND.logo)}" alt="${BRAND.name} official logo"><span><b>${BRAND.name}</b><small>Physician-led medical education</small></span></a><p>Education across diseases and health conditions, with dedicated depth in cancer, neoplasia, and surgical oncology. Information supports learning and does not replace individualized medical care.</p></div>
       <div class="footer-group"><h2>Explore</h2><a href="${navigationHref("clinical.html")}">For Doctors</a><a href="${navigationHref("healthcare-workers.html")}">For Healthcare Professionals</a><a href="${navigationHref("public.html")}">For Public</a><a href="${navigationHref("library.html")}">Library</a><a href="${navigationHref("videos.html")}">Videos</a><a href="${navigationHref("ebooks.html")}">eBooks</a><a href="${navigationHref("resources.html")}">Resources</a><a href="${navigationHref("seminar.html")}">Courses &amp; Seminars</a></div>
-      <div class="footer-group"><h2>BA Medicale</h2><a href="${navigationHref("about.html")}">About BA Medicale</a><a href="${navigationHref("team.html")}">Team</a><a href="${navigationHref("traffic.html")}">Traffic</a><a href="${navigationHref("contact.html")}">Contact Us</a><a href="${navigationHref("privacy-policy.html")}">Privacy Policy</a></div>
+      <div class="footer-group"><h2>BA Medicale</h2><a href="${navigationHref("about.html")}">About BA Medicale</a><a href="${navigationHref("team.html")}">Team</a><a href="${navigationHref("contact.html")}">Contact Us</a><a href="${navigationHref("privacy-policy.html")}">Privacy Policy</a></div>
       <div class="footer-group footer-connect"><h2>Contact</h2><address class="footer-contact-actions"><a class="footer-contact-action" href="mailto:${CONTACT.email}" aria-label="Email BA Medicale at ${CONTACT.email}"><span class="footer-contact-action__icon">${icon("email")}</span><span class="footer-contact-action__copy"><small>Email</small><strong>${CONTACT.email}</strong></span></a><a class="footer-contact-action" href="${CONTACT.whatsappUrl}" target="_blank" rel="noopener noreferrer" aria-label="Contact BA Medicale on WhatsApp at ${CONTACT.whatsappDisplay}"><span class="footer-contact-action__icon">${icon("whatsapp")}</span><span class="footer-contact-action__copy"><small>WhatsApp</small><strong>${CONTACT.whatsappDisplay}</strong></span></a></address>
         <h2 class="footer-follow-heading">Follow</h2><nav class="footer-social" aria-label="Follow BA Medicale">
           <a href="https://www.instagram.com/bamedicale/" target="_blank" rel="noopener noreferrer" aria-label="Follow BA Medicale on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>

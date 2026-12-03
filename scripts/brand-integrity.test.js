@@ -38,7 +38,7 @@ test('all public HTML uses the canonical logo for social previews',()=>{
   const report=audit();
   assert.deepEqual(report.changed,[]);
   assert.ok(report.public.includes('index.html'));
-  assert.ok(report.public.includes('traffic.html'));
+  assert.ok(!report.public.includes('traffic.html'));
   assert.ok(report.public.includes('seminar.html'));
   assert.ok(report.public.includes('ebooks/advanced-diagnostics-and-management-of-thyroid-nodules.html'));
   assert.ok(report.noindex.includes('quiz/management-thyroid-nodules-2026.html'));
