@@ -31,3 +31,4 @@
 .ebook-source-list{list-style:none;padding-left:0}.ebook-reading-body .source-table{margin:24px 0;font:1rem/1.6 var(--body)}.ebook-reading-body .source-table table{min-width:520px}.ebook-reading-body .source-table th{color:var(--brand-primary);background:var(--card-surface)}
 
 .digital-reader.is-full-read .reader-toolbar>div:nth-child(-n+2){display:none}.ebook-reading-body h4{margin:24px 0 12px;font:600 1.125rem/1.5 var(--display)}
+.ebook-preview-title{margin:22px 0 0;font:700 clamp(1.5rem,3vw,2.25rem)/1.25 var(--display)}
