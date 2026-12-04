@@ -16,7 +16,7 @@ const read = (file) => JSON.parse(fs.readFileSync(path.join(root, "data", file),
 const registry = registryApi.create(sourceData, { videos: read("videos.json").videos || [], originalVideos: read("original-videos.json").videos || [] });
 
 const escape = (value = "") => String(value).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const item = (record) => `<li><a href="${escape(record.route)}">${escape(record.title)}</a>${record.summary ? ` <span>${escape(record.summary)}</span>` : ""}</li>`;
+const item = (record) => `<li><a href="${escape(record.route)}">${escape(record.title)}</a></li>`;
 const START = "<!-- static-list:start -->";
 const END = "<!-- static-list:end -->";
 
