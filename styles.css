@@ -2932,3 +2932,6 @@ body .video-coverflow__indicators button[data-active]::before{width:25px;backgro
 @media(max-width:680px){body[class] :is(.seminar-card__actions,.seminar-past-row__actions) :is(a,button){min-height:44px}}
 body .audience-articles__grid:has(>.audience-article:only-child){grid-template-columns:minmax(0,1fr)}
 @media(min-width:641px){body .audience-articles__grid>.audience-article:only-child{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}body .audience-articles__grid>.audience-article:only-child .audience-article__media{aspect-ratio:16/9}}
+
+/* Resource artwork pills fit their labels in the narrow artwork column. */
+@media(max-width:640px){body.route-resources .resource-card__art :is(.discovery-artwork__type,.discovery-artwork__context){max-width:100%;padding-inline:6px}}
