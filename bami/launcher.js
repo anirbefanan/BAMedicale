@@ -37,6 +37,43 @@
         attention();
       }, 28000 + Math.floor(Math.random() * 14000));
     };
+    // Home only: keep the greeting off page text and controls.
+    const fitsHome = /^\/(?:index\.html)?$/.test(location.pathname);
+    const pageBoxes = () => {
+      const boxes = [], own = ".bami-intro,.bami-launcher,.bami-panel,script,style,noscript";
+      const shown = element => element.checkVisibility ? element.checkVisibility({ opacityProperty: true, visibilityProperty: true }) : true;
+      const add = rect => { if (rect.width > 2 && rect.height > 2 && rect.bottom > 0 && rect.top < innerHeight) boxes.push(rect); };
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), range = document.createRange();
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        const parent = node.parentElement;
+        if (!node.data.trim() || parent.closest(own) || !shown(parent)) continue;
+        range.selectNodeContents(node); Array.from(range.getClientRects()).forEach(add);
+      }
+      document.querySelectorAll('a,button,input,select,textarea,[role="button"],[tabindex="0"]').forEach(element => {
+        if (!element.closest(own) && shown(element)) add(element.getBoundingClientRect());
+      });
+      return boxes;
+    };
+    const placeIntro = () => {
+      if (!fitsHome || intro.hidden) return;
+      const boxes = pageBoxes(), mark = launcher.getBoundingClientRect(), width = document.documentElement.clientWidth, height = innerHeight;
+      const beside = { left: mark.right + 6, bottom: 8 }, above = { left: mark.left, bottom: height - mark.top + 6 };
+      intro.style.visibility = "";
+      for (const [compact, spot, sizes] of [[false, beside, [290, 240, 200, 160]], [false, above, [290, 240, 200, 160]], [true, beside, [160, 120]], [true, above, [160, 120, 80]]]) {
+        for (const size of sizes) {
+          intro.classList.toggle("bami-intro-compact", compact);
+          Object.assign(intro.style, { left: `${spot.left}px`, bottom: `${spot.bottom}px`, width: `${size}px` });
+          const left = spot.left, right = left + size, bottom = height - spot.bottom, top = bottom - intro.offsetHeight;
+          if (top < 0 || right > width - 4) continue;
+          if (!boxes.some(box => box.left < right && box.right > left && box.top < bottom + 6 && box.bottom > top - 6)) return;
+        }
+      }
+      intro.style.visibility = "hidden"; // No free space at this scroll position.
+    };
+    let placing = 0;
+    const replaceIntro = () => { if (!intro.hidden && !placing) placing = requestAnimationFrame(() => { placing = 0; placeIntro(); }); };
+    addEventListener("scroll", replaceIntro, { passive: true });
+    addEventListener("resize", replaceIntro);
     const hideIntro = () => { clearTimeout(introTimer); clearTimeout(dismissalTimer); intro.hidden = true; launcher.classList.remove("bami-intro-wake"); };
     const collapse = () => { panel.hidden = true; launcher.setAttribute("aria-expanded", "false"); launcher.classList.remove("bami-open"); launcher.focus(); attention(); };
     const open = () => {
@@ -54,7 +91,7 @@
       if (!localStorage.getItem("bami_intro_seen")) {
         introTimer = setTimeout(() => {
           if (document.hidden || !panel.hidden) return;
-          intro.hidden = false; launcher.classList.add("bami-intro-wake");
+          intro.hidden = false; launcher.classList.add("bami-intro-wake"); placeIntro();
           localStorage.setItem("bami_intro_seen", "1");
           dismissalTimer = setTimeout(hideIntro, 6000);
         }, 2200);
