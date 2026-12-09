@@ -20,6 +20,12 @@
     frame.title = "BAMI — BA Medicale Intelligence"; frame.referrerPolicy = "no-referrer"; frame.loading = "lazy"; panel.append(frame);
     document.body.append(launcher, intro, panel);
     const key = "ba-medicale-bami-token-v1";
+    const BAMI_IDLE_MINUTES = 30; // Chat starts clean after this long without activity.
+    const activityKey = "ba-medicale-bami-activity-v1", hiddenKey = "ba-medicale-bami-hidden-v1";
+    const read = name => { try { return localStorage.getItem(name) || ""; } catch (_) { return ""; } };
+    const write = (name, value) => { try { localStorage.setItem(name, value); } catch (_) { /* Storage is optional. */ } };
+    const touch = () => write(activityKey, String(Date.now()));
+    let idle = false, chatWindow, chatOrigin;
     let loaded = false;
     const bridge = crypto.randomUUID();
     const track = name => window.dispatchEvent(new CustomEvent("bami:analytics", { detail: name }));
@@ -82,6 +88,9 @@
       launcher.classList.add("bami-open", "bami-opening");
       setTimeout(() => launcher.classList.remove("bami-opening"), 300);
       panel.hidden = false; launcher.setAttribute("aria-expanded", "true");
+      idle = Date.now() - Number(read(activityKey)) > BAMI_IDLE_MINUTES * 60000;
+      if (idle && chatWindow) chatWindow.postMessage({ bami: "reset" }, chatOrigin);
+      touch();
       if (!loaded) { frame.src = `${config.endpoint}?bridge=${encodeURIComponent(bridge)}`; loaded = true; }
       frame.focus(); track("bami_open");
     };
@@ -108,7 +117,9 @@
       if (!/^https:\/\/(?:script\.google\.com|[a-z0-9.-]+\.googleusercontent\.com)$/.test(event.origin) || event.data?.bridge !== bridge) return;
       const message = event.data;
       if (!message || typeof message !== "object") return;
-      if (message.bami === "ready") { event.source.postMessage({ bami: "restore", token: localStorage.getItem(key) || "" }, event.origin); }
+      if (message.bami === "ready") { chatWindow = event.source; chatOrigin = event.origin; event.source.postMessage({ bami: "restore", token: localStorage.getItem(key) || "", hidden: read(hiddenKey), idle }, event.origin); }
+      if (message.bami === "hidden" && typeof message.id === "string" && message.id.length < 80) write(hiddenKey, message.id);
+      if (message.bami === "answer" || message.bami === "feedback") touch();
       if (message.bami === "state") { if (typeof message.token === "string" && message.token.length < 300) { if (message.token) localStorage.setItem(key, message.token); else localStorage.removeItem(key); track(message.token ? "bami_onboarding_complete" : "bami_onboarding_start"); } }
       if (message.bami === "close") collapse();
       if (message.bami === "answer") { track("bami_answer"); if (message.status === "CONTENT_GAP") track("bami_content_gap"); }
