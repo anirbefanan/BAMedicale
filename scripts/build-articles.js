@@ -75,6 +75,10 @@ for (const seminar of seminars) {
   assert(Array.isArray(seminar.sessions) && seminar.sessions.length, `${seminar.id}: verified program sessions are required`);
   assert(Array.isArray(seminar.faculty) && seminar.faculty.length, `${seminar.id}: verified faculty is required`);
   assert(seminar.promotion?.hook && seminar.promotion?.teaser?.length, `${seminar.id}: source-specific event promotion is required`);
+  if (seminar.popupFrom || seminar.popupUntil) {
+    assert([seminar.popupFrom, seminar.popupUntil].every((value) => /T\d{2}:\d{2}:\d{2}\+07:00$/.test(value || "")), `${seminar.id}: popupFrom and popupUntil need WIB (+07:00) times`);
+    assert(new Date(seminar.popupFrom) < new Date(seminar.popupUntil), `${seminar.id}: popupFrom must be before popupUntil`);
+  }
   if (seminar.secondaryRegistration) {
     assert(seminar.secondaryRegistration.label, `${seminar.id}: secondary registration label is required`);
     assert(/^https:\/\//i.test(seminar.secondaryRegistration.url || ""), `${seminar.id}: secondary registration must use HTTPS`);

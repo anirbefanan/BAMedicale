@@ -890,6 +890,8 @@ window.BAMEDICALE_DATA = {
     ],
     outcomes: ["SKP credit — Ministry of Health", "Latest evidence-based topic", "Expert speakers", "Interactive Q&A session"],
     artwork: "assets/events/management-thyroid-nodules-2026-official-poster.jpeg",
+    popupFrom: "2026-08-22T00:00:00+07:00",
+    popupUntil: "2026-09-19T00:00:00+07:00",
     promoArtwork: "assets/events/management-thyroid-nodules-2026-home-promo.jpeg",
     promoArtworkWidth: 1055,
     promoArtworkHeight: 1491,

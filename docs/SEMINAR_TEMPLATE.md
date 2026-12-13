@@ -87,7 +87,7 @@ Placeholders in angle brackets are never published. R = required (the build or t
 - **Seminar Library** (every seminar): upcoming while `endDate` is now or later (nearest first, up to six), otherwise past (newest first, ten per page). The visitor's clock decides.
 - **Search metadata** (every seminar): `EventCompleted` after `endDate`, set at build time.
 - **Page and Quick Read** (ref only): after `endDate`, `Live webinar` shows as `Past webinar` and Open registration and the registration QR block are hidden. The page changes only when rebuilt.
-- **Home pop-up** (ref only): shown until 19 September 2026 23:59, a date written in `app.js`.
+- **Home pop-up** (every seminar with pop-up dates): see section i.
 
 For any other seminar, the page does not switch to Past by itself. Before the first one ends, the ID checks in `scripts/event-template.js` and `app.js` need a general rule. That is a separate, approved code change.
 
@@ -157,11 +157,11 @@ The pop-up shows the seminar poster on the Home page before the seminar.
 |---|---|---|---|
 | Poster file (`promoArtwork`) | image path; falls back to `artwork` | `assets/events/<slug>-home-promo.jpeg` | O |
 | `promoArtworkWidth`, `promoArtworkHeight` | number | `<width>`, `<height>` | R with `promoArtwork` |
-| Show-from date | ISO 8601 with `+07:00` | `<YYYY-MM-DD>T00:00:00+07:00` | R, **not supported yet** |
-| Take-down date | ISO 8601 with `+07:00`; seminar day at 00:00 | `<seminar date>T00:00:00+07:00` | R, **not supported yet** |
+| Show-from date (`popupFrom`) | ISO 8601 with `+07:00` | `<YYYY-MM-DD>T00:00:00+07:00` | R for a pop-up |
+| Take-down date (`popupUntil`) | ISO 8601 with `+07:00`; seminar day at 00:00 | `<seminar date>T00:00:00+07:00` | R for a pop-up |
 
 ### How take-down is decided
-It should compare the current instant with the take-down date written with `+07:00`, so every visitor switches at the same moment.
+The Home page compares the current instant with both `+07:00` dates, so every visitor switches at the same moment. A seminar without them gets no pop-up. If two windows overlap, the earlier seminar shows. The build rejects other time zones and reversed dates.
 
 ### Dismissing
 Close button, click outside the poster, or Esc. Nothing is stored, so it returns on every visit to the Home page until take-down. The poster and the button link to the seminar page.
@@ -169,9 +169,5 @@ Close button, click outside the poster, or Esc. Nothing is stored, so it returns
 ### Poster fails to load
 The pop-up still opens, showing the image's alt text in the poster area. Title, date and View Seminar Details still work. Check the poster URL on the live site.
 
-### Current code (needs an approved change before the next seminar)
-- `initHomeSeminarPromotion` and `shouldShowHomeSeminarPromotion` in `app.js`; styles `.home-seminar-promo` in `styles.css`; no markup in `index.html`.
-- Only the 19 Sept seminar ID is shown.
-- No show-from date and no on/off switch.
-- The end date is written in the script: 19 September 2026 23:59:59 in the visitor's own browser time. This differs from the rule above.
-- The label "Upcoming live webinar" is fixed text.
+### Code
+`homeSeminarPromotion` and `initHomeSeminarPromotion` in `app.js`; styles `.home-seminar-promo` in `styles.css`; no markup in `index.html`. The device clock supplies the current time.

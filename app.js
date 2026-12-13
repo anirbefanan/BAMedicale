@@ -1255,14 +1255,17 @@ function initLightbox() {
   });
 }
 
-function shouldShowHomeSeminarPromotion(now = new Date()) {
-  return now <= new Date(2026, 8, 19, 23, 59, 59, 999);
+// popupFrom and popupUntil carry +07:00, so every visitor switches at the same instant.
+function homeSeminarPromotion(now = new Date()) {
+  return Object.values(data.seminars || {})
+    .filter((item) => now >= new Date(item.popupFrom) && now < new Date(item.popupUntil))
+    .sort((a, b) => new Date(a.startDate) - new Date(b.startDate))[0];
 }
 
 function initHomeSeminarPromotion() {
   const isHomepage = /^\/(?:index\.html)?$/i.test(window.location.pathname);
-  if (!isHomepage || !document.body.classList.contains("approved-home") || !shouldShowHomeSeminarPromotion()) return;
-  const seminar = data.seminars?.["management-thyroid-nodules-2026"];
+  if (!isHomepage || !document.body.classList.contains("approved-home")) return;
+  const seminar = homeSeminarPromotion();
   const destination = safeInternalUrl(seminar?.detailUrl);
   const poster = safeImageUrl(seminar?.promoArtwork || seminar?.artwork);
   if (!seminar || !destination || !poster) return;
@@ -1271,7 +1274,7 @@ function initHomeSeminarPromotion() {
   dialog.className = "home-seminar-promo";
   dialog.setAttribute("aria-labelledby", "home-seminar-promo-title");
   const posterDimensions = seminarPosterDimensions(seminar.promoArtwork ? {artworkWidth:seminar.promoArtworkWidth,artworkHeight:seminar.promoArtworkHeight} : seminar);
-  dialog.innerHTML = `<button class="home-seminar-promo__close" type="button" aria-label="Close seminar promotion">×</button><div class="home-seminar-promo__content"><a class="home-seminar-promo__poster" href="${escapeHtml(destination)}" aria-label="View seminar details"><img src="${escapeHtml(poster)}" alt="Official poster for ${escapeHtml(seminar.title)}" width="${posterDimensions.width}" height="${posterDimensions.height}"></a><div class="home-seminar-promo__copy"><p class="eyebrow">Upcoming live webinar</p><h2 id="home-seminar-promo-title">${escapeHtml(seminar.title)}</h2><p>${escapeHtml(seminar.date)} · ${escapeHtml(seminar.time)} · ${escapeHtml(seminar.location)}</p><a class="button button-dark" href="${escapeHtml(destination)}">View Seminar Details</a></div></div>`;
+  dialog.innerHTML = `<button class="home-seminar-promo__close" type="button" aria-label="Close seminar promotion">×</button><div class="home-seminar-promo__content"><a class="home-seminar-promo__poster" href="${escapeHtml(destination)}" aria-label="View seminar details"><img src="${escapeHtml(poster)}" alt="Official poster for ${escapeHtml(seminar.title)}" width="${posterDimensions.width}" height="${posterDimensions.height}"></a><div class="home-seminar-promo__copy"><p class="eyebrow">${seminar.format === "Live webinar" ? "Upcoming live webinar" : "Upcoming seminar"}</p><h2 id="home-seminar-promo-title">${escapeHtml(seminar.title)}</h2><p>${escapeHtml(seminar.date)} · ${escapeHtml(seminar.time)} · ${escapeHtml(seminar.location)}</p><a class="button button-dark" href="${escapeHtml(destination)}">View Seminar Details</a></div></div>`;
   document.body.append(dialog);
 
   const close = dialog.querySelector(".home-seminar-promo__close");
