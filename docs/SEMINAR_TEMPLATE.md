@@ -91,10 +91,10 @@ Placeholders in angle brackets are never published. R = required (the build or t
 ## c. Upcoming and Past
 - **Seminar Library** (every seminar): upcoming while `endDate` is now or later (nearest first, up to six), otherwise past (newest first, ten per page). The visitor's clock decides.
 - **Search metadata** (every seminar): `EventCompleted` after `endDate`, set at build time.
-- **Page and Quick Read** (ref only): after `endDate`, `Live webinar` shows as `Past webinar` and Open registration and the registration QR block are hidden. The page changes only when rebuilt.
+- **Page and Quick Read** (every seminar): after `endDate`, `Live webinar` shows as `Past webinar` and Open registration and the registration QR block are hidden. The page changes only when rebuilt.
 - **Home pop-up** (every seminar with pop-up dates): see section i.
 
-For any other seminar, the page does not switch to Past by itself. Before the first one ends, the ID checks in `scripts/event-template.js` and `app.js` need a general rule. That is a separate, approved code change.
+The 19 September page is locked: it has no Next Event link and ignores other seminars in Related learning.
 
 After the event, update the record by hand: past-tense `summary` and `promotion.teaser`, empty `quota`, remove `secondaryRegistration`, remove seat and sign-up lines from `audience`. Rebuild. Leave the poster as it is.
 
@@ -106,12 +106,12 @@ After the event, update the record by hand: past-tense `summary` and `promotion.
 | `attendanceMode` | `Online` | `Offline` |
 | `location` | platform, for example `Zoom Meeting` | venue name and city |
 | Search metadata | virtual location | physical place named by `location` |
-| Past label | `Past webinar` (ref only today) | keeps `format` |
+| Past label | `Past webinar` | keeps `format` |
 
 Attendance, quiz, registration and accreditation work the same way for both. Never put a meeting link or passcode in the record.
 
 ## e. Add a new seminar
-1. Confirm the verified source, the poster and the Primary Audience. Ask if the audience is missing.
+1. Confirm the verified source, the poster and the Primary Audience. Ask if the audience is missing. Draft outside the repository until Nana says "approved" (section j).
 2. Save the poster as `assets/events/<slug>-official-poster.jpeg`, unaltered.
 3. Add the record to `seminars` in `content.js` using section b.
 4. `npm run seminars:build`
@@ -149,7 +149,7 @@ Locked.
 
 ### Script changes needed before the next seminar
 These rules are not fully supported yet. Each needs an approved change and an Apps Script redeploy by the owner.
-- The attendance script accepts exactly the 12 current headers and stops on any other. A seminar date column added by hand would block submissions. Until the script supports it, the date is in the tab name and the `Events` tab.
+- The deployed attendance script accepts exactly the 12 current headers. The repository script adds the `Seminar` column for new tabs; until it is redeployed, do not add that column by hand.
 - Quiz setup exists only for the two 19 Sept quizzes (`setupQuiz`, `setupLmsQuiz`, tabs `BAGames19Sep` and `LMSGames19Sep`). A new quiz needs its own setup entry.
 
 ## i. Home page pop-up
@@ -178,7 +178,10 @@ The pop-up still opens, showing the image's alt text in the poster area. Title, 
 `homeSeminarPromotion` and `initHomeSeminarPromotion` in `app.js`; styles `.home-seminar-promo` in `styles.css`; no markup in `index.html`. The device clock supplies the current time.
 
 ## j. Approval, registration, attendance and presentations
-**Status.** Tested in a local dry run on 13 December 2026. **Not on the live site yet.** Until the dry-run patch is applied, `approved`, `registrationUrl`, the attendance times, required pop-up dates and the Past state for new seminars do nothing.
+**Status.** The website side is live. The attendance script change (seminar column, preset open and close times) is in the repository but **not deployed** to Apps Script.
+
+### Drafts and approval
+Keep a seminar that Nana has not approved **outside the repository**, in `D:\\Projects_Nana\\_seminar_drafts\\<slug>\\` (record and poster). The repository is public, so anything committed stays readable in its history even when the page is hidden. Only after Nana says "approved": copy the record into `content.js` with `approved: true`, add the poster, build and commit.
 
 ### Approval
 `approved` defaults to `false`. Without `approved: true` there is no seminar page, pop-up, library entry, homepage entry or sitemap line, even after `popupFrom`. The record and poster are still readable by anyone, because `content.js` and `assets/` are public. Keep unconfirmed details out of the repository. The build stops if an unapproved seminar already has a generated page.

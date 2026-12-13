@@ -67,6 +67,18 @@ for (const article of articles) {
   assert(Array.isArray(article.promotion.hashtags) && article.promotion.hashtags.length >= 2 && article.promotion.hashtags.length <= 3, `${article.id}: use two or three source-specific promotion hashtags`);
   assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(article.slug), `${article.id}: invalid slug`);
 }
+const wib = (value) => /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+07:00$/.test(value || "") && !Number.isNaN(Date.parse(value));
+for (const seminar of Object.values(sourceData.allSeminars || {})) {
+  for (const field of ["popupFrom", "popupUntil"]) assert(wib(seminar[field]), `${seminar.id}: ${field} is required as a WIB time (YYYY-MM-DDTHH:mm:ss+07:00)`);
+  assert(new Date(seminar.popupFrom) < new Date(seminar.popupUntil), `${seminar.id}: popupFrom must be before popupUntil`);
+  assert(typeof seminar.approved === "boolean" || seminar.approved === undefined, `${seminar.id}: approved must be true or false`);
+  if (seminar.approved !== true) assert(!fs.existsSync(path.join(root, "events", `${seminar.slug}.html`)), `${seminar.id}: not approved, but events/${seminar.slug}.html exists; remove it`);
+  if (seminar.registrationUrl) assert(/^https:\/\/[^\s"<>]+$/.test(seminar.registrationUrl), `${seminar.id}: registrationUrl must be a non-empty https URL`);
+}
+for (const presentation of Object.values(sourceData.presentations || {})) {
+  const linked = (sourceData.allSeminars || {})[presentation.eventId];
+  if (linked) assert(new Date(linked.endDate) < new Date(), `${linked.id}: a presentation cannot be linked before the seminar has ended`);
+}
 for (const seminar of seminars) {
   for (const field of ["id", "slug", "title", "summary", "startDate", "endDate", "date", "time", "format", "artwork", "detailUrl", "publishedDate"]) assert(seminar[field], `${seminar.id || "Seminar"}: missing ${field}`);
   formatPublishedDate(seminar.publishedDate);
@@ -75,10 +87,6 @@ for (const seminar of seminars) {
   assert(Array.isArray(seminar.sessions) && seminar.sessions.length, `${seminar.id}: verified program sessions are required`);
   assert(Array.isArray(seminar.faculty) && seminar.faculty.length, `${seminar.id}: verified faculty is required`);
   assert(seminar.promotion?.hook && seminar.promotion?.teaser?.length, `${seminar.id}: source-specific event promotion is required`);
-  if (seminar.popupFrom || seminar.popupUntil) {
-    assert([seminar.popupFrom, seminar.popupUntil].every((value) => /T\d{2}:\d{2}:\d{2}\+07:00$/.test(value || "")), `${seminar.id}: popupFrom and popupUntil need WIB (+07:00) times`);
-    assert(new Date(seminar.popupFrom) < new Date(seminar.popupUntil), `${seminar.id}: popupFrom must be before popupUntil`);
-  }
   if (seminar.secondaryRegistration) {
     assert(seminar.secondaryRegistration.label, `${seminar.id}: secondary registration label is required`);
     assert(/^https:\/\//i.test(seminar.secondaryRegistration.url || ""), `${seminar.id}: secondary registration must use HTTPS`);
@@ -240,7 +248,14 @@ const renderPage = (article, index) => {
 
 const outputs = new Map(articles.map((article, index) => [path.join(root, "articles", `${article.slug}.html`), renderPage(article, index)]));
 for (const [file, body] of require('./ebook-template')(root, contentRegistry.query({ family: 'ebook', publishedOnly: false }).map(record => record.sourceRecord), contentRegistry)) outputs.set(file, body);
-seminars.forEach((event, index) => outputs.set(path.join(root, "events", `${event.slug}.html`), renderEventPage({ event, index, seminars, diseaseGroup: diseaseGroups.get(event.primaryDiseaseGroup), relatedContent: contentRegistry.related(event.id), presentations: Object.values(sourceData.presentations || {}), domain })));
+for (const seminar of seminars) {
+  if (!seminar.registrationUrl) continue;
+  let svg;
+  require("qrcode").toString(seminar.registrationUrl, { type: "svg", errorCorrectionLevel: "M", margin: 4 }, (error, value) => { if (error) throw error; svg = value; });
+  seminar.registrationQrSvg = `assets/events/${seminar.slug}-registration-qr.svg`;
+  outputs.set(path.join(root, seminar.registrationQrSvg), svg);
+}
+seminars.forEach((event, index) => outputs.set(path.join(root, "events", `${event.slug}.html`), renderEventPage({ event, index, seminars, diseaseGroup: diseaseGroups.get(event.primaryDiseaseGroup), relatedContent: event.id === 'management-thyroid-nodules-2026' ? contentRegistry.related(event.id, Infinity).filter((record) => record.family !== 'seminar').slice(0, 3) : contentRegistry.related(event.id), presentations: Object.values(sourceData.presentations || {}), domain })));
 Object.values(sourceData.presentations || {}).forEach(presentation => outputs.set(path.join(root, presentation.canonicalUrl), renderPresentationPage({ presentation, diseaseGroup: diseaseGroups.get(presentation.primaryDiseaseGroup), event: sourceData.seminars[presentation.eventId], root, domain })));
 const baseUrls = ["/", "/public.html", "/clinical.html", "/healthcare-workers.html", "/library.html", "/seminar.html", "/ebooks.html", "/videos.html", "/resources.html", "/symposia.html", "/about.html", "/team.html", "/dr-bob-profile.html", "/nana-febrina-profile.html", "/melati-noerwa-profile.html", "/adlina-karisyah-profile.html", "/yudi-febriadi-profile.html", "/contact.html", "/privacy-policy.html"];
 const indexableContentUrls = contentRegistry.query().filter((record) => record.indexable).map((record) => `/${record.route.replace(/^\//, "")}`);

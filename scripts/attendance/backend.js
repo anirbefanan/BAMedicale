@@ -18,8 +18,11 @@ function protect_(sheet, a1, label) {
   protection.removeEditors(protection.getEditors().filter(u => u.getEmail() !== Session.getEffectiveUser().getEmail()));
   if (protection.canDomainEdit()) protection.setDomainEdit(false);
 }
+// Tabs for newer seminars carry a 13th Seminar column; the 19 Sep tab keeps 12.
+const SEMINAR_HEADERS = ATTENDANCE_HEADERS.concat('Seminar');
+function tabHeaders_(sheet) { return sheet.getRange(1,13,1,1).getValues()[0][0] === 'Seminar' ? SEMINAR_HEADERS : ATTENDANCE_HEADERS; }
 function formatTab_(sheet) {
-  header_(sheet, ATTENDANCE_HEADERS);
+  header_(sheet, tabHeaders_(sheet));
   sheet.setFrozenRows(1);
   sheet.getRange(1,1,1,12).setFontWeight('bold').setBackground('#981d36').setFontColor('#ffffff').setWrap(true);
   sheet.setRowHeight(1,52); sheet.setColumnWidths(1,12,160); sheet.setColumnWidth(3,250); sheet.setColumnWidth(4,220); sheet.setColumnWidth(8,350); sheet.setColumnWidth(12,300);
@@ -86,9 +89,9 @@ function setupAttendance() {
         tab = ss.getSheetByName(title);
         assert_(!tab || !existing.some(r => Number(r[4]) === tab.getSheetId()),'Attendance tab belongs to another event.');
         if (!tab && legacy && !legacy.getLastRow()) { tab = legacy; tab.setName(title); }
-        tab = tab || ss.insertSheet(title); header_(tab,ATTENDANCE_HEADERS);
+        tab = tab || ss.insertSheet(title); header_(tab,event.seminar ? SEMINAR_HEADERS : ATTENDANCE_HEADERS);
         props_().setProperty('EVENT_'+event.id,String(tab.getSheetId()));
-        const row = [event.id,event.title,event.date,tab.getName(),tab.getSheetId(),SITE_ORIGIN+'/attendance/'+event.id+'.html','AUTO','',''];
+        const row = [event.id,event.title,event.date,tab.getName(),tab.getSheetId(),SITE_ORIGIN+'/attendance/'+event.id+'.html','AUTO',event.openAt||'',event.closeAt||''];
         events.appendRow(row); existing.push(row);
       }
       formatTab_(tab);
@@ -106,7 +109,7 @@ function event_(id) {
   if(rows.length!==1 || Number(rows[0][4])!==Number(mapped)) return null;
   const tab=ss.getSheetById(Number(mapped)); if(!tab) return null;
   const resolved=resolveSchedule_(rows[0][6],rows[0][7],rows[0][8],Date.now());
-  return {tab,...resolved};
+  return {tab,seminar:rows[0][1]+' ('+(Object.prototype.toString.call(rows[0][2])==='[object Date]'?Utilities.formatDate(rows[0][2],'Asia/Jakarta','yyyy-MM-dd'):rows[0][2])+')',...resolved};
 }
 // Sheet datetime cells are instants; explicit text is interpreted in WIB, never browser/server local time.
 function scheduleTime_(value) {
@@ -142,7 +145,7 @@ function record_(p) {
   const lock=LockService.getScriptLock(); if(!lock.tryLock(3000)) return 'retry';
   try {
     const event=event_(p.event_id); if(!event || !event.open) return event ? event.state : 'CLOSED_INVALID';
-    header_(event.tab,ATTENDANCE_HEADERS);
+    const headers=tabHeaders_(event.tab); header_(event.tab,headers);
     const n=event.tab.getLastRow(); if(n>10000) return 'retry';
     const emails=n>1 ? event.tab.getRange(2,3,n-1,1).getValues() : [];
     if(emails.some(r=>normalizedEmail_(r[0])===normalizedEmail_(p.email))) return 'duplicate';
@@ -151,8 +154,9 @@ function record_(p) {
     props_().setProperty('RATE',JSON.stringify({minute,count:count+1}));
     const now=new Date();
     const row=[Utilities.formatDate(now,'Asia/Jakarta','yyyy-MM-dd'),Utilities.formatDate(now,'Asia/Jakarta','HH:mm:ss'),safeCell_(p.email),safeCell_(p.full_name),'Y','Y',safeCell_(p.score),safeCell_(p.feedback),'Pending','','',''];
+    if(headers===SEMINAR_HEADERS) row.push(safeCell_(event.seminar));
     if(n===event.tab.getMaxRows()) { event.tab.insertRowsAfter(n,100); formatTab_(event.tab); }
-    const target=event.tab.getRange(n+1,1,1,12); target.setNumberFormat('@'); target.setValues([row]);
+    const target=event.tab.getRange(n+1,1,1,row.length); target.setNumberFormat('@'); target.setValues([row]);
     event.tab.getRange(n+1,10).setNumberFormat('yyyy-mm-dd hh:mm');
     SpreadsheetApp.flush();
     // Acknowledgement follows a readback of persistence, never just dispatch.
