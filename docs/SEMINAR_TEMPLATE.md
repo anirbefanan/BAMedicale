@@ -11,6 +11,7 @@ Reference: the 19 September 2026 seminar, `events/management-thyroid-nodules-202
 - [Rules](#f-rules)
 - [Attendance and quiz rules](#g-attendance-and-quiz-rules)
 - [Home page pop-up](#i-home-page-pop-up)
+- [Approval, registration, attendance and presentations](#j-approval-registration-attendance-and-presentations)
 
 ## How it is built
 `content.js` (`seminars` record) → `scripts/event-template.js` → `events/<slug>.html`. Never edit the generated page. `app.js` renders the Seminar Library cards, Quick Read and share tools from the same record.
@@ -74,7 +75,11 @@ Placeholders in angle brackets are never published. R = required (the build or t
 | `isAccessibleForFree` | boolean | `true` | O |
 | `maximumAttendeeCapacity` | number | `1000` | O |
 | `commercial`, `price`, `currency` | `Free`/`Paid`, number, code | not used | O |
-| `registration` | URL without secrets | `<registration URL>` | O |
+| `approved` | boolean, default `false` (section j) | `false` | R |
+| `popupFrom`, `popupUntil` | WIB time, `+07:00` (section i) | `<YYYY-MM-DD>T00:00:00+07:00` | **REQUIRED**, no default |
+| `registrationUrl` | https URL; empty until known (section j) | `<https registration URL>` or `""` | O |
+| `attendanceOpenAt`, `attendanceCloseAt` | WIB time, `+07:00` | `<seminar date>T<HH:mm>:00+07:00` | R with attendance |
+| `registration` | older field, kept for the 19 Sept record | `<registration URL>` | O, not for new seminars |
 | `secondaryRegistration` | `{label, url}`, HTTPS | `{label: "<label>", url: "<form URL>"}`; removed after the event | O |
 | `registrationQrSvg` | asset path | not used | O |
 | `calendarIcs` | any non-empty value turns the button on | not used | O |
@@ -157,8 +162,8 @@ The pop-up shows the seminar poster on the Home page before the seminar.
 |---|---|---|---|
 | Poster file (`promoArtwork`) | image path; falls back to `artwork` | `assets/events/<slug>-home-promo.jpeg` | O |
 | `promoArtworkWidth`, `promoArtworkHeight` | number | `<width>`, `<height>` | R with `promoArtwork` |
-| Show-from date (`popupFrom`) | ISO 8601 with `+07:00` | `<YYYY-MM-DD>T00:00:00+07:00` | R for a pop-up |
-| Take-down date (`popupUntil`) | ISO 8601 with `+07:00`; seminar day at 00:00 | `<seminar date>T00:00:00+07:00` | R for a pop-up |
+| Show-from date (`popupFrom`) | ISO 8601 with `+07:00` | `<YYYY-MM-DD>T00:00:00+07:00` | **REQUIRED** |
+| Take-down date (`popupUntil`) | ISO 8601 with `+07:00`; seminar day at 00:00 | `<seminar date>T00:00:00+07:00` | **REQUIRED** |
 
 ### How take-down is decided
 The Home page compares the current instant with both `+07:00` dates, so every visitor switches at the same moment. A seminar without them gets no pop-up. If two windows overlap, the earlier seminar shows. The build rejects other time zones and reversed dates.
@@ -171,3 +176,23 @@ The pop-up still opens, showing the image's alt text in the poster area. Title, 
 
 ### Code
 `homeSeminarPromotion` and `initHomeSeminarPromotion` in `app.js`; styles `.home-seminar-promo` in `styles.css`; no markup in `index.html`. The device clock supplies the current time.
+
+## j. Approval, registration, attendance and presentations
+**Status.** Tested in a local dry run on 13 December 2026. **Not on the live site yet.** Until the dry-run patch is applied, `approved`, `registrationUrl`, the attendance times, required pop-up dates and the Past state for new seminars do nothing.
+
+### Approval
+`approved` defaults to `false`. Without `approved: true` there is no seminar page, pop-up, library entry, homepage entry or sitemap line, even after `popupFrom`. The record and poster are still readable by anyone, because `content.js` and `assets/` are public. Keep unconfirmed details out of the repository. The build stops if an unapproved seminar already has a generated page.
+
+### Pop-up dates
+`popupFrom` and `popupUntil` are REQUIRED on every seminar. A missing or invalid value stops the build with the seminar's ID.
+
+### Registration
+Registration is on the external Kemenkes platform. An empty `registrationUrl` shows "Registration link coming soon", with no button and no QR. A value shows the button and a QR made by the build itself. Anything that is not https stops the build.
+
+### Attendance
+The seminar page shows an attendance button and QR. The form accepts submissions from `attendanceOpenAt` until `attendanceCloseAt` and shows a message outside that window. Each new seminar gets its own tab with the 19 Sept columns plus `Seminar` (title and date). The 19 Sept tab keeps its 12 columns.
+
+The times are copied into the `Events` tab only when the tab is first created. To change them later, edit the `Events` tab.
+
+### Presentations
+A new seminar has no presentation section. Add the presentation after the seminar, as a separate article, only when Nana provides the file. Never link one before the seminar; the build stops if you do.
