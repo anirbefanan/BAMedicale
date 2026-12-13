@@ -518,6 +518,56 @@ window.BAMEDICALE_DATA = {
         hashtags: ["#ThyroidCancer", "#AJCC8", "#BAMedicaleCom"]
       }
     },
+    "low-back-pain-adults-25-to-49": {
+      "id": "low-back-pain-adults-25-to-49",
+      "slug": "low-back-pain-adults-25-to-49",
+      "title": "Low Back Pain in Adults Aged 25 to 49",
+      "seoTitle": "Low Back Pain in Adults Aged 25 to 49 | BA Medicale",
+      "dek": "A leading cause of lost healthy life in working-age adults, and what actually helps",
+      "excerpt": "Why low back pain matters at 25 to 49, the warning signs, and what guidelines say helps.",
+      "primaryAudience": "PUBLIC",
+      "secondaryAudiences": [],
+      "author": {
+        "name": "BA Medicale",
+        "type": "Organization"
+      },
+      "primaryTopic": "Back health",
+      "tags": [
+        "Low Back Pain",
+        "Back Pain",
+        "Exercise",
+        "Prevention"
+      ],
+      "primaryDiseaseGroup": "musculoskeletal",
+      "secondaryDiseaseGroups": [],
+      "diseaseCondition": "Low back pain",
+      "contentType": "Article",
+      "sourceAttribution": "BA Medicale Public Medical Education; reviewed by dr. Adlina Karisyah, SpB.",
+      "publishedDate": "2026-12-13",
+      "updatedDate": "",
+      "sortOrder": 0,
+      "focalPosition": "50% 50%",
+      "cover": "assets/articles/low-back-pain-adults-25-to-49/poster.png",
+      "sourceManifest": "assets/articles/low-back-pain-adults-25-to-49/manuscript.json",
+      "label": "Patient guide",
+      "intro": [],
+      "sections": [],
+      "takeaways": [],
+      "references": [],
+      "promotion": {
+        "hook": "Low back pain at 25 to 49",
+        "teaser": [
+          "Most episodes improve with movement, heat and time.",
+          "Know the warning signs that need care."
+        ],
+        "cta": "Read the full article at BAMedicale.com",
+        "hashtags": [
+          "#LowBackPain",
+          "#BackHealth",
+          "#BAMedicaleCom"
+        ]
+      }
+    },
     "targeted-oncology-anti-egfr-therapeutics": {
       id: "targeted-oncology-anti-egfr-therapeutics",
       slug: "targeted-oncology-anti-egfr-therapeutics",

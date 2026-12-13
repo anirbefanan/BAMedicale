@@ -232,6 +232,21 @@
       "updatedAt": ""
     },
     {
+      "id": "low-back-pain-adults-25-to-49",
+      "type": "Article",
+      "title": "Low Back Pain in Adults Aged 25 to 49",
+      "slug": "low-back-pain-adults-25-to-49",
+      "status": "Published",
+      "publishedAt": "2026-12-13",
+      "publicUrl": "https://bamedicale.com/articles/low-back-pain-adults-25-to-49.html",
+      "primaryAudience": "PUBLIC",
+      "secondaryAudiences": [],
+      "primaryTopic": "Back health",
+      "topics": [],
+      "primaryDiseaseGroup": "musculoskeletal",
+      "updatedAt": ""
+    },
+    {
       "id": "targeted-oncology-anti-egfr-therapeutics",
       "type": "Article",
       "title": "TARGETED ONCOLOGY: ANTI-EGFR THERAPEUTICS",
