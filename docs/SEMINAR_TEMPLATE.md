@@ -1,0 +1,123 @@
+# BA Medicale seminar template (locked)
+
+Reference: the 19 September 2026 seminar, `events/management-thyroid-nodules-2026.html`. New seminars, online or offline, follow this structure. Last checked against commit `3ea37c8`.
+
+## Contents
+- [Page structure](#a-page-structure)
+- [Content fields](#b-content-fields)
+- [Upcoming and Past](#c-upcoming-and-past)
+- [Online and offline](#d-online-and-offline)
+- [Add a new seminar](#e-add-a-new-seminar)
+- [Rules](#f-rules)
+
+## How it is built
+`content.js` (`seminars` record) → `scripts/event-template.js` → `events/<slug>.html`. Never edit the generated page. `app.js` renders the Seminar Library cards, Quick Read and share tools from the same record.
+
+## a. Page structure
+In order. "Ref only" marks behaviour the code limits to the reference seminar's ID.
+
+1. Header and navigation (shared shell).
+2. Breadcrumb: Home / Courses & Seminars / disease group / condition.
+3. Hero, left: format label; badges (audience, disease group, condition); title; optional subtitle; summary; Date, Time, Format (shows `location`), Registration cost if `commercial` is set; published date.
+4. Hero buttons, each only when it applies: Open registration, Google Calendar (`calendarIcs`), second registration link (`secondaryRegistration`), Seminar attendance (event listed in `attendance/config.json`).
+5. Hero, right: official poster; click to enlarge.
+6. Attendance cards, BA Medicale and LMS, each with a QR (ref only).
+7. Registration tools block with QR (upcoming, with `registration` and `registrationQrSvg`).
+8. BA Medicale Live Quiz block (event listed in `quiz/config.json`): Play, Top 5 results, QR.
+9. LMS Live Quiz block (ref only).
+10. Event overview: organizer, host, audience.
+11. Program focus: one entry per session. A matching presentation record (same `eventId` and speaker) adds preview image, Full Read and Quick Read.
+12. Faculty and moderation, then accreditation.
+13. Participation information: optional quota, then contact.
+14. Related learning, from registry records linked to the event.
+15. Share and Promote Event.
+16. Previous Event, Seminar Library, Next Event.
+17. Promotion dialog, footer.
+
+**Quick Read** (Seminar Library): format label, badges, title, summary, Date, Time, Format, published date, Open registration (upcoming), link to the event page, poster, program, faculty, topics, organizer.
+
+## b. Content fields
+Placeholders in angle brackets are never published. R = required (the build or template fails or renders wrongly without it), O = optional.
+
+| Field | Type | Example (19 Sept) | R/O |
+|---|---|---|---|
+| `id` | string | `management-thyroid-nodules-2026` | R |
+| `slug` | string, same as `id` | `management-thyroid-nodules-2026` | R |
+| `detailUrl` | `events/<slug>.html` | `events/management-thyroid-nodules-2026.html` | R |
+| `contentType` | string | `Seminar` | R |
+| `publishedDate` | `YYYY-MM-DD` | `2026-08-22` | R |
+| `primaryAudience` | `PUBLIC`, `DOCTOR` or `HEALTHCARE WORKER` (ask; never infer) | `DOCTOR` | R |
+| `primaryDiseaseGroup` | taxonomy ID | `endocrine-metabolic` | R |
+| `secondaryDiseaseGroups` | list | `["cancer-neoplastic"]` | O |
+| `diseaseCondition` | string | `Thyroid nodules` | R |
+| `topics` | list | `["Diagnosis", "Imaging"]` | R |
+| `title` | string | `Management of Thyroid Nodules — How to Make a Good Diagnosis?` | R |
+| `subtitle` | string | not used | O |
+| `previousTitles` | list | earlier title wording | O |
+| `summary` | string; page and search description | one sentence on audience and topics | R |
+| `format` | string | `Live webinar` | R |
+| `attendanceMode` | string | `Online` | R |
+| `startDate`, `endDate` | ISO 8601 with `+07:00` | `2026-09-19T09:00:00+07:00` | R |
+| `date` | display text | `Saturday, 19 September 2026` | R |
+| `time` | display text | `09.00–11.00 WIB` | R |
+| `location` | string | `Zoom Meeting` | R |
+| `organizer`, `host` | string | `Department of Head and Neck` | R |
+| `audience` | list of sentences | `["For general practitioners and specialists across Indonesia."]` | R |
+| `sessions` | list of `[topic, speaker, speakerId?]` | three sessions | R |
+| `faculty` | list of `[role, name]` | keynote, speakers, moderator | R |
+| `contact` | string | `<contact name and public phone> · support@bamedicale.com` | R |
+| `quota` | string | empty after the event | O |
+| `outcomes` | list | `["Expert speakers"]` | O, not shown on the page |
+| `accreditationLabel`, `accreditation` | string | `Accreditation A — Ministry of Health`, `<number>` | O, only if verified |
+| `isAccessibleForFree` | boolean | `true` | O |
+| `maximumAttendeeCapacity` | number | `1000` | O |
+| `commercial`, `price`, `currency` | `Free`/`Paid`, number, code | not used | O |
+| `registration` | URL without secrets | `<registration URL>` | O |
+| `secondaryRegistration` | `{label, url}`, HTTPS | `{label: "<label>", url: "<form URL>"}`; removed after the event | O |
+| `registrationQrSvg` | asset path | not used | O |
+| `calendarIcs` | any non-empty value turns the button on | not used | O |
+| `artwork` | image path | `assets/events/<slug>-official-poster.jpeg` | R |
+| `artworkWidth`, `artworkHeight`, `artworkAspectRatio` | number, number, `W / H` | `1055`, `1491`, `1055 / 1491` | O, set them for correct framing |
+| `promoArtwork`, `promoArtworkWidth`, `promoArtworkHeight` | home pop-up image | home promo poster | O |
+| `promotion` | `{hook, teaser[], cta, hashtags[]}` | one hook, one teaser line, three hashtags | R |
+
+## c. Upcoming and Past
+- **Seminar Library** (every seminar): upcoming while `endDate` is now or later (nearest first, up to six), otherwise past (newest first, ten per page). The visitor's clock decides.
+- **Search metadata** (every seminar): `EventCompleted` after `endDate`, set at build time.
+- **Page and Quick Read** (ref only): after `endDate`, `Live webinar` shows as `Past webinar` and Open registration and the registration QR block are hidden. The page changes only when rebuilt.
+- **Home pop-up** (ref only): shown until 19 September 2026 23:59, a date written in `app.js`.
+
+For any other seminar, the page does not switch to Past by itself. Before the first one ends, the ID checks in `scripts/event-template.js` and `app.js` need a general rule. That is a separate, approved code change.
+
+After the event, update the record by hand: past-tense `summary` and `promotion.teaser`, empty `quota`, remove `secondaryRegistration`, remove seat and sign-up lines from `audience`. Rebuild. Leave the poster as it is.
+
+## d. Online and offline
+
+| | Online | Offline |
+|---|---|---|
+| `format` | `Live webinar` | `In-person seminar` |
+| `attendanceMode` | `Online` | `Offline` |
+| `location` | platform, for example `Zoom Meeting` | venue name and city |
+| Search metadata | virtual location | physical place named by `location` |
+| Past label | `Past webinar` (ref only today) | keeps `format` |
+
+Attendance, quiz, registration and accreditation work the same way for both. Never put a meeting link or passcode in the record.
+
+## e. Add a new seminar
+1. Confirm the verified source, the poster and the Primary Audience. Ask if the audience is missing.
+2. Save the poster as `assets/events/<slug>-official-poster.jpeg`, unaltered.
+3. Add the record to `seminars` in `content.js` using section b.
+4. `npm run seminars:build`
+5. If a presentation or video exists, add its record with `eventId` set to the new ID, then `npm run content:build`.
+6. Attendance, if wanted: `npm run attendance:build -- --event=<id>`, then follow `docs/seminar-attendance.md`. The Apps Script update needs the owner.
+7. Quiz, if wanted: add to `quiz/config.json` and `quiz/questions.json`, `npm run quiz:build`; see `docs/live-quiz.md`. Questions come from approved material.
+8. `npm run content:build`, `seminars:check`, `content:check`, and `attendance:check` or `quiz:check` if used.
+9. `npm run public:visual-check`, locally with `QA_ORIGIN`, then on the live site after push.
+10. Commit intended files, push `main`, open the live page, request Search Console indexing.
+
+## f. Rules
+- Never edit, crop or redesign approved or doctor-made material. Report problems instead.
+- Never invent medical facts, credentials, accreditation, schedules or speakers.
+- Keep personal data, attendee data, form responses, sheet IDs, passcodes and credentials out of the repository (it is public). Publish only a contact the organizer approved for publication.
+- Doctor name exact: Dr. dr. Bob Andinata, Sp.B., Subsp. Onk(K).
+- The 19 September seminar stays unchanged as the reference.
