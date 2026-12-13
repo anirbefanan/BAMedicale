@@ -10,6 +10,7 @@ Reference: the 19 September 2026 seminar, `events/management-thyroid-nodules-202
 - [Add a new seminar](#e-add-a-new-seminar)
 - [Rules](#f-rules)
 - [Attendance and quiz rules](#g-attendance-and-quiz-rules)
+- [Home page pop-up](#i-home-page-pop-up)
 
 ## How it is built
 `content.js` (`seminars` record) → `scripts/event-template.js` → `events/<slug>.html`. Never edit the generated page. `app.js` renders the Seminar Library cards, Quick Read and share tools from the same record.
@@ -114,9 +115,10 @@ Attendance, quiz, registration and accreditation work the same way for both. Nev
 7. **New attendance link.** `npm run attendance:build -- --event=<id>`, then follow `docs/seminar-attendance.md`. The Apps Script update and `setupAttendance` need the owner.
 8. **New quiz link**, if a quiz is wanted: add to `quiz/config.json` and `quiz/questions.json`, `npm run quiz:build`; see `docs/live-quiz.md`. Questions come from approved material. The quiz needs its own result tab.
 9. **Set the close date** before the seminar: `Open At` and `Close At` in the `Events` tab (attendance) and in `Quiz Control` (quiz), with Manual Override on `AUTO`. `Close At` falls on the seminar date.
-10. `npm run content:build`, `seminars:check`, `content:check`, and `attendance:check` or `quiz:check` if used.
-11. `npm run public:visual-check`, locally with `QA_ORIGIN`, then on the live site after push.
-12. Commit intended files, push `main`, open the live page, request Search Console indexing.
+10. **Set pop-up dates and upload the poster** (section i).
+11. `npm run content:build`, `seminars:check`, `content:check`, and `attendance:check` or `quiz:check` if used.
+12. `npm run public:visual-check`, locally with `QA_ORIGIN`, then on the live site after push.
+13. Commit intended files, push `main`, open the live page, request Search Console indexing.
 
 ## f. Rules
 - Never edit, crop or redesign approved or doctor-made material. Report problems instead.
@@ -144,3 +146,32 @@ Locked.
 These rules are not fully supported yet. Each needs an approved change and an Apps Script redeploy by the owner.
 - The attendance script accepts exactly the 12 current headers and stops on any other. A seminar date column added by hand would block submissions. Until the script supports it, the date is in the tab name and the `Events` tab.
 - Quiz setup exists only for the two 19 Sept quizzes (`setupQuiz`, `setupLmsQuiz`, tabs `BAGames19Sep` and `LMSGames19Sep`). A new quiz needs its own setup entry.
+
+## i. Home page pop-up
+The pop-up shows the seminar poster on the Home page before the seminar.
+
+**Rule.** It shows from its show-from date until the seminar day at 00:00 Jakarta time (WIB), then comes down automatically. The seminar day itself shows no pop-up.
+
+### Fields for a new seminar
+| Field | Type | Placeholder | R/O |
+|---|---|---|---|
+| Poster file (`promoArtwork`) | image path; falls back to `artwork` | `assets/events/<slug>-home-promo.jpeg` | O |
+| `promoArtworkWidth`, `promoArtworkHeight` | number | `<width>`, `<height>` | R with `promoArtwork` |
+| Show-from date | ISO 8601 with `+07:00` | `<YYYY-MM-DD>T00:00:00+07:00` | R, **not supported yet** |
+| Take-down date | ISO 8601 with `+07:00`; seminar day at 00:00 | `<seminar date>T00:00:00+07:00` | R, **not supported yet** |
+
+### How take-down is decided
+It should compare the current instant with the take-down date written with `+07:00`, so every visitor switches at the same moment.
+
+### Dismissing
+Close button, click outside the poster, or Esc. Nothing is stored, so it returns on every visit to the Home page until take-down. The poster and the button link to the seminar page.
+
+### Poster fails to load
+The pop-up still opens, showing the image's alt text in the poster area. Title, date and View Seminar Details still work. Check the poster URL on the live site.
+
+### Current code (needs an approved change before the next seminar)
+- `initHomeSeminarPromotion` and `shouldShowHomeSeminarPromotion` in `app.js`; styles `.home-seminar-promo` in `styles.css`; no markup in `index.html`.
+- Only the 19 Sept seminar ID is shown.
+- No show-from date and no on/off switch.
+- The end date is written in the script: 19 September 2026 23:59:59 in the visitor's own browser time. This differs from the rule above.
+- The label "Upcoming live webinar" is fixed text.
