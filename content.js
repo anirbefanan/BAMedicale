@@ -859,7 +859,7 @@ window.BAMEDICALE_DATA = {
     format: "Live webinar",
     title: "Management of Thyroid Nodules — How to Make a Good Diagnosis?",
     previousTitles: ["Management of Thyroid Nodules — How to Make an Accurate Diagnosis?"],
-    summary: "A free live webinar for general practitioners and specialists across Indonesia on thyroid nodule diagnosis, TIRADS ultrasound classification, BETHESDA classification, and therapy selection.",
+    summary: "A past webinar for general practitioners and specialists across Indonesia on thyroid nodule diagnosis, TIRADS ultrasound classification, BETHESDA classification, and therapy selection.",
     startDate: "2026-09-19T09:00:00+07:00",
     endDate: "2026-09-19T11:00:00+07:00",
     date: "Saturday, 19 September 2026",
@@ -871,15 +871,11 @@ window.BAMEDICALE_DATA = {
     isAccessibleForFree: true,
     maximumAttendeeCapacity: 1000,
     registration: "s.kemkes.go.id/WebinarMTN",
-    secondaryRegistration: {
-      label: "Register via Google Form",
-      url: "https://docs.google.com/forms/d/e/1FAIpQLSdO5nraWyfn81mR0dduHuzaPz5-aeBb_IcJ0oM8_Yu8kwaJvQ/viewform"
-    },
     contact: "Melati: 0821-236-6331 · support@bamedicale.com",
-    quota: "Limited to 1,000 participants.",
+    quota: "",
     organizer: "Department of Head and Neck",
     host: "Hosted by Dharmais National Cancer Center Hospital.",
-    audience: ["For general practitioners and specialists across Indonesia.", "Free registration. Participants must have a Plataran Sehat account.", "Limited quota: 1,000 participants."],
+    audience: ["For general practitioners and specialists across Indonesia."],
     faculty: [
       ["Keynote speech", "dr. Eniarti M.Sc., Sp.K.J., M.M.R., QHIA"],
       ["Speaker", "Dr. dr. Bob Andinata, Sp.B., Subsp. Onk(K)"],
@@ -903,7 +899,7 @@ window.BAMEDICALE_DATA = {
     detailUrl: "events/management-thyroid-nodules-2026.html",
     promotion: {
       hook: "What makes a thyroid nodule diagnosis accurate?",
-      teaser: ["Join a focused doctor webinar on TIRADS ultrasound, BETHESDA classification, and therapy selection for thyroid nodules."],
+      teaser: ["A focused doctor webinar on TIRADS ultrasound, BETHESDA classification, and therapy selection for thyroid nodules."],
       cta: "View the complete event program at BAMedicale.com",
       hashtags: ["#ThyroidNodules", "#MedicalEducation", "#BAMedicaleCom"]
     }
