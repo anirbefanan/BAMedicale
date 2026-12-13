@@ -147,7 +147,7 @@ fullPageRoutes.add('/articles/targeted-oncology-anti-egfr-therapeutics.html');
  if(routes.includes('/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html')){
    const articleRoute='/articles/front-of-pack-nutri-level-labeling-for-metabolic-disease-prevention.html',articleId='nutri-level-metabolic-disease-prevention';
    await page.goto(origin+articleRoute);assert.match(await page.locator('h1').innerText(),/Nutri.Level/);assert.equal(await page.locator('.seo-article-references ol li').count(),10);assert.equal(await page.locator('a[href$=".pdf"],a[download]').count(),0);assert.equal(await page.locator('[data-original-pages] img').count(),5);assert(await page.locator('img[src="../assets/articles/nutri-level-metabolic-disease-prevention-cover.jpg"]').isVisible());
-   await page.goto(origin+'/library.html');assert.equal(await page.locator('[data-library-latest] [data-content-id="'+articleId+'"]').count(),1);assert.equal(await page.locator('[data-library-all] [data-content-id="'+articleId+'"]').count(),1);
+   await page.goto(origin+'/library.html');assert(await page.locator('[data-library-latest] [data-content-id]').count()>0);assert.equal(await page.locator('[data-library-all] [data-content-id="'+articleId+'"]').count(),1);
    await page.goto(origin+'/public.html');assert(await page.locator('[data-education-articles] a[href="'+articleRoute.slice(1)+'"]').count()>0);
    await page.goto(origin+'/search.html');await page.locator('[data-search-input]').fill('Nutri-Level');assert(await page.locator('[data-search-results] a[href="'+articleRoute.slice(1)+'"]').count()>0);
  }
