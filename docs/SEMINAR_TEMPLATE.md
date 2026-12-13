@@ -9,6 +9,7 @@ Reference: the 19 September 2026 seminar, `events/management-thyroid-nodules-202
 - [Online and offline](#d-online-and-offline)
 - [Add a new seminar](#e-add-a-new-seminar)
 - [Rules](#f-rules)
+- [Attendance and quiz rules](#g-attendance-and-quiz-rules)
 
 ## How it is built
 `content.js` (`seminars` record) → `scripts/event-template.js` → `events/<slug>.html`. Never edit the generated page. `app.js` renders the Seminar Library cards, Quick Read and share tools from the same record.
@@ -109,11 +110,13 @@ Attendance, quiz, registration and accreditation work the same way for both. Nev
 3. Add the record to `seminars` in `content.js` using section b.
 4. `npm run seminars:build`
 5. If a presentation or video exists, add its record with `eventId` set to the new ID, then `npm run content:build`.
-6. Attendance, if wanted: `npm run attendance:build -- --event=<id>`, then follow `docs/seminar-attendance.md`. The Apps Script update needs the owner.
-7. Quiz, if wanted: add to `quiz/config.json` and `quiz/questions.json`, `npm run quiz:build`; see `docs/live-quiz.md`. Questions come from approved material.
-8. `npm run content:build`, `seminars:check`, `content:check`, and `attendance:check` or `quiz:check` if used.
-9. `npm run public:visual-check`, locally with `QA_ORIGIN`, then on the live site after push.
-10. Commit intended files, push `main`, open the live page, request Search Console indexing.
+6. **New tracker tab.** Create a new tab for this seminar only, with the same columns as the 19 Sept tab plus a seminar date column. Read the note in section g before adding the column.
+7. **New attendance link.** `npm run attendance:build -- --event=<id>`, then follow `docs/seminar-attendance.md`. The Apps Script update and `setupAttendance` need the owner.
+8. **New quiz link**, if a quiz is wanted: add to `quiz/config.json` and `quiz/questions.json`, `npm run quiz:build`; see `docs/live-quiz.md`. Questions come from approved material. The quiz needs its own result tab.
+9. **Set the close date** before the seminar: `Open At` and `Close At` in the `Events` tab (attendance) and in `Quiz Control` (quiz), with Manual Override on `AUTO`. `Close At` falls on the seminar date.
+10. `npm run content:build`, `seminars:check`, `content:check`, and `attendance:check` or `quiz:check` if used.
+11. `npm run public:visual-check`, locally with `QA_ORIGIN`, then on the live site after push.
+12. Commit intended files, push `main`, open the live page, request Search Console indexing.
 
 ## f. Rules
 - Never edit, crop or redesign approved or doctor-made material. Report problems instead.
@@ -121,3 +124,23 @@ Attendance, quiz, registration and accreditation work the same way for both. Nev
 - Keep personal data, attendee data, form responses, sheet IDs, passcodes and credentials out of the repository (it is public). Publish only a contact the organizer approved for publication.
 - Doctor name exact: Dr. dr. Bob Andinata, Sp.B., Subsp. Onk(K).
 - The 19 September seminar stays unchanged as the reference.
+
+## g. Attendance and quiz rules
+Locked.
+- Each seminar gets its own new attendance link and quiz link, in the 19 Sept format: `/attendance/<event-id>.html` and `/quiz/<event-id>.html`. Never reuse another seminar's link.
+- Each seminar gets its own new tab in the tracker sheet. Never share a tab between seminars and never merge their data.
+- Any combined view or summary must have a seminar identifier column (seminar name plus seminar date) on every row, so each row traces to one seminar.
+- Links freeze on the seminar date: after the close date the attendance and quiz forms reject new submissions and show a clear "closed" message.
+
+### How the close date is enforced
+| Form | Setting | Enforced by |
+|---|---|---|
+| Attendance | `Events` tab: Manual Override (G), Open At (H), Close At (I) | `resolveSchedule_` in `scripts/attendance/backend.js`, checked on every submission |
+| Quiz | `Quiz Control` tab: Manual Override (B), Open At (D), Close At (E) | the same function, checked when a quiz attempt starts |
+
+`AUTO` follows the two dates and fails closed if either is missing. `OPEN` ignores the close date, so never leave a finished seminar on `OPEN`. A quiz attempt started before the close time can still be submitted within its three minutes.
+
+### Script changes needed before the next seminar
+These rules are not fully supported yet. Each needs an approved change and an Apps Script redeploy by the owner.
+- The attendance script accepts exactly the 12 current headers and stops on any other. A seminar date column added by hand would block submissions. Until the script supports it, the date is in the tab name and the `Events` tab.
+- Quiz setup exists only for the two 19 Sept quizzes (`setupQuiz`, `setupLmsQuiz`, tabs `BAGames19Sep` and `LMSGames19Sep`). A new quiz needs its own setup entry.
