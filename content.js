@@ -896,6 +896,106 @@ window.BAMEDICALE_DATA = {
   }
 ],
   seminars: {
+    "management-targeted-therapy-head-neck-cancer-2026": {
+      "id": "management-targeted-therapy-head-neck-cancer-2026",
+      "slug": "management-targeted-therapy-head-neck-cancer-2026",
+      "detailUrl": "events/management-targeted-therapy-head-neck-cancer-2026.html",
+      "contentType": "Seminar",
+      "publishedDate": "2026-12-15",
+      "primaryAudience": "DOCTOR",
+      "primaryDiseaseGroup": "cancer-neoplastic",
+      "secondaryDiseaseGroups": [],
+      "diseaseCondition": "Head & Neck Cancer",
+      "topics": [
+        "Targeted Therapy",
+        "Head & Neck Cancer"
+      ],
+      "title": "Management of Targeted Therapy in Head & Neck Cancer",
+      "subtitle": "Head & Neck Academic Discussion",
+      "summary": "Live Webinar, Zoom - Online. Free · SKP · Surgical Oncologists & General Surgeon.",
+      "format": "Live webinar",
+      "attendanceMode": "Online",
+      "startDate": "2026-12-18T14:00:00+07:00",
+      "endDate": "2026-12-18T16:00:00+07:00",
+      "date": "Friday, 18 December 2026",
+      "time": "14.00 to 16.00 WIB",
+      "location": "Zoom - Online",
+      "commercial": "Free",
+      "isAccessibleForFree": true,
+      "maximumAttendeeCapacity": 100,
+      "quota": "Quota: 100 seats",
+      "organizer": "BAMEDICALE x Kemenkes RSK Dharmais",
+      "host": "Department of Head & Neck",
+      "audience": [
+        "Surgical Oncologists & General Surgeon"
+      ],
+      "sessions": [
+        [
+          "Comprehensive Management of Head and Neck Cancer with Cetuximab as Targeted Therapy",
+          "Dr. dr. Bob Andinata, SpB., Subsp. Onk (K)"
+        ],
+        [
+          "Presentation Case 1: Discussion of Head and Neck Cases",
+          "Dr. dr. Denni Joko Purwanto, SpB., Subsp. Onk (K)"
+        ],
+        [
+          "Presentation Case 2: Discussion of Head and Neck Cases",
+          "dr. Mulawan Umar, SpB., Subsp. Onk (K)"
+        ]
+      ],
+      "faculty": [
+        [
+          "Speaker",
+          "Dr. dr. Bob Andinata, SpB., Subsp. Onk (K)"
+        ],
+        [
+          "Presentation Case 1",
+          "Dr. dr. Denni Joko Purwanto, SpB., Subsp. Onk (K)"
+        ],
+        [
+          "Presentation Case 2",
+          "dr. Mulawan Umar, SpB., Subsp. Onk (K)"
+        ],
+        [
+          "Moderator",
+          "Dr. dr. Daan Khambri, SpB., Subsp. Onk (K), M. Kes"
+        ]
+      ],
+      "outcomes": [
+        "SKP"
+      ],
+      "contact": "Contact: Melati 0821-236-6331 (WhatsApp) · support@bamedicale.com",
+      "registrationUrl": "https://s.kemkes.go.id/Webinar-HeadAndNeck",
+      "calendarIcs": "google",
+      "approved": true,
+      "popupFrom": "2026-12-15T11:50:00+07:00",
+      "popupUntil": "2026-12-19T00:00:00+07:00",
+      "promoArtwork": "assets/events/management-targeted-therapy-head-neck-cancer-2026-home-promo.webp",
+      "promoArtworkWidth": 1500,
+      "promoArtworkHeight": 2000,
+      "artwork": "assets/events/management-targeted-therapy-head-neck-cancer-2026-official-poster.webp",
+      "shareImage": {
+        "width": 1500,
+        "height": 2000
+      },
+      "artworkWidth": 1500,
+      "artworkHeight": 2000,
+      "artworkAspectRatio": "2400 / 3200",
+      "promotion": {
+        "hook": "Management of Targeted Therapy in Head & Neck Cancer",
+        "teaser": [
+          "Head & Neck Academic Discussion, Department of Head & Neck."
+        ],
+        "cta": "View the event details at BAMedicale.com",
+        "hashtags": [
+          "#HeadAndNeckCancer",
+          "#TargetedTherapy",
+          "#BAMedicaleCom"
+        ]
+      },
+      "accreditationLabel": "Accreditation A Kemenkes RI",
+      "accreditation": "HK.02.02/F/3868/2023"
+    },
     "management-thyroid-nodules-2026": {
     id: "management-thyroid-nodules-2026",
     slug: "management-thyroid-nodules-2026",

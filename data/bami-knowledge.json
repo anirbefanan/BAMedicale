@@ -2,6 +2,56 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "management-targeted-therapy-head-neck-cancer-2026",
+      "contentId": "management-targeted-therapy-head-neck-cancer-2026",
+      "type": "Seminar",
+      "contentType": "Seminar",
+      "family": "seminar",
+      "title": "Management of Targeted Therapy in Head & Neck Cancer",
+      "subtitle": "Head & Neck Academic Discussion",
+      "summary": "Live Webinar, Zoom - Online. Free · SKP · Surgical Oncologists & General Surgeon.",
+      "content": "Comprehensive Management of Head and Neck Cancer with Cetuximab as Targeted Therapy Dr. dr. Bob Andinata, SpB., Subsp. Onk (K) Presentation Case 1: Discussion of Head and Neck Cases Dr. dr. Denni Joko Purwanto, SpB., Subsp. Onk (K) Presentation Case 2: Discussion of Head and Neck Cases dr. Mulawan Umar, SpB., Subsp. Onk (K)",
+      "authors": [],
+      "author": [],
+      "audience": "DOCTOR",
+      "audiences": [
+        "DOCTOR"
+      ],
+      "disease": [
+        "cancer-neoplastic"
+      ],
+      "diseases": [
+        "cancer-neoplastic"
+      ],
+      "condition": "Head & Neck Cancer",
+      "categories": [
+        "healthcare-clinical-context"
+      ],
+      "category": [
+        "healthcare-clinical-context"
+      ],
+      "topics": [
+        "Targeted Therapy",
+        "Head & Neck Cancer"
+      ],
+      "source": "",
+      "date": "2026-12-15",
+      "publishedDate": "2026-12-15",
+      "status": "published",
+      "eventStart": "2026-12-18T14:00:00+07:00",
+      "eventEnd": "2026-12-18T16:00:00+07:00",
+      "eventDate": "2026-12-18",
+      "eventId": "",
+      "speakers": [
+        "Dr. dr. Bob Andinata, SpB., Subsp. Onk (K)"
+      ],
+      "presenters": [],
+      "tags": [],
+      "relatedContentIds": [],
+      "sourceMedia": "https://bamedicale.com/assets/events/management-targeted-therapy-head-neck-cancer-2026-official-poster.webp",
+      "url": "https://bamedicale.com/events/management-targeted-therapy-head-neck-cancer-2026.html"
+    },
+    {
       "id": "low-back-pain-adults-25-to-49",
       "contentId": "low-back-pain-adults-25-to-49",
       "type": "Article",

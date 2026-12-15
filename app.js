@@ -1263,6 +1263,17 @@ function homeSeminarPromotion(now = new Date()) {
     .sort((a, b) => new Date(a.startDate) - new Date(b.startDate))[0];
 }
 
+function initEndedSeminarPage(now = new Date()) {
+  const id = window.location.pathname.match(/\/events\/([a-z0-9-]+)\.html$/)?.[1];
+  const seminar = data.seminars?.[id];
+  if (!seminar || now < new Date(seminar.endDate)) return;
+  const host = String(seminar.registrationUrl || seminar.registration || "").replace(/^https?:\/\//i, "");
+  document.querySelectorAll(".event-registration-tools, .event-registration-soon").forEach((node) => node.remove());
+  if (host) document.querySelectorAll(`.seo-event-hero a[href="https://${host}"]`).forEach((node) => node.remove());
+  const eyebrow = document.querySelector(".seo-event-hero .eyebrow");
+  if (eyebrow && seminar.format === "Live webinar") eyebrow.textContent = "Past webinar";
+}
+
 function initHomeSeminarPromotion() {
   const isHomepage = /^\/(?:index\.html)?$/i.test(window.location.pathname);
   if (!isHomepage || !document.body.classList.contains("approved-home")) return;
@@ -1701,6 +1712,7 @@ async function bootstrap() {
   initSeminarPosterLightbox();
   initArticlePageTools();
   initContactForm();
+  initEndedSeminarPage();
   initHomeSeminarPromotion();
   await loadContentRegistry();
   renderContentDiscovery();

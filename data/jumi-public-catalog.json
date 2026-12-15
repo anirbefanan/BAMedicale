@@ -335,6 +335,25 @@
       "updatedAt": ""
     },
     {
+      "id": "management-targeted-therapy-head-neck-cancer-2026",
+      "type": "Seminar",
+      "title": "Management of Targeted Therapy in Head & Neck Cancer",
+      "slug": "management-targeted-therapy-head-neck-cancer-2026",
+      "status": "Published",
+      "publishedAt": "2026-12-15",
+      "startAt": "Friday, 18 December 2026",
+      "publicUrl": "https://bamedicale.com/events/management-targeted-therapy-head-neck-cancer-2026.html",
+      "primaryAudience": "DOCTOR",
+      "secondaryAudiences": [],
+      "primaryTopic": "",
+      "topics": [
+        "Targeted Therapy",
+        "Head & Neck Cancer"
+      ],
+      "primaryDiseaseGroup": "cancer-neoplastic",
+      "updatedAt": ""
+    },
+    {
       "id": "management-thyroid-nodules-2026",
       "type": "Seminar",
       "title": "Management of Thyroid Nodules — How to Make a Good Diagnosis?",

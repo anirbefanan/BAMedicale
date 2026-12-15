@@ -52,8 +52,8 @@ test("website inventory resolves Jakarta calendar windows, known zero, and follo
   assert.equal(english.count, 0); assert.match(english.answer, /October 2026/);
   const last = core.websiteLookup("What about last month?", items, "en", now, { question: "Are there any seminars this month?", ids: [] });
   assert.equal(last.count, 1); assert.match(last.answer, /19 September 2026/);
-  assert.equal(core.websiteLookup("What seminars are listed?", items, "en", now).count, 1);
-  assert.equal(core.websiteLookup("Any upcoming seminars?", items, "en", now).count, 0);
+  assert.equal(core.websiteLookup("What seminars are listed?", items, "en", now).count, 2);
+  assert.equal(core.websiteLookup("Any upcoming seminars?", items, "en", now).count, 1);
   assert.equal(core.websiteLookup("Bisa baca materi seminarnya?", items, "id", now, { question: "Kalau bulan lalu?", ids: last.sources.map(row => row.id) }).sources[0].url, last.sources[0].url);
   const link = core.websiteLookup("Kasih linknya", items, "id", now, { question: "Kalau bulan lalu?", ids: last.sources.map(row => row.id) });
   assert.equal(link.sources[0].url, last.sources[0].url);

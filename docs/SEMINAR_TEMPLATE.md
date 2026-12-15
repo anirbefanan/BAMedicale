@@ -87,11 +87,12 @@ Placeholders in angle brackets are never published. R = required (the build or t
 | `artworkWidth`, `artworkHeight`, `artworkAspectRatio` | number, number, `W / H` | `1055`, `1491`, `1055 / 1491` | O, set them for correct framing |
 | `promoArtwork`, `promoArtworkWidth`, `promoArtworkHeight` | home pop-up image | home promo poster | O |
 | `promotion` | `{hook, teaser[], cta, hashtags[]}` | one hook, one teaser line, three hashtags | R |
+| `shareImage` | `{width, height}`; the page shares its own `*-official-poster.png` or `.webp` instead of the logo | O |
 
 ## c. Upcoming and Past
 - **Seminar Library** (every seminar): upcoming while `endDate` is now or later (nearest first, up to six), otherwise past (newest first, ten per page). The visitor's clock decides.
 - **Search metadata** (every seminar): `EventCompleted` after `endDate`, set at build time.
-- **Page and Quick Read** (every seminar): after `endDate`, `Live webinar` shows as `Past webinar` and Open registration and the registration QR block are hidden. The page changes only when rebuilt.
+- **Page and Quick Read** (every seminar): after `endDate`, `Live webinar` shows as `Past webinar` and Open registration and the registration QR block are hidden. The visitor's clock hides them on an already built page too.
 - **Home pop-up** (every seminar with pop-up dates): see section i.
 
 The 19 September page is locked: it has no Next Event link and ignores other seminars in Related learning.

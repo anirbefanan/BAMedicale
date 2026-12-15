@@ -33,15 +33,16 @@ const isVerificationFile = (relativePath) => /^google[0-9a-f]+\.html$/i.test(rel
 const isPrivatePath = (relativePath) => isVerificationFile(relativePath) || PRIVATE_PREFIXES.some((prefix) => relativePath.replace(/\\/g, "/").startsWith(prefix));
 const isPublicHtml = (relativePath, html) => relativePath.toLowerCase().endsWith(".html") && !isPrivatePath(relativePath) && !isNoindex(html);
 
-const imageBlock = () => [
-  `<meta property="og:image" content="${SOCIAL_IMAGE.url}">`,
-  `<meta property="og:image:secure_url" content="${SOCIAL_IMAGE.url}">`,
-  `<meta property="og:image:type" content="${SOCIAL_IMAGE.type}">`,
-  `<meta property="og:image:width" content="${SOCIAL_IMAGE.width}">`,
-  `<meta property="og:image:height" content="${SOCIAL_IMAGE.height}">`,
-  `<meta property="og:image:alt" content="${SOCIAL_IMAGE.alt}">`,
-  `<meta name="twitter:image" content="${SOCIAL_IMAGE.url}">`,
-  `<meta name="twitter:image:alt" content="${SOCIAL_IMAGE.alt}">`
+const posterImage = (url, width, height) => ({ url, alt: "Official event poster", type: "image/webp", width: String(width), height: String(height) });
+const imageBlock = (SOCIAL_IMAGE_FOR_PAGE = SOCIAL_IMAGE) => [
+  `<meta property="og:image" content="${SOCIAL_IMAGE_FOR_PAGE.url}">`,
+  `<meta property="og:image:secure_url" content="${SOCIAL_IMAGE_FOR_PAGE.url}">`,
+  `<meta property="og:image:type" content="${SOCIAL_IMAGE_FOR_PAGE.type}">`,
+  `<meta property="og:image:width" content="${SOCIAL_IMAGE_FOR_PAGE.width}">`,
+  `<meta property="og:image:height" content="${SOCIAL_IMAGE_FOR_PAGE.height}">`,
+  `<meta property="og:image:alt" content="${SOCIAL_IMAGE_FOR_PAGE.alt}">`,
+  `<meta name="twitter:image" content="${SOCIAL_IMAGE_FOR_PAGE.url}">`,
+  `<meta name="twitter:image:alt" content="${SOCIAL_IMAGE_FOR_PAGE.alt}">`
 ].join("\n  ");
 
 const titleValue = (html) => (html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1]?.trim() || "";
@@ -54,6 +55,13 @@ const ensureMeta = (html, attributeName, attributeValue, content) => {
   if (!content || metaValue(html, attributeName, attributeValue)) return html;
   const tag = `<meta ${attributeName}="${attributeValue}" content="${escapeAttribute(content)}">`;
   return html.replace(/<\/head>/i, `${tag}\n</head>`);
+};
+
+// A seminar page may declare its own official poster; anything else must be the logo.
+const expectedImage = (html) => {
+  const url = metaValue(html, "property", "og:image");
+  return /^https:\/\/bamedicale\.com\/assets\/events\/[a-z0-9-]+-official-poster\.(png|webp)$/.test(url) && /\/events\//.test(canonicalValue(html))
+    ? posterImage(url, metaValue(html, "property", "og:image:width"), metaValue(html, "property", "og:image:height")) : SOCIAL_IMAGE;
 };
 
 const normalizePublicHtml = (html) => {
@@ -84,19 +92,20 @@ const normalizePublicHtml = (html) => {
 };
 
 const validatePublicHtml = (relativePath, html) => {
+  const image = expectedImage(html);
   const expected = {
-    "og:image": SOCIAL_IMAGE.url,
-    "og:image:secure_url": SOCIAL_IMAGE.url,
-    "og:image:type": SOCIAL_IMAGE.type,
-    "og:image:width": SOCIAL_IMAGE.width,
-    "og:image:height": SOCIAL_IMAGE.height,
-    "og:image:alt": SOCIAL_IMAGE.alt
+    "og:image": image.url,
+    "og:image:secure_url": image.url,
+    "og:image:type": image.type,
+    "og:image:width": image.width,
+    "og:image:height": image.height,
+    "og:image:alt": image.alt
   };
   for (const [name, value] of Object.entries(expected)) {
     const tags = metaTags(html).filter((tag) => attribute(tag, "property").toLowerCase() === name);
     if (tags.length !== 1 || attribute(tags[0], "content") !== value) throw new Error(`${relativePath}: expected one ${name}=${value}`);
   }
-  for (const [name, value] of [["twitter:image", SOCIAL_IMAGE.url], ["twitter:image:alt", SOCIAL_IMAGE.alt]]) {
+  for (const [name, value] of [["twitter:image", image.url], ["twitter:image:alt", image.alt]]) {
     const tags = metaTags(html).filter((tag) => attribute(tag, "name").toLowerCase() === name);
     if (tags.length !== 1 || attribute(tags[0], "content") !== value) throw new Error(`${relativePath}: expected one ${name}=${value}`);
   }
@@ -146,4 +155,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { ROOT, SOCIAL_IMAGE, imageBlock, normalizePublicHtml, validatePublicHtml, isNoindex, isPrivatePath, isPublicHtml, trackedHtmlFiles, audit };
+module.exports = { ROOT, SOCIAL_IMAGE, posterImage, imageBlock, normalizePublicHtml, validatePublicHtml, isNoindex, isPrivatePath, isPublicHtml, trackedHtmlFiles, audit };
