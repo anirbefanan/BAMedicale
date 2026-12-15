@@ -936,7 +936,7 @@ window.BAMEDICALE_DATA = {
         ],
         [
           "Presentation Case 1: Discussion of Head and Neck Cases",
-          "Dr. dr. Denni Joko Purwanto, SpB., Subsp. Onk (K)"
+          "Dr. dr. Denni Joko Purwanto, SpB., Subsp. Onk (K), MM"
         ],
         [
           "Presentation Case 2: Discussion of Head and Neck Cases",
@@ -950,7 +950,7 @@ window.BAMEDICALE_DATA = {
         ],
         [
           "Presentation Case 1",
-          "Dr. dr. Denni Joko Purwanto, SpB., Subsp. Onk (K)"
+          "Dr. dr. Denni Joko Purwanto, SpB., Subsp. Onk (K), MM"
         ],
         [
           "Presentation Case 2",
