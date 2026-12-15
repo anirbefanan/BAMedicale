@@ -46,6 +46,8 @@ fullPageRoutes.add('/articles/targeted-oncology-anti-egfr-therapeutics.html');
  const failures=results.filter(r=>r.http!==200||r.overflow||r.mainText<50||r.errors.length||r.broken.length||r.geometry.length||r.clippedDoctors.length||r.smallControls.length||r.metaCopy.length||(label!=='before'&&r.hiddenSections));
  console.log(JSON.stringify({checks:results.length,failures},null,2));assert.equal(failures.length,0);
  if(process.env.QA_MATRIX_ONLY)return;
+ // A running seminar pop-up is modal; close it so the homepage behind it can be tested.
+ await page.addInitScript(()=>new MutationObserver(()=>document.querySelector('.home-seminar-promo[open] .home-seminar-promo__close')?.click()).observe(document,{childList:true,subtree:true}));
  // Real retained interactions, using only public reads; never submit participant data.
  await page.setViewportSize({width:390,height:900});await page.goto(origin+'/library.html?type=seminar-presentation');
  await page.goto(origin+'/');await page.locator('.disease-group').first().waitFor();
