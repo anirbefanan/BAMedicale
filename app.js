@@ -906,12 +906,15 @@ function seminarIsPast(item, now = new Date()) {
   return now >= new Date(item.endDate);
 }
 
-// Earliest approved seminar that is not Past; with none, the latest Past one.
+// Earliest approved seminar that is not Past; with none, the latest Past one with learning material.
 function featuredSeminar(now = new Date()) {
   const approved = seminarRecords().filter((item) => item.approved === true);
   const upcoming = approved.filter((item) => !seminarIsPast(item, now)).sort((a, b) => new Date(a.startDate) - new Date(b.startDate));
   if (upcoming.length) return upcoming[0];
-  return approved.sort((a, b) => new Date(b.endDate) - new Date(a.endDate))[0];
+  // No upcoming seminar: prefer the latest Past one that has published learning material (presentations).
+  const withMaterial = new Set(Object.values(data.presentations || {}).map((item) => item.eventId));
+  const past = approved.sort((a, b) => new Date(b.endDate) - new Date(a.endDate));
+  return past.find((item) => withMaterial.has(item.id)) || past[0];
 }
 
 function initFeaturedSeminarLink(now = new Date()) {
