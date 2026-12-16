@@ -901,6 +901,28 @@ function seminarPosterStyle(item) {
   return `--poster-art:url('${escapeHtml(safeImageUrl(item.artwork))}');--poster-ratio:${dimensions.ratio}`;
 }
 
+// Past starts at endDate (WIB, +07:00), the same instant the registration tools hide.
+function seminarIsPast(item, now = new Date()) {
+  return now >= new Date(item.endDate);
+}
+
+// Earliest approved seminar that is not Past; with none, the latest Past one.
+function featuredSeminar(now = new Date()) {
+  const approved = seminarRecords().filter((item) => item.approved === true);
+  const upcoming = approved.filter((item) => !seminarIsPast(item, now)).sort((a, b) => new Date(a.startDate) - new Date(b.startDate));
+  if (upcoming.length) return upcoming[0];
+  return approved.sort((a, b) => new Date(b.endDate) - new Date(a.endDate))[0];
+}
+
+function initFeaturedSeminarLink(now = new Date()) {
+  const link = document.querySelector("[data-featured-seminar]");
+  const seminar = featuredSeminar(now);
+  const destination = safeInternalUrl(seminar?.detailUrl);
+  if (!link || !seminar || !destination) return;
+  link.setAttribute("href", destination);
+  link.dataset.featuredSeminar = seminar.id;
+}
+
 function renderEvents() {
   const target = document.querySelector("[data-seminar-library]");
   if (!target) return;
@@ -910,7 +932,7 @@ function renderEvents() {
   let pastPage = 0;
   const pageSize = 10;
   const groupName = (item) => diseaseGroupById(item.primaryDiseaseGroup)?.name || "General medical education";
-  const isUpcoming = (item) => new Date(item.endDate) >= now;
+  const isUpcoming = (item) => !seminarIsPast(item, now);
   const filtered = () => records.filter((item) => audience === "ALL" || item.primaryAudience === audience);
   const upcomingCard = (item) => { const poster = seminarPosterDimensions(item); return `<article class="seminar-card"><div class="seminar-card__poster" style="${seminarPosterStyle(item)}"><button type="button" data-seminar-poster="${escapeHtml(safeImageUrl(item.artwork))}" data-seminar-poster-alt="Official event poster for ${escapeHtml(item.title)}" aria-label="Inspect official poster for ${escapeHtml(item.title)}"><img src="${escapeHtml(safeImageUrl(item.artwork))}" alt="Official event poster for ${escapeHtml(item.title)}" width="${poster.width}" height="${poster.height}" loading="eager"></button></div><div class="seminar-card__copy"><div class="seminar-card__badges"><span>${escapeHtml(audienceLabel(item.primaryAudience))}</span><span>${escapeHtml(groupName(item))}</span></div><h2>${escapeHtml(item.title)}</h2><div class="seminar-card__facts"><time datetime="${escapeHtml(item.startDate)}">${escapeHtml(item.date)}</time><span>${escapeHtml(item.location)}</span></div><div class="seminar-card__actions"><button type="button" data-event-quick-read="${escapeHtml(item.id)}">Quick Read</button><a href="${escapeHtml(safeInternalUrl(item.detailUrl))}">View Seminar</a></div></div></article>`; };
   const render = () => {
@@ -1704,6 +1726,7 @@ async function bootstrap() {
   renderEbooks();
   renderEbookDetail();
   renderEvents();
+  initFeaturedSeminarLink();
   renderSources();
 
   initShell();
