@@ -931,7 +931,7 @@ window.BAMEDICALE_DATA = {
       ],
       "sessions": [
         [
-          "Comprehensive Management of Head and Neck Cancer with Cetuximab as Targeted Therapy",
+          "Comprehensive Management of Head & Neck Cancer with Targeted Therapy",
           "Dr. dr. Bob Andinata, SpB., Subsp. Onk (K)"
         ],
         [
