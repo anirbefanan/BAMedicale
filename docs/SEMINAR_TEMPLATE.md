@@ -203,35 +203,13 @@ The times are copied into the `Events` tab only when the tab is first created. T
 A new seminar has no presentation section. Add the presentation after the seminar, as a separate article, only when Nana provides the file. Never link one before the seminar; the build stops if you do.
 
 ## k. Timed ice-breaker quiz
-A light, Kahoot-style round for a webinar: 5 multiple-choice questions, a stopwatch per question, one score and one rank. No certificate and no SKP are tied to it. It is separate from the 19 Sept quiz and attendance code.
 
-### Fields (seminar record in `content.js`)
-| Field | Type | Placeholder | R/O |
-|---|---|---|---|
-| `quizOpenAt` | ISO 8601 with `+07:00` | `<YYYY-MM-DD>T<HH:MM>:00+07:00` | R for the timed quiz |
-| `quizCloseAt` | ISO 8601 with `+07:00`, end-exclusive | `<YYYY-MM-DD>T<HH:MM>:00+07:00` | R with `quizOpenAt` |
-| `secondsPerQuestion` | number, default 20 | `20` | O |
-| `quizTestPage` | `quiz/<slug>-t<6 chars>.html`, unlisted, noindex | `quiz/<slug>-t<random>.html` | R with `quizOpenAt` |
+Record fields: `quizOpenAt` (real count starts), `quizCloseAt` (quiz closes), `secondsPerQuestion`; all `+07:00`. The seminar page always links to `quiz/<id>.html`.
 
-The seminar page shows the quiz block only between `quizOpenAt` and `quizCloseAt` (visitor clock, compared as absolute times, so every time zone behaves the same). The quiz server enforces the same window. `npm run quiz:timed-build` writes `quiz/<id>.html` and the test page; `--check` verifies them. The pages hold no questions and no key.
-
-### Rules
-- Rank: more correct answers ranks higher; ties go to the lower total time; still equal to 0.1 s, the earlier finish. Shown as "X/Y" among doctors who have finished at that moment.
-- Speed is the server's time from `start` to `finish`. Browser times are never sent or used. A finish under 15 s is rejected, so the page waits until 16 s have passed since start before it sends the answers.
-- Each seminar uses its own tab, named `Quiz <YYYY-MM-DD>` in the tracker spreadsheet, and its own standalone Apps Script web app. Rows carry the seminar name and date. The tab is written only by that script.
-- One completed attempt per email (trimmed, lowercased). At most 3 starts per email.
-- All times are WIB (`+07:00`) and shown as "WIB". The script's `appsscript.json` time zone is `Asia/Jakarta`.
-- The timer runs in the browser, so it deters casual lookup only.
-
-### Test mode
-A request that carries the script property `TEST_TOKEN` ignores the public window, the one-attempt rule and the start cap, writes to a separate blank spreadsheet ("Quiz TEST - BA Medicale", ID in `TEST_SHEET_ID`), and shows a TEST MODE banner. When `TEST_OPEN_AT` and `TEST_CLOSE_AT` are set (WIB, `+07:00`), the token works only inside that tester window; outside it the request is treated as public, and a half-set or malformed pair fails closed. The token reaches the server only from the unlisted test page's query string (removed from the address bar on load). A wrong or missing token behaves as public. The token lives only in script properties, never in the repo, page source or logs.
-
-### The key never goes in the repo
-The questions, the answer key and the script code live only in the private draft folder outside the repo. The repo holds the page shell, `quiz/timed/config.json` (the web app URL) and this document. Never commit questions, keys, tokens or emails.
-
-### Go-live checklist
-1. Private script deployed as a web app (Execute as: Me, Access: Anyone); the `/exec` URL is in `quiz/timed/config.json`.
-2. Run `setupQuizTab` once; the tab `Quiz <date>` holds only its header row.
-3. Set `QUIZ_OPEN_AT` and `QUIZ_CLOSE_AT` (script properties) and the same two values in the seminar record; rebuild and publish.
-4. Delete `TEST_TOKEN`. Confirm the old token is now refused as test mode (the quiz answers as public).
-5. Run one public-mode smoke test, then confirm the tab still holds the header row only (delete the smoke row and its start record only with the owner's consent).
+- Before `quizOpenAt`: anyone can play; the row is saved as Tester (up to 5 starts per email).
+- From `quizOpenAt` to `quizCloseAt`: Public (one finished attempt, up to 3 starts per email).
+- From `quizCloseAt`: the page shows "This quiz seminar is closed."
+- Testers and public are ranked separately: correct answers, then time, then earlier finish. Speed is measured by the server; under 15 s is rejected.
+- Tracker tabs: one row per finish (`Quiz <date>`, column Type) and `Quiz Summary <date>` (joiner totals and top 5 for all, tester, public).
+- Questions and key stay in the private Apps Script only, never in this repo. Script properties: `TRACKER_SHEET_ID`, `QUIZ_OPEN_AT`, `QUIZ_CLOSE_AT`.
+- To change the script, publish a new version of the same deployment so the URL stays.

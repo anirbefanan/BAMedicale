@@ -1289,13 +1289,6 @@ function homeSeminarPromotion(now = new Date()) {
 }
 
 // Shows the timed quiz block only inside its WIB window; the quiz server enforces the same window.
-function initTimedQuizBlock(now = new Date()) {
-  document.querySelectorAll("[data-quiz-window]").forEach((block) => {
-    const open = Date.parse(block.dataset.quizOpen), close = Date.parse(block.dataset.quizClose);
-    block.hidden = !(now >= open && now < close);
-  });
-}
-
 function initEndedSeminarPage(now = new Date()) {
   const id = window.location.pathname.match(/\/events\/([a-z0-9-]+)\.html$/)?.[1];
   const seminar = data.seminars?.[id];
@@ -1747,7 +1740,6 @@ async function bootstrap() {
   initArticlePageTools();
   initContactForm();
   initEndedSeminarPage();
-  initTimedQuizBlock();
   initHomeSeminarPromotion();
   await loadContentRegistry();
   renderContentDiscovery();

@@ -995,10 +995,9 @@ window.BAMEDICALE_DATA = {
       },
       "accreditationLabel": "Accreditation A Kemenkes RI",
       "accreditation": "HK.02.02/F/3868/2023",
-      "quizOpenAt": "2026-12-18T13:30:00+07:00",
-      "quizCloseAt": "2026-12-18T17:00:00+07:00",
-      "secondsPerQuestion": 20,
-      "quizTestPage": "quiz/management-targeted-therapy-head-neck-cancer-2026-t4k9xq7.html"
+      "quizOpenAt": "2026-12-18T14:00:00+07:00",
+      "quizCloseAt": "2026-12-18T16:30:00+07:00",
+      "secondsPerQuestion": 20
     },
     "management-thyroid-nodules-2026": {
     id: "management-thyroid-nodules-2026",

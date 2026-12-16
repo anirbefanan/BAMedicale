@@ -3,10 +3,6 @@ const root = document.querySelector('[data-timed-quiz]');
 const $ = (s, r = root) => r.querySelector(s);
 const screens = [...root.querySelectorAll('[data-screen]')];
 const reduce = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const params = new URLSearchParams(location.search);
-const testToken = root.dataset.mode === 'test' ? params.get('t') || '' : '';
-if (testToken) history.replaceState(null, '', location.pathname); // keep the token out of the address bar and history
-
 const MIN_SERVER_ELAPSED_MS = 16000; // the server rejects finishes under 15 s, so a very fast player waits here instead
 const LETTERS = ['A', 'B', 'C', 'D'];
 const SHAPES = [
@@ -25,7 +21,7 @@ const TAGLINES = [
 ];
 const MESSAGES = {
   not_open: 'The quiz has not opened yet. Please come back when the webinar starts.',
-  closed: 'The quiz is closed. Thank you for joining the webinar.',
+  closed: 'This quiz seminar is closed.',
   already_completed: 'You have already completed this quiz. Thank you for taking part.',
   too_many_starts: 'This email has reached the maximum number of starts for this quiz.',
   invalid: 'That could not be verified. Please check your email and nickname and try again.',
@@ -60,6 +56,23 @@ async function loadConfig() {
   if (!endpoint || /PLACEHOLDER/.test(endpoint)) { endpoint = ''; $('[data-join-form]').hidden = true; $('[data-join-status]').textContent = MESSAGES.soon; }
 }
 
+// Mouse or finger position tilts the deck and moves the light on the front card.
+const deckEl = $('[data-deck]');
+function tilt(x, y) {
+  if (reduce()) return;
+  const box = deckEl.getBoundingClientRect();
+  if (!box.width) return;
+  const px = Math.max(0, Math.min(1, (x - box.left) / box.width)), py = Math.max(0, Math.min(1, (y - box.top) / box.height));
+  deckEl.style.setProperty('--qt-rx', `${(0.5 - py) * 5}deg`);
+  deckEl.style.setProperty('--qt-ry', `${(px - 0.5) * 7}deg`);
+  deckEl.style.setProperty('--qt-gx', `${px * 100}%`);
+  deckEl.style.setProperty('--qt-gy', `${py * 100}%`);
+}
+const level = () => { deckEl.style.removeProperty('--qt-rx'); deckEl.style.removeProperty('--qt-ry'); };
+root.addEventListener('pointermove', (e) => tilt(e.clientX, e.clientY), { passive: true });
+root.addEventListener('pointerleave', level);
+root.addEventListener('pointerup', (e) => { if (e.pointerType !== 'mouse') level(); });
+
 // ---- join, countdown ------------------------------------------------------
 $('[data-join-form]').addEventListener('submit', async (event) => {
   event.preventDefault();
@@ -70,7 +83,8 @@ $('[data-join-form]').addEventListener('submit', async (event) => {
   button.disabled = true;
   $('[data-join-status]').textContent = 'Checking…';
   try {
-    const result = await call({ action: 'start', email: form.elements.email.value, nickname: form.elements.nickname.value, token: testToken });
+    const result = await call({ action: 'start', email: form.elements.email.value, nickname: form.elements.nickname.value });
+    if (result.status === 'closed') { showClosed(); return; }
     if (result.status !== 'ok') { notice(result.status); button.disabled = false; return; }
     session = result;
     secondsPer = Number(result.secondsPerQuestion) || secondsPer;
@@ -196,9 +210,14 @@ function lock(choice) {
   };
   card.classList.add('is-locked');
   if (choice !== null) card.querySelector(`[data-choice="${choice}"]`)?.classList.add('is-picked');
+  const side = choice === null ? 0 : choice % 2 ? 1 : -1;
   const fly = reduce()
     ? card.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, easing: 'linear' })
-    : card.animate([{ transform: 'translate(0,0) rotate(0)', opacity: 1 }, { transform: `translate(${choice === null ? 0 : (choice % 2 ? 1 : -1) * 130}%, -${choice === null ? 30 : 18}%) rotate(${choice === null ? 0 : (choice % 2 ? 1 : -1) * 14}deg)`, opacity: 0 }], { duration: 300, easing: 'cubic-bezier(.4,.1,.7,.4)' });
+    : card.animate([
+      { transform: 'translate3d(0,0,0)', opacity: 1 },
+      { transform: `translate3d(${side * 18}%, -6%, 90px) rotateY(${side * 18}deg) rotate(${side * 4}deg)`, opacity: 1, offset: .35 },
+      { transform: `translate3d(${side * 135}%, ${side ? -16 : -55}%, 40px) rotateY(${side * 65}deg) rotateX(${side ? 0 : 40}deg) rotate(${side * 18}deg)`, opacity: 0 }
+    ], { duration: 440, easing: 'cubic-bezier(.45,.05,.55,.95)' });;
   fly.onfinish = done;
   fly.oncancel = done;
 }
@@ -261,4 +280,15 @@ function confetti() {
   requestAnimationFrame(frame);
 }
 
-loadConfig().then(() => show('join'));
+function showClosed() {
+  notice('closed');
+  $('[data-notice-back]').hidden = true;
+  const popup = $('[data-closed-popup]', document);
+  if (!popup.open) popup.showModal();
+}
+
+loadConfig().then(async () => {
+  show('join');
+  if (!endpoint) return;
+  try { if ((await call({ action: 'status' })).phase === 'closed') showClosed(); } catch { /* start() still enforces the window */ }
+});
