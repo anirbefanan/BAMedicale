@@ -2932,3 +2932,7 @@ body .audience-articles__grid:has(>.audience-article:only-child){grid-template-c
 
 /* Resource artwork pills fit their labels in the narrow artwork column. */
 @media(max-width:640px){body.route-resources .resource-card__art :is(.discovery-artwork__type,.discovery-artwork__context){max-width:100%;padding-inline:6px}}
+
+/* Phones: all rem text 12.5% larger, and form fields at least 16px so iOS does not zoom on focus */
+@media(max-width:700px){html{font-size:112.5%}input,select,textarea{font-size:max(16px,1em)!important}}
+a,button,input,select,textarea,summary{touch-action:manipulation}

@@ -36,6 +36,8 @@ function show(name) {
   screens.forEach((el) => { el.hidden = el.dataset.screen !== name; });
   root.dataset.state = name;
   document.body.classList.toggle('qt-playing', name === 'play');
+  document.activeElement?.blur(); // closes the phone keyboard
+  window.scrollTo(0, 0);
   const focusTarget = $(`[data-screen="${name}"] [data-focus]`);
   if (focusTarget) focusTarget.focus({ preventScroll: true });
 }
@@ -159,7 +161,7 @@ function fitCard() {
   const card = root.querySelector('.qt-card[data-pos="0"]');
   if (!card) return;
   card.classList.remove('qt-tight');
-  for (const [size, tight] of [[16, false], [15, true], [14.5, true], [14, true]]) {
+  for (const [size, tight] of [[18, false], [17, false], [16, false], [15, true], [14.5, true], [14, true]]) {
     card.style.setProperty('--qt-fs', size + 'px');
     card.classList.toggle('qt-tight', tight);
     if (card.scrollHeight <= card.clientHeight + 1) return;
