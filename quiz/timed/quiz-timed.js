@@ -22,8 +22,7 @@ const TAGLINES = [
 const MESSAGES = {
   not_open: 'The quiz has not opened yet. Please come back when the webinar starts.',
   closed: 'This quiz seminar is closed.',
-  already_completed: 'You have already completed this quiz. Thank you for taking part.',
-  too_many_starts: 'This email has reached the maximum number of starts for this quiz.',
+  already_completed: 'This email has already taken the quiz. Each email can play once.',
   invalid: 'That could not be verified. Please check your email and nickname and try again.',
   unavailable: 'The quiz service is not available right now. Please try again in a moment.',
   soon: 'The quiz opens soon. Please check back during the webinar.'
