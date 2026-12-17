@@ -2936,3 +2936,8 @@ body .audience-articles__grid:has(>.audience-article:only-child){grid-template-c
 /* Phones: all rem text 12.5% larger, and form fields at least 16px so iOS does not zoom on focus */
 @media(max-width:700px){html{font-size:112.5%}input,select,textarea{font-size:max(16px,1em)!important}}
 a,button,input,select,textarea,summary{touch-action:manipulation}
+
+/* 18 Dec ice-breaker: blue button, yellow text and arrow */
+.quiz-timed-feature .button,.quiz-timed-feature .button *{background:#1747a6!important;border-color:#1747a6!important;color:#ffd84d!important}
+.quiz-timed-feature .button *{background:transparent!important}
+.quiz-timed-feature .button:hover,.quiz-timed-feature .button:focus-visible{background:#10357f!important;border-color:#10357f!important}
