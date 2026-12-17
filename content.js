@@ -997,7 +997,7 @@ window.BAMEDICALE_DATA = {
       "accreditation": "HK.02.02/F/3868/2023",
       "quizOpenAt": "2026-12-18T14:00:00+07:00",
       "quizCloseAt": "2026-12-18T16:30:00+07:00",
-      "secondsPerQuestion": 20
+      "secondsPerQuestion": 10
     },
     "management-thyroid-nodules-2026": {
     id: "management-thyroid-nodules-2026",
