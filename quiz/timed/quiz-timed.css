@@ -120,3 +120,4 @@ body.qt-playing{overflow:hidden;overscroll-behavior:none}
 .qt-form label{margin:6px 0 3px;font-size:.8rem}.qt-form input{min-height:42px;padding:8px 10px}.qt-button{min-height:44px;margin-top:8px}.qt-note{font-size:.7rem;margin:6px 0 0;line-height:1.35}.qt-status:empty{display:none}
 }
 @media(max-width:700px) and (max-height:680px){.qt-facts{display:none}.qt-page:not(.qt-playing) .qt-brand{display:none}}
+@media(min-width:820px){.qt-answers .qt-answer:last-child:nth-child(odd){grid-column:1/-1}}

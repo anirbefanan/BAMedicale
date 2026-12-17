@@ -257,12 +257,13 @@ $('[data-retry]').addEventListener('click', () => {
 });
 
 function showResult(result) {
+  const total = session.questions.length;
   show('result');
   $('[data-score]').textContent = `${result.scorePct}%`;
   $('[data-rank]').textContent = `Rank ${result.rank}/${result.joinersAtFinish}`;
-  $('[data-tagline]').textContent = TAGLINES[Math.max(0, Math.min(5, result.correct))];
-  $('[data-correct]').textContent = `${result.correct}/5 correct`;
-  if ((result.correct === 5 || result.rank <= 3) && !reduce()) confetti();
+  $('[data-tagline]').textContent = TAGLINES[result.correct === total ? 5 : Math.min(4, Math.floor((result.correct * 5) / total))];
+  $('[data-correct]').textContent = `${result.correct}/${total} correct`;
+  if ((result.correct === total || result.rank <= 3) && !reduce()) confetti();
 }
 function confetti() {
   const canvas = $('[data-confetti]', document);
